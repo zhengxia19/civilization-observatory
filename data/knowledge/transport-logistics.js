@@ -618,7 +618,8 @@ export const transportKnowledge = [
     "keywords": "航空 升力 阻力 推力 航电 Aviation",
     "related": [
       "K16-08",
-      "K20-07"
+      "K20-07",
+      "K24-06"
     ],
     "flow": [
       [

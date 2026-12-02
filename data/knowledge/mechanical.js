@@ -784,7 +784,8 @@ export const mechanicalKnowledge = [
     "keywords": "自动化 数控 传感器 机器人 Automation and manufacturing upgrades",
     "related": [
       "K19-06",
-      "K18-09"
+      "K18-09",
+      "K24-11"
     ],
     "flow": [
       [

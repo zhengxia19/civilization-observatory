@@ -627,7 +627,8 @@ export const buildingKnowledge = [
     "keywords": "钢结构 钢筋混凝土 预制 Metal and composite structures",
     "related": [
       "K14-07",
-      "K07-08"
+      "K07-08",
+      "K16-06"
     ],
     "flow": [
       [

@@ -462,7 +462,8 @@ export const electricityKnowledge = [
     "keywords": "变压器 整流 逆变 转换 Transformers, rectification and power electronics",
     "related": [
       "K23-01",
-      "K23-04"
+      "K23-04",
+      "K24-02"
     ],
     "flow": [
       [

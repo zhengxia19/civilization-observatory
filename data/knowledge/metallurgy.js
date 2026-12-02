@@ -751,7 +751,8 @@ export const metalKnowledge = [
     "keywords": "焊接 钎焊 铆接 切削 磨削 Metal joining and machining",
     "related": [
       "K07-08",
-      "K16-08"
+      "K16-08",
+      "K19-08"
     ],
     "flow": [
       [
@@ -836,7 +837,8 @@ export const metalKnowledge = [
     "keywords": "铝 铅 锌 铝土矿 氧化铝 电解 Lead, zinc, aluminium and nonferrous metals",
     "related": [
       "K04-04",
-      "K15-06"
+      "K15-06",
+      "K23-03"
     ],
     "flow": [
       [

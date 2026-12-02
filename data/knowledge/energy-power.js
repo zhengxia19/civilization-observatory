@@ -702,7 +702,8 @@ export const energyKnowledge = [
     ],
     "keywords": "核裂变 核电 聚变 Nuclear and advanced energy",
     "related": [
-      "K20-05"
+      "K20-05",
+      "K23-05"
     ],
     "flow": [
       [
@@ -782,7 +783,8 @@ export const energyKnowledge = [
     ],
     "keywords": "储能 电池 抽水蓄能 热储能 Energy storage and dispatch",
     "related": [
-      "K20-01"
+      "K20-01",
+      "K23-03"
     ],
     "flow": [
       [

@@ -1057,7 +1057,9 @@ export const chemistryKnowledge = [
     "keywords": "合成氨 化肥 石油化工 聚合物 Industrial chemical routes",
     "related": [
       "K15-02",
-      "K15-04"
+      "K15-04",
+      "K25-05",
+      "K25-06"
     ],
     "flow": [
       [
