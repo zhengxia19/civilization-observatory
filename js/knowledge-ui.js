@@ -3,8 +3,9 @@ import {waterKnowledge,waterSources} from '../data/knowledge/water.js';
 // One shared catalog; add domain exports here as content is delivered.
 import {stoneKnowledge,stoneSources} from '../data/knowledge/stone.js';
 import {mineralKnowledge,mineralSources} from '../data/knowledge/minerals.js';
-export const knowledge=[...waterKnowledge,...stoneKnowledge,...mineralKnowledge];
-const references={...waterSources,...stoneSources,...mineralSources}, byId=Object.fromEntries(knowledge.map(e=>[e.id,e]));
+import {biologicalKnowledge,biologicalSources} from '../data/knowledge/biological.js';
+export const knowledge=[...waterKnowledge,...stoneKnowledge,...mineralKnowledge,...biologicalKnowledge];
+const references={...waterSources,...stoneSources,...mineralSources,...biologicalSources}, byId=Object.fromEntries(knowledge.map(e=>[e.id,e]));
 const $=id=>document.getElementById(id), L=(zh,en)=>language==='zh'?zh:en, pair=a=>L(a[0],a[1]);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function button(e,sub=false){return '<button class="knowledge-link" data-knowledge="'+esc(e.id)+'"><span>'+esc(pair(e.title))+'</span>'+(sub?'<small>'+esc(e.id)+'</small>':'')+'<b aria-hidden="true">↗</b></button>';}
