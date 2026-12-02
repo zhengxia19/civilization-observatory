@@ -1,4 +1,4 @@
-// K18 priority basic measurement knowledge. Sources consulted 2026-12-02. Advanced items 06,08,09 remain pending. All worked inputs hypothetical.
+// Bilingual static knowledge. Sources and illustrative calculations are separated.
 export const measurementSources = {
   "me_si": [
     "BIPM · SI Brochure, 9th edition (2019, updated 2026)",
@@ -107,6 +107,22 @@ export const measurementSources = {
   "me_rand": [
     "NIST/SEMATECH · Glossary of DOE Terminology",
     "https://itl.nist.gov/div898/handbook/pri/section7/pri7.htm"
+  ],
+  "k18_force": [
+    "NIST Force calibration",
+    "https://www.nist.gov/programs-projects/calibration-force-transducers"
+  ],
+  "k18_cal": [
+    "NIST Measurements and Calibrations",
+    "https://www.nist.gov/pml/productsservices/measurements-calibrations"
+  ],
+  "k18_hard": [
+    "NIST Hardness SRM",
+    "https://www.nist.gov/mml/materials-science-and-engineering-division/mechanical-performance-group/hardness-standard"
+  ],
+  "k18_stat": [
+    "NIST statistical control of measurement",
+    "https://itl.nist.gov/div898/handbook/mpc/section2/mpc21.htm"
   ]
 };
 export const measurementKnowledge = [
@@ -1070,6 +1086,259 @@ export const measurementKnowledge = [
         "refs": [
           "me_stats",
           "me_guide"
+        ],
+        "type": "knowledge"
+      }
+    ]
+  },
+  {
+    "id": "K18-06",
+    "title": [
+      "力学、电学与光学测量",
+      "Mechanical, electrical and optical measurement"
+    ],
+    "tech": [
+      "measurement",
+      "mechanics",
+      "optics",
+      "electricity"
+    ],
+    "supply": [
+      "machinery",
+      "electronics",
+      "power"
+    ],
+    "keywords": "力 转矩 电压 电流 电阻 光学 Mechanical, electrical and optical measurement",
+    "related": [
+      "K18-01",
+      "K18-05"
+    ],
+    "flow": [
+      [
+        "力和转矩",
+        "Force and torque"
+      ],
+      [
+        "电与光",
+        "Electrical and optical"
+      ],
+      [
+        "溯源",
+        "Traceability"
+      ]
+    ],
+    "sections": [
+      {
+        "title": [
+          "力和转矩",
+          "Force and torque"
+        ],
+        "text": [
+          "力可用校准力传感器，转矩为力对轴的力矩；假设垂直力10 N、力臂0.2 m得2 N·m，不是扳手或结构额定值。",
+          "Calibrated force transducers measure force; torque is moment. Hypothetical perpendicular 10 N at .2 m gives 2 N·m, not a rating."
+        ],
+        "refs": [
+          "k18_force",
+          "k18_cal"
+        ],
+        "type": "route"
+      },
+      {
+        "title": [
+          "电与光",
+          "Electrical and optical"
+        ],
+        "text": [
+          "电压表并联、电流测量依仪器适配接法，电阻通常在断电元件上测；仅用隔离低压教学设备，不测带电市电。光学量测按波长、几何、光源与校准选择。",
+          "Voltage meter parallels, current measurement uses instrument-specific connection, resistance on deenergized components; isolated low-voltage teaching only. Optical measurement depends on wavelength, geometry, source and calibration."
+        ],
+        "refs": [
+          "k18_force",
+          "k18_cal"
+        ],
+        "type": "route"
+      },
+      {
+        "title": [
+          "溯源",
+          "Traceability"
+        ],
+        "text": [
+          "记录传感器量程、校准曲线、温漂、对准及不确定度，专业高压、激光及力学试验采用合格设施。",
+          "Record range, calibration curve, drift, alignment and uncertainty; use qualified facilities for high voltage, lasers and force tests."
+        ],
+        "refs": [
+          "k18_force",
+          "k18_cal"
+        ],
+        "type": "knowledge"
+      }
+    ]
+  },
+  {
+    "id": "K18-08",
+    "title": [
+      "材料和产品试验",
+      "Materials and product testing"
+    ],
+    "tech": [
+      "measurement",
+      "tools",
+      "metallurgy"
+    ],
+    "supply": [
+      "machinery",
+      "steel",
+      "construction",
+      "minerals"
+    ],
+    "keywords": "拉伸 硬度 纯度 含水 强度 Materials and product testing",
+    "related": [
+      "K18-03",
+      "K18-07",
+      "K16-07"
+    ],
+    "flow": [
+      [
+        "力学及尺寸",
+        "Mechanical and dimensional"
+      ],
+      [
+        "材料与质量",
+        "Materials and QA"
+      ],
+      [
+        "算例",
+        "Example"
+      ]
+    ],
+    "sections": [
+      {
+        "title": [
+          "力学及尺寸",
+          "Mechanical and dimensional"
+        ],
+        "text": [
+          "拉伸、压缩、弯曲、冲击及硬度针对不同性质，试样形状、加载、环境和取向需符合标准。洛氏/维氏不可随意换算；校准量具测尺寸。",
+          "Tension/compression/bend/impact/hardness assess different properties under standardized geometry, loading, environment and direction. Rockwell/Vickers not freely interchangeable; calibrated gauges for size."
+        ],
+        "refs": [
+          "k18_hard",
+          "k18_cal"
+        ],
+        "type": "route"
+      },
+      {
+        "title": [
+          "材料与质量",
+          "Materials and QA"
+        ],
+        "text": [
+          "含水率注明干湿基、化学纯度注明分析方法，抽样须代表批次。无损检查不能自动代替破坏性能试验；高负荷破坏用防护专业设备。",
+          "State wet/dry moisture basis and assay method; representative lot samples. NDT does not automatically replace destructive tests; guarded qualified equipment for high loads."
+        ],
+        "refs": [
+          "k18_hard",
+          "k18_cal"
+        ],
+        "type": "route"
+      },
+      {
+        "title": [
+          "算例",
+          "Example"
+        ],
+        "text": [
+          "假设100 mm²截面试件力500 N，名义应力5 MPa，未测失效和变形，不能推断强度。",
+          "500 N on hypothetical 100 mm² gives 5 MPa nominal stress, not failure strength."
+        ],
+        "refs": [
+          "k18_hard",
+          "k18_cal"
+        ],
+        "type": "knowledge"
+      }
+    ]
+  },
+  {
+    "id": "K18-09",
+    "title": [
+      "标准化与工艺控制",
+      "Standardization and process control"
+    ],
+    "tech": [
+      "measurement",
+      "mechanics",
+      "machining"
+    ],
+    "supply": [
+      "machinery",
+      "services",
+      "electronics"
+    ],
+    "keywords": "公差 溯源 控制图 重复性 统计质量 Standardization and process control",
+    "related": [
+      "K18-06",
+      "K18-07",
+      "K18-08"
+    ],
+    "flow": [
+      [
+        "公差与校准",
+        "Tolerance and calibration"
+      ],
+      [
+        "统计过程控制",
+        "SPC"
+      ],
+      [
+        "质量决策",
+        "Quality decisions"
+      ]
+    ],
+    "sections": [
+      {
+        "title": [
+          "公差与校准",
+          "Tolerance and calibration"
+        ],
+        "text": [
+          "设计公差是允许产品范围，不等于量具误差；参考标准、校准链和不确定度需可溯源。比较不同操作者和仪器对同件重复读数，识别测量系统变异。",
+          "Tolerance is permitted product variation, not gauge error. Trace reference/calibration/uncertainty. Repeat same items across operators/instruments to assess measurement variation."
+        ],
+        "refs": [
+          "k18_stat",
+          "k18_cal"
+        ],
+        "type": "route"
+      },
+      {
+        "title": [
+          "统计过程控制",
+          "SPC"
+        ],
+        "text": [
+          "稳定过程的控制图用数据估计中心和控制限，规格限来自设计；两者不相同。异常点查材料、设备、方法、环境和人员，不任意删除数据。",
+          "Stable-process control charts estimate center/control limits from data; specification limits come from design. Investigate material, machine, method, environment and operator, not delete points."
+        ],
+        "refs": [
+          "k18_stat",
+          "k18_cal"
+        ],
+        "type": "route"
+      },
+      {
+        "title": [
+          "质量决策",
+          "Quality decisions"
+        ],
+        "text": [
+          "记录量值、规则、抽样、纠偏和变更；假设20±0.2 mm规格即19.8–20.2 mm，边界判定仍需考虑测量不确定度。",
+          "Record values, rules, sampling, corrections and changes. Hypothetical 20±.2 mm spec is 19.8–20.2 mm; boundary decisions include uncertainty."
+        ],
+        "refs": [
+          "k18_stat",
+          "k18_cal"
         ],
         "type": "knowledge"
       }

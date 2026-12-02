@@ -17,8 +17,10 @@ import {foodKnowledge,foodSources} from '../data/knowledge/food-processing.js';
 import {healthKnowledge,healthSources} from '../data/knowledge/health-sanitation.js';
 import {buildingKnowledge,buildingSources} from '../data/knowledge/construction.js';
 import {chemistryKnowledge,chemistrySources} from '../data/knowledge/chemistry.js';
-export const knowledge=[...chemistryKnowledge,...buildingKnowledge,...healthKnowledge,...foodKnowledge,...textileKnowledge,...animalKnowledge,...agricultureKnowledge,...geoKnowledge,...waterKnowledge,...stoneKnowledge,...mineralKnowledge,...biologicalKnowledge,...fireKnowledge,...toolKnowledge,...measurementKnowledge,...woodKnowledge,...ceramicKnowledge];
-const references={...chemistrySources,...buildingSources,...healthSources,...foodSources,...textileSources,...animalSources,...agricultureSources,...geoSources,...waterSources,...stoneSources,...mineralSources,...biologicalSources,...fireSources,...toolSources,...measurementSources,...woodSources,...ceramicSources}, byId=Object.fromEntries(knowledge.map(e=>[e.id,e]));
+import {metalKnowledge,metalSources} from '../data/knowledge/metallurgy.js';
+import {paperKnowledge,paperSources} from '../data/knowledge/paper-printing.js';
+export const knowledge=[...paperKnowledge,...metalKnowledge,...chemistryKnowledge,...buildingKnowledge,...healthKnowledge,...foodKnowledge,...textileKnowledge,...animalKnowledge,...agricultureKnowledge,...geoKnowledge,...waterKnowledge,...stoneKnowledge,...mineralKnowledge,...biologicalKnowledge,...fireKnowledge,...toolKnowledge,...measurementKnowledge,...woodKnowledge,...ceramicKnowledge];
+const references={...paperSources,...metalSources,...chemistrySources,...buildingSources,...healthSources,...foodSources,...textileSources,...animalSources,...agricultureSources,...geoSources,...waterSources,...stoneSources,...mineralSources,...biologicalSources,...fireSources,...toolSources,...measurementSources,...woodSources,...ceramicSources}, byId=Object.fromEntries(knowledge.map(e=>[e.id,e]));
 const $=id=>document.getElementById(id), L=(zh,en)=>language==='zh'?zh:en, pair=a=>L(a[0],a[1]);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function button(e,sub=false){return '<button class="knowledge-link" data-knowledge="'+esc(e.id)+'"><span>'+esc(pair(e.title))+'</span>'+(sub?'<small>'+esc(e.id)+'</small>':'')+'<b aria-hidden="true">↗</b></button>';}
