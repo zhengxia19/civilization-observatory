@@ -7,8 +7,9 @@ import {biologicalKnowledge,biologicalSources} from '../data/knowledge/biologica
 import {fireKnowledge,fireSources} from '../data/knowledge/fire.js';
 import {toolKnowledge,toolSources} from '../data/knowledge/tools.js';
 import {measurementKnowledge,measurementSources} from '../data/knowledge/measurement.js';
-export const knowledge=[...waterKnowledge,...stoneKnowledge,...mineralKnowledge,...biologicalKnowledge,...fireKnowledge,...toolKnowledge,...measurementKnowledge];
-const references={...waterSources,...stoneSources,...mineralSources,...biologicalSources,...fireSources,...toolSources,...measurementSources}, byId=Object.fromEntries(knowledge.map(e=>[e.id,e]));
+import {woodKnowledge,woodSources} from '../data/knowledge/woodworking.js';
+export const knowledge=[...waterKnowledge,...stoneKnowledge,...mineralKnowledge,...biologicalKnowledge,...fireKnowledge,...toolKnowledge,...measurementKnowledge,...woodKnowledge];
+const references={...waterSources,...stoneSources,...mineralSources,...biologicalSources,...fireSources,...toolSources,...measurementSources,...woodSources}, byId=Object.fromEntries(knowledge.map(e=>[e.id,e]));
 const $=id=>document.getElementById(id), L=(zh,en)=>language==='zh'?zh:en, pair=a=>L(a[0],a[1]);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function button(e,sub=false){return '<button class="knowledge-link" data-knowledge="'+esc(e.id)+'"><span>'+esc(pair(e.title))+'</span>'+(sub?'<small>'+esc(e.id)+'</small>':'')+'<b aria-hidden="true">↗</b></button>';}
