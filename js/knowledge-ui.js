@@ -11,8 +11,10 @@ import {woodKnowledge,woodSources} from '../data/knowledge/woodworking.js';
 import {ceramicKnowledge,ceramicSources} from '../data/knowledge/ceramics.js';
 import {geoKnowledge,geoSources} from '../data/knowledge/geography.js';
 import {agricultureKnowledge,agricultureSources} from '../data/knowledge/agriculture.js';
-export const knowledge=[...agricultureKnowledge,...geoKnowledge,...waterKnowledge,...stoneKnowledge,...mineralKnowledge,...biologicalKnowledge,...fireKnowledge,...toolKnowledge,...measurementKnowledge,...woodKnowledge,...ceramicKnowledge];
-const references={...agricultureSources,...geoSources,...waterSources,...stoneSources,...mineralSources,...biologicalSources,...fireSources,...toolSources,...measurementSources,...woodSources,...ceramicSources}, byId=Object.fromEntries(knowledge.map(e=>[e.id,e]));
+import {animalKnowledge,animalSources} from '../data/knowledge/animal-husbandry.js';
+import {textileKnowledge,textileSources} from '../data/knowledge/textiles.js';
+export const knowledge=[...textileKnowledge,...animalKnowledge,...agricultureKnowledge,...geoKnowledge,...waterKnowledge,...stoneKnowledge,...mineralKnowledge,...biologicalKnowledge,...fireKnowledge,...toolKnowledge,...measurementKnowledge,...woodKnowledge,...ceramicKnowledge];
+const references={...textileSources,...animalSources,...agricultureSources,...geoSources,...waterSources,...stoneSources,...mineralSources,...biologicalSources,...fireSources,...toolSources,...measurementSources,...woodSources,...ceramicSources}, byId=Object.fromEntries(knowledge.map(e=>[e.id,e]));
 const $=id=>document.getElementById(id), L=(zh,en)=>language==='zh'?zh:en, pair=a=>L(a[0],a[1]);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function button(e,sub=false){return '<button class="knowledge-link" data-knowledge="'+esc(e.id)+'"><span>'+esc(pair(e.title))+'</span>'+(sub?'<small>'+esc(e.id)+'</small>':'')+'<b aria-hidden="true">↗</b></button>';}
