@@ -283,4 +283,4 @@ export const tech=raw.map(([id,name,domain,requires,description,resources])=>{
 });
 // All candidate dependency edges for the atlas, including optional support.
 export const techEdges=tech.flatMap(n=>{const m=new Map();for(const id of n.common)m.set(id,'required');for(const route of n.routes)for(const id of route)if(!m.has(id))m.set(id,n.routes.length>1?'alternative':'required');for(const id of n.supports)if(!m.has(id))m.set(id,'support');return [...m].map(([from,kind])=>({from,to:n.id,kind}));});
-export const sources=[['Natural Earth','https://www.naturalearthdata.com/','低分辨率国界底图；随环境提供的 Natural Earth 数据副本，精确发行版本未核实。'],['Our World in Data · Technology','https://ourworldindata.org/technology-long-run','历史技术变迁的参考概览；原型中的事件仅作示意，未完成逐条文献考证。']];
+export const sources=[['Natural Earth','https://www.naturalearthdata.com/','低分辨率国界底图；随环境提供的 Natural Earth 数据副本，精确发行版本未核实。'],['Our World in Data · Technology','https://ourworldindata.org/technology-long-run','历史技术变迁的参考概览；科技树和历史地图的具体引用见各节点与记录。']];

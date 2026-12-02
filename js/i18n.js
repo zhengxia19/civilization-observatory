@@ -1,5 +1,15 @@
 // UI and authored knowledge translations. Chinese is the source language; identifiers are never translated.
 const en = {
+  "调整人口、技术、能源与资源，比较年度文明发展情景。": "Adjust population, technology, energy and resources to compare annual civilization scenarios.",
+  "年度文明发展推演": "Annual civilization scenarios",
+  "年度时间步 · 假设模型 · 非现实预测": "Annual steps · Assumed model · Not a forecast",
+  "调整参数 · 逐年比较多个情景": "Adjust parameters · Compare scenarios year by year",
+  "假设模型 · V0.2": "Assumed model · V0.2",
+  "知识模型 · V0.2": "Knowledge model · V0.2",
+  "科技树与产业关系为人工编写的知识及假设模型。历史地图使用静态选编资料，记录内附参考链接；疆域与交流路线不是精确复原。文明重建按月模拟聚落运行，世界依赖求解静态产能约束，未来推演按年模拟人口与资源收支。三者的参数均为假设，不是现实预测。世界观测仅使用本地地理底图，不包含统计指标。": "Technology and industry relations are authored knowledge and assumption models. The historical atlas uses curated static records with references; boundaries and exchange routes are not precise reconstructions. Reconstruction simulates settlements monthly, dependencies solve static capacity constraints, and future scenarios model annual population and resource balances. Their parameters are assumptions, not forecasts. The world atlas uses only a local geographic basemap and has no statistical indicators.",
+  "世界观测支持国家搜索、双击定位、图层开关与全球视图。世界依赖支持多产业冲击和替代路线；未来推演支持年度模型、参数修改及最多三个保存情景的比较。": "World atlas supports country search, double-click focus, layer toggles and global view. Dependencies supports multiple sector shocks and substitutes; future scenarios support annual modeling, editable parameters and comparison with up to three saved scenarios.",
+  "历史技术变迁的参考概览；科技树和历史地图的具体引用见各节点与记录。": "Overview of technological change; individual technology and history records contain their own references.",
+  "研究原型 · 非实时预测平台": "Research prototype · Not a real-time forecasting platform",
   "文明历史地图": "Civilization history map",
   "历史地点 · 观察区间 · 交流网络": "Historical places · Observation periods · Exchange networks",
   "拖拽平移 · 滚轮缩放 · 时间滑块": "Drag to pan · Scroll to zoom · Timeline",
