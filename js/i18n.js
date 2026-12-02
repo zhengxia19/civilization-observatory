@@ -1,5 +1,10 @@
 // UI and authored knowledge translations. Chinese is the source language; identifiers are never translated.
 const en = {
+  "按月推进 · 使用右侧面板调整条件": "Monthly steps · Adjust conditions in the control panel",
+  "设定人口与资源，运行生产、建设和技术发展的动态仿真。": "Set population and resources; simulate production, construction and technological development.",
+  "文明运行仿真": "Civilization simulation",
+  "月度时间步 · 聚合模型 · 假设参数": "Monthly steps · Aggregate model · Assumed parameters",
+  "重建模块按月模拟人口、资源、生产、建设与研究，支持设置初始条件和比较路线。": "Reconstruction simulates population, resources, production, construction and research monthly; configure initial conditions and compare routes.",
   "电力供应": "Electricity supply",
   "原动机与发电机或电化学电源、导体、绝缘及保护装置": "Prime mover and generator or electrochemical supply, conductors, insulation and protection",
   "已建模路线": "Modeled route",
