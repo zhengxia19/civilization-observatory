@@ -26,9 +26,263 @@ const raw=[
 ['electronics','电子技术',4,['electricity','industrychem','machining'],'利用电子器件处理和控制信号。','导体、绝缘体、器件制造'],
 ['semiconductor','半导体制造',4,['electronics','optics','industrychem'],'以高纯材料、图形化和工艺控制制造半导体器件。','洁净环境、材料、精密设备与测量'],
 ['computing','计算机系统',4,['electronics','semiconductor'],'利用电子逻辑、存储及软件实现通用计算。','器件、系统架构、软件'],
-['ai','人工智能',4,['computing','telecom'],'通过算法、数据和计算资源建立具有特定智能能力的系统。网络是此模型所选的现代规模化路径。','计算资源、算法、数据']
+['ai','人工智能',4,['computing','telecom'],'通过算法、数据和计算资源建立具有特定智能能力的系统。网络是此模型所选的现代规模化路径。','计算资源、算法、数据'],
+["irrigation","灌溉与排水",1,["water","tools"],"通过输水、储水和排水调节作物根区的水分；雨养农业并不必须采用灌溉。","可用水源、渠道或管道、地形和土壤条件"],
+["textiles","纺织工艺",1,["biomass","tools"],"将可纺纤维制成纱线，再通过织造或其他成形方式制造织物。","纤维、纺纱工具、织造设备"],
+["measurement","计量与测量",2,["tools"],"通过标准单位、量具和比较方法提高尺寸、质量及过程测量的一致性。","量具、参考标准、校准方法"],
+["windpower","风力动力",2,["mechanics"],"利用风推动叶片或其他受风结构，将气流动能转化为机械功。","风况、转子、轴与支承结构"],
+["conductors","导体与绝缘",3,["metallurgy"],"使用导电材料构成电流通路，并用绝缘材料隔离带电部件；导电材料不只限于金属。","导电材料、绝缘材料、连接和防护"],
+["generator","电磁发电机",3,["conductors","mechanics"],"相对运动改变线圈的磁通量，产生感应电动势；原动机可来自水、风或热动力。","磁场、线圈、转子或其他运动机构、外部动力"],
+["battery","电化学电源",3,["chemistry","conductors"],"利用电化学反应在电极之间建立电势差，为外部回路供电；不依赖旋转发电机。","电极、电解质、隔离结构、外部电路"],
+["vacuumtube","真空电子管",4,["glass","electricity","conductors"],"利用真空中的电子运动实现整流、放大或开关；电子管可用于早期电子计算机。","真空密封、电子发射结构、电极、电源"],
+["photovoltaic","光伏发电",4,["semiconductor","conductors"],"光照在半导体器件中产生可收集的电荷，直接输出电能，不需要旋转发电机。","光伏材料、器件、电连接和光照"]
 ];
-export const tech=raw.map(([id,name,domain,requires,description,resources])=>({id,name,domain,requires,description,resources}));
+// Dependencies are modeled capabilities, not a universal engineering checklist.
+export const techReferences={
+  "hydro": [
+    "U.S. DOE · How Hydropower Works",
+    "https://www.energy.gov/cmei/water/how-hydropower-works"
+  ],
+  "wind": [
+    "U.S. DOE · How Do Wind Turbines Work?",
+    "https://www.energy.gov/cmei/systems/how-do-wind-turbines-work"
+  ],
+  "pv": [
+    "U.S. DOE · Solar Photovoltaic Technology Basics",
+    "https://www.energy.gov/cmei/systems/solar-photovoltaic-technology-basics"
+  ],
+  "gen": [
+    "OpenStax · Electromagnetic Induction",
+    "https://openstax.org/books/physics/pages/20-3-electromagnetic-induction"
+  ],
+  "comp": [
+    "Computer History Museum · Computers",
+    "https://www.computerhistory.org/timeline/computers/"
+  ],
+  "trans": [
+    "Computer History Museum · Transistorized Computers Emerge",
+    "https://www.computerhistory.org/siliconengine/transistorized-computers-emerge/"
+  ],
+  "chips": [
+    "ASML · How Microchips Are Made",
+    "https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made"
+  ],
+  "water": [
+    "USGS · Freshwater and the Water Cycle",
+    "https://www.usgs.gov/water-science-school/science/freshwater-lakes-and-rivers-and-water-cycle"
+  ],
+  "bio": [
+    "U.S. DOE · Bioenergy Basics",
+    "https://www.energy.gov/cmei/fuels/bioenergy-basics"
+  ],
+  "irrigation": [
+    "FAO · Supplemental Irrigation",
+    "https://www.fao.org/family-farming/detail/en/c/1708594/"
+  ],
+  "steel": [
+    "World Steel Association · Steelmaking Process",
+    "https://worldsteel.org/about-steel/steelmaking-process/"
+  ],
+  "metrology": [
+    "NIST · Metrology",
+    "https://www.nist.gov/metrology"
+  ],
+  "battery": [
+    "U.S. DOE · Batteries",
+    "https://www.energy.gov/science/doe-explainsbatteries"
+  ]
+};
+const techOverrides={
+  "farm": {
+    "supports": [
+      "irrigation"
+    ],
+    "refs": [
+      "irrigation"
+    ]
+  },
+  "metallurgy": {
+    "common": [
+      "mining",
+      "fire"
+    ],
+    "routes": [
+      [
+        "ceramic",
+        "charcoal"
+      ]
+    ],
+    "desc": "以矿物或原料金属为输入，通过热、化学或其他工艺获取金属；此处只建模一条炉内还原路线，其他冶金工艺不一定需要木炭。"
+  },
+  "steel": {
+    "common": [
+      "metallurgy"
+    ],
+    "supports": [
+      "charcoal",
+      "measurement",
+      "fire"
+    ],
+    "desc": "以含铁原料制备钢并控制成分与组织；碳源、热源和工艺随炼钢路线变化，木炭不是所有路线的必要条件。",
+    "refs": [
+      "steel"
+    ]
+  },
+  "machining": {
+    "common": [
+      "metallurgy",
+      "mechanics",
+      "measurement"
+    ],
+    "refs": [
+      "metrology"
+    ]
+  },
+  "electricity": {
+    "common": [
+      "conductors"
+    ],
+    "routes": [
+      [
+        "generator",
+        "waterpower"
+      ],
+      [
+        "generator",
+        "windpower"
+      ],
+      [
+        "generator",
+        "steam"
+      ],
+      [
+        "battery"
+      ]
+    ],
+    "desc": "从机械能或化学能获得可用电力，并进行连接与分配。前三条路线使用电磁发电机，电池路线仅表示局部供电；不等同于公共电网。光伏作为另一种发电能力单独展示，当前不纳入从零重建路线。",
+    "refs": [
+      "hydro",
+      "wind",
+      "gen",
+      "pv",
+      "battery"
+    ],
+    "resources": "原动机与发电机或电化学电源、导体、绝缘及保护装置",
+    "name": "电力供应"
+  },
+  "waterpower": {
+    "refs": [
+      "hydro"
+    ]
+  },
+  "windpower": {
+    "refs": [
+      "wind"
+    ]
+  },
+  "generator": {
+    "refs": [
+      "gen",
+      "hydro",
+      "wind"
+    ]
+  },
+  "electronics": {
+    "common": [
+      "electricity",
+      "conductors"
+    ],
+    "supports": [
+      "machining"
+    ],
+    "desc": "利用可控电子器件实现信号处理、开关与放大。器件可以使用真空技术或固态技术，精密加工有助于提高制造一致性。",
+    "refs": [
+      "comp",
+      "trans"
+    ]
+  },
+  "semiconductor": {
+    "common": [
+      "electronics",
+      "optics",
+      "industrychem",
+      "measurement"
+    ],
+    "refs": [
+      "chips"
+    ]
+  },
+  "computing": {
+    "common": [
+      "electricity",
+      "electronics"
+    ],
+    "routes": [
+      [
+        "semiconductor"
+      ],
+      [
+        "vacuumtube"
+      ]
+    ],
+    "desc": "此节点专指电子数字计算机：以可控电子器件实现逻辑、存储与程序执行。半导体和真空电子管代表两条不同的硬件路线，不要求两者同时具备。",
+    "refs": [
+      "comp",
+      "trans"
+    ]
+  },
+  "vacuumtube": {
+    "refs": [
+      "comp",
+      "trans"
+    ]
+  },
+  "photovoltaic": {
+    "refs": [
+      "pv"
+    ]
+  },
+  "ai": {
+    "common": [
+      "computing"
+    ],
+    "supports": [
+      "telecom"
+    ],
+    "desc": "通过算法、计算资源和数据实现特定智能任务；联网可促进数据交换与分布式计算，但不是本地人工智能运行的必要条件。"
+  },
+  "water": {
+    "refs": [
+      "water"
+    ]
+  },
+  "biomass": {
+    "refs": [
+      "bio"
+    ]
+  },
+  "irrigation": {
+    "refs": [
+      "irrigation"
+    ]
+  },
+  "measurement": {
+    "refs": [
+      "metrology"
+    ]
+  },
+  "battery": {
+    "refs": [
+      "battery"
+    ]
+  }
+};
+export const tech=raw.map(([id,name,domain,requires,description,resources])=>{
+  const m=techOverrides[id]||{}; const common=m.common??requires, routes=m.routes??[], supports=m.supports??[];
+  return {id,name:m.name??name,domain,description:m.desc??description,resources:m.resources??resources,common,routes,supports,refs:m.refs??[],requires:[...new Set([...common,...(routes[0]||[])])]};
+});
+// All candidate dependency edges for the atlas, including optional support.
+export const techEdges=tech.flatMap(n=>{const m=new Map();for(const id of n.common)m.set(id,'required');for(const route of n.routes)for(const id of route)if(!m.has(id))m.set(id,n.routes.length>1?'alternative':'required');for(const id of n.supports)if(!m.has(id))m.set(id,'support');return [...m].map(([from,kind])=>({from,to:n.id,kind}));});
 export const history=[
 {year:-10000,name:'农业起源',era:'农业文明',description:'多个地区逐步出现农业和动物驯化。时间为示意性的近似值。',tech:'farm'},
 {year:-3500,name:'早期城市与文字',era:'早期文明',description:'西亚等地区出现早期城市与书写系统，具体年代因地区与定义而异。',tech:'farm'},
