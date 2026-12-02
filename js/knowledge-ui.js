@@ -1,0 +1,23 @@
+import {language} from './i18n.js';
+import {waterKnowledge,waterSources} from '../data/knowledge/water.js';
+// One shared catalog; add domain exports here as content is delivered.
+export const knowledge=waterKnowledge;
+const references=waterSources, byId=Object.fromEntries(knowledge.map(e=>[e.id,e]));
+const $=id=>document.getElementById(id), L=(zh,en)=>language==='zh'?zh:en, pair=a=>L(a[0],a[1]);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function button(e,sub=false){return '<button class="knowledge-link" data-knowledge="'+esc(e.id)+'"><span>'+esc(pair(e.title))+'</span>'+(sub?'<small>'+esc(e.id)+'</small>':'')+'<b aria-hidden="true">↗</b></button>';}
+export function knowledgeLinks(kind,id){const list=knowledge.filter(e=>e[kind]?.includes(id));return list.length?'<section class="detail-section knowledge-links"><h3>'+L('详细知识与技术路线','Knowledge & technical routes')+' · '+list.length+'</h3><p class="note">'+L('查看原理、不同方法、适用条件、计算示例及来源；与仿真假设分开维护。','Explore principles, methods, conditions, calculations and references, separate from simulation assumptions.')+'</p>'+list.map(e=>button(e,true)).join('')+'</section>':'';}
+export function searchKnowledge(query){const q=String(query).trim().toLowerCase();if(!q)return '';return knowledge.filter(e=>[e.id,...e.title,e.keywords,...e.sections.flatMap(s=>[...s.title,...s.text])].join(' ').toLowerCase().includes(q)).slice(0,8).map(e=>button(e,true)).join('');}
+const typeName=type=>({route:L('可选路线','Route'),calculation:L('演算示例（假设输入）','Worked example (assumed inputs)'),history:L('历史实例','Historical example'),knowledge:L('技术知识','Technical knowledge')}[type]||'');
+function sourceLinks(keys){return keys.map(k=>{const [name,url]=references[k];return '<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(name)+' ↗</a>';}).join('');}
+export function knowledgeArticle(id){const e=byId[id];if(!e)return null;const routes=e.sections.filter(s=>s.type==='route');
+ const flow='<div class="knowledge-flow" role="group" aria-label="'+L('工艺或调查流程示意','Process or investigation sequence')+'">'+e.flow.map((step,i)=>'<span class="knowledge-step"><small>'+String(i+1).padStart(2,'0')+'</small>'+esc(pair(step))+'</span>').join('<span class="knowledge-arrow" aria-hidden="true">→</span>')+'</div>';
+ const routeList='<div class="knowledge-route-list">'+routes.map((r,i)=>'<a href="#knowledge-section-'+e.id+'-'+e.sections.indexOf(r)+'" data-knowledge-jump="knowledge-section-'+e.id+'-'+e.sections.indexOf(r)+'">'+esc(pair(r.title))+'</a>').join('')+'</div>';
+ const sections=e.sections.map((s,i)=>'<section class="knowledge-section" id="knowledge-section-'+esc(e.id)+'-'+i+'"><div class="knowledge-type">'+esc(typeName(s.type))+'</div><h3>'+esc(pair(s.title))+'</h3><p>'+esc(pair(s.text))+'</p>'+(s.refs.length?'<div class="knowledge-refs">'+sourceLinks(s.refs)+'</div>':'')+'</section>').join('');
+ const refs=[...new Set(e.sections.flatMap(s=>s.refs))];
+ return {title:e.id+' · '+pair(e.title),html:'<div class="knowledge-article"><p class="note">'+L('知识条目 · 原创综合说明；计算例仅为明确标注的假设演算。流程图为自绘示意，不代表通用工程图。','Authored knowledge synthesis; calculation inputs are illustrative. Flow diagrams are original schematics, not universal engineering drawings.')+'</p><h3>'+L('过程概览','Process overview')+'</h3>'+flow+'<h3>'+L('可选技术路线（跳转）','Available routes (jump to section)')+'</h3>'+routeList+sections+'<section class="knowledge-section"><h3>'+L('关联知识','Related knowledge')+'</h3>'+e.related.map(k=>button(byId[k],true)).join('')+'</section><section class="knowledge-section"><h3>'+L('参考资料索引','Reference index')+' · '+refs.length+'</h3><div class="knowledge-refs">'+sourceLinks(refs)+'</div><p class="note">'+L('参考链接用于主动查阅，不在运行时加载。资料检索日期：2026-12-02。','References open on request, never loaded at runtime. Consulted 2026-12-02.')+'</p></section></div>'};}
+export function setupKnowledge(){
+ document.addEventListener('click',e=>{const b=e.target.closest('[data-knowledge]');if(b){const a=knowledgeArticle(b.dataset.knowledge);if(!a)return;const d=$('modal');$('modalTitle').textContent=a.title;$('modalContent').innerHTML=a.html;$('searchResults').hidden=true;if(!d.open)d.showModal();d.scrollTop=0;$('modalContent').scrollTop=0;return;}
+ const link=e.target.closest('[data-knowledge-jump]');if(link){e.preventDefault();$(link.dataset.knowledgeJump)?.scrollIntoView({block:'start'});}
+ });
+}
