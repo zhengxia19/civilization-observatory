@@ -31,7 +31,7 @@ V0.2.0 研究原型：六项功能首版均已实现；计算测试及六模块�
 
 V0.2 功能交付与遗留验收记录见 [V0.2 建设任务清单](docs/V0.2-roadmap.md)。
 
-**当前建设重点：** [文明知识建设总清单](docs/knowledge/README.md)（各领域共 147 项知识已接入科技树和世界依赖），按技术依赖补充资源识别、实际工艺、替代路线、工程数据和产业链知识。各领域独立维护详细工作清单；不以新增功能或测试任务替代内容建设。
+**当前建设重点：** [文明知识建设总清单](docs/knowledge/README.md)（各领域共 171 项知识已接入科技树和世界依赖），按技术依赖补充资源识别、实际工艺、替代路线、工程数据和产业链知识。各领域独立维护详细工作清单；不以新增功能或测试任务替代内容建设。
 
 ## 源码
 
@@ -60,4 +60,4 @@ V0.2 功能交付与遗留验收记录见 [V0.2 建设任务清单](docs/V0.2-ro
 - 历史事实、未核实内容、假设与仿真结果应明确区分。模型参数可以是可调整的假设，不得冒充历史实测数据或现实预测。
 - 外部参考链接仅供用户主动访问，不构成运行时依赖。
 
-知识内容：`data/knowledge/water.js`、`data/knowledge/stone.js`、`data/knowledge/minerals.js`、`data/knowledge/biological.js`、`data/knowledge/fire.js`、`data/knowledge/tools.js`、`data/knowledge/measurement.js`、`data/knowledge/woodworking.js`、`data/knowledge/ceramics.js`、`data/knowledge/geography.js`、`data/knowledge/agriculture.js`、`data/knowledge/animal-husbandry.js`、`data/knowledge/textiles.js`、`data/knowledge/food-processing.js`、`data/knowledge/health-sanitation.js`：双语知识、流程、路线、演算例及来源；`js/knowledge-ui.js`（共用知识详情与检索）。在科技树选择淡水资源、石材与矿物、采矿与选矿、生物质资源、火与热控制、木炭制备、基础工具、木工、陶瓷、玻璃或计量测量关联节点，在世界依赖选择淡水、铁矿石、其他矿物、生物质或煤炭等关联节点，或搜索条目名称即可打开详情。知识数据不自动改变 T03/T05/T06 假设系数。
+知识内容：`data/knowledge/water.js`、`data/knowledge/stone.js`、`data/knowledge/minerals.js`、`data/knowledge/biological.js`、`data/knowledge/fire.js`、`data/knowledge/tools.js`、`data/knowledge/measurement.js`、`data/knowledge/woodworking.js`、`data/knowledge/ceramics.js`、`data/knowledge/geography.js`、`data/knowledge/agriculture.js`、`data/knowledge/animal-husbandry.js`、`data/knowledge/textiles.js`、`data/knowledge/food-processing.js`、`data/knowledge/health-sanitation.js`、`data/knowledge/construction.js`、`data/knowledge/chemistry.js`：双语知识、流程、路线、演算例及来源；`js/knowledge-ui.js`（共用知识详情与检索）。在科技树选择淡水资源、石材与矿物、采矿与选矿、生物质资源、火与热控制、木炭制备、基础工具、木工、陶瓷、玻璃或计量测量关联节点，在世界依赖选择淡水、铁矿石、其他矿物、生物质或煤炭等关联节点，或搜索条目名称即可打开详情。知识数据不自动改变 T03/T05/T06 假设系数。
