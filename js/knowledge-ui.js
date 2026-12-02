@@ -1,13 +1,14 @@
 import {language} from './i18n.js';
 import {waterKnowledge,waterSources} from '../data/knowledge/water.js';
 // One shared catalog; add domain exports here as content is delivered.
-export const knowledge=waterKnowledge;
-const references=waterSources, byId=Object.fromEntries(knowledge.map(e=>[e.id,e]));
+import {stoneKnowledge,stoneSources} from '../data/knowledge/stone.js';
+export const knowledge=[...waterKnowledge,...stoneKnowledge];
+const references={...waterSources,...stoneSources}, byId=Object.fromEntries(knowledge.map(e=>[e.id,e]));
 const $=id=>document.getElementById(id), L=(zh,en)=>language==='zh'?zh:en, pair=a=>L(a[0],a[1]);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function button(e,sub=false){return '<button class="knowledge-link" data-knowledge="'+esc(e.id)+'"><span>'+esc(pair(e.title))+'</span>'+(sub?'<small>'+esc(e.id)+'</small>':'')+'<b aria-hidden="true">↗</b></button>';}
 export function knowledgeLinks(kind,id){const list=knowledge.filter(e=>e[kind]?.includes(id));return list.length?'<section class="detail-section knowledge-links"><h3>'+L('详细知识与技术路线','Knowledge & technical routes')+' · '+list.length+'</h3><p class="note">'+L('查看原理、不同方法、适用条件、计算示例及来源；与仿真假设分开维护。','Explore principles, methods, conditions, calculations and references, separate from simulation assumptions.')+'</p>'+list.map(e=>button(e,true)).join('')+'</section>':'';}
-export function searchKnowledge(query){const q=String(query).trim().toLowerCase();if(!q)return '';return knowledge.filter(e=>[e.id,...e.title,e.keywords,...e.sections.flatMap(s=>[...s.title,...s.text])].join(' ').toLowerCase().includes(q)).slice(0,8).map(e=>button(e,true)).join('');}
+export function searchKnowledge(query){const q=String(query).trim().toLowerCase();if(!q)return '';return knowledge.map(e=>{const id=e.id.toLowerCase(),titles=e.title.map(t=>t.toLowerCase()),keys=e.keywords.toLowerCase(),sections=e.sections.flatMap(s=>s.title).join(' ').toLowerCase(),body=e.sections.flatMap(s=>s.text).join(' ').toLowerCase();return {e,score:id===q?100:titles.includes(q)?90:titles.some(t=>t.includes(q))?70:keys.includes(q)?50:sections.includes(q)?30:body.includes(q)?10:0};}).filter(x=>x.score>0).sort((a,b)=>b.score-a.score).slice(0,8).map(x=>button(x.e,true)).join('');}
 const typeName=type=>({route:L('可选路线','Route'),calculation:L('演算示例（假设输入）','Worked example (assumed inputs)'),history:L('历史实例','Historical example'),knowledge:L('技术知识','Technical knowledge')}[type]||'');
 function sourceLinks(keys){return keys.map(k=>{const [name,url]=references[k];return '<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(name)+' ↗</a>';}).join('');}
 export function knowledgeArticle(id){const e=byId[id];if(!e)return null;const routes=e.sections.filter(s=>s.type==='route');
