@@ -4,3 +4,11 @@
 
 /* T01 world atlas */
 .map-toggles{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.map-toggles label{display:flex;gap:5px;align-items:center;white-space:nowrap;cursor:pointer}.map-toggles input{accent-color:var(--teal);width:15px;height:15px;margin:0}.bottom-controls:has(.map-toggles){flex-wrap:wrap;min-height:42px;height:auto}.search-results{max-height:350px;overflow:auto}.canvas-wrap canvas#overlay{touch-action:none}.metric-value{overflow-wrap:anywhere}
+
+/* Compact language switch and room for longer English labels. */
+#language{max-width:110px;padding:7px 6px;background:#172332;border:1px solid var(--line2);border-radius:6px;color:var(--text);font:inherit;font-size:12px;flex:none}
+html[lang="en"] .brand b{font-size:14px;white-space:normal}
+html[lang="en"] .nav-item b{font-size:12px;overflow-wrap:anywhere}
+html[lang="en"] .metric-value{overflow-wrap:anywhere}
+html[lang="en"] .inspector h2{overflow-wrap:anywhere}
+@media(max-width:600px){#language{max-width:86px;font-size:11px}.top-actions{gap:5px}.search-wrap{min-width:0;flex:1}.topbar .crumb{min-width:0}}
