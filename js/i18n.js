@@ -1,5 +1,11 @@
 // UI and authored knowledge translations. Chinese is the source language; identifiers are never translated.
 const en = {
+  "文明历史地图": "Civilization history map",
+  "历史地点 · 观察区间 · 交流网络": "Historical places · Observation periods · Exchange networks",
+  "拖拽平移 · 滚轮缩放 · 时间滑块": "Drag to pan · Scroll to zoom · Timeline",
+  "搜索历史记录…": "Search historical records…",
+  "文明重建已支持候选路线求解；仿真结果受模型条件限制。": "Reconstruction now evaluates candidate routes; results are limited by model assumptions.",
+  " · 首条候选路线": " · First candidate route",
   "按月推进 · 使用右侧面板调整条件": "Monthly steps · Adjust conditions in the control panel",
   "设定人口与资源，运行生产、建设和技术发展的动态仿真。": "Set population and resources; simulate production, construction and technological development.",
   "文明运行仿真": "Civilization simulation",

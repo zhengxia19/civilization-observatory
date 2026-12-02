@@ -283,14 +283,5 @@ export const tech=raw.map(([id,name,domain,requires,description,resources])=>{
 });
 // All candidate dependency edges for the atlas, including optional support.
 export const techEdges=tech.flatMap(n=>{const m=new Map();for(const id of n.common)m.set(id,'required');for(const route of n.routes)for(const id of route)if(!m.has(id))m.set(id,n.routes.length>1?'alternative':'required');for(const id of n.supports)if(!m.has(id))m.set(id,'support');return [...m].map(([from,kind])=>({from,to:n.id,kind}));});
-export const history=[
-{year:-10000,name:'农业起源',era:'农业文明',description:'多个地区逐步出现农业和动物驯化。时间为示意性的近似值。',tech:'farm'},
-{year:-3500,name:'早期城市与文字',era:'早期文明',description:'西亚等地区出现早期城市与书写系统，具体年代因地区与定义而异。',tech:'farm'},
-{year:-1200,name:'铁器使用扩展',era:'金属时代',description:'铁器在部分地区逐渐普及；不是全球统一的起始时间。',tech:'metallurgy'},
-{year:1760,name:'工业革命',era:'工业时代',description:'以英国为代表的机械化工业转型逐渐展开。1760 年为常见的约略分期。',tech:'steam'},
-{year:1880,name:'电气化发展',era:'工业时代',description:'19 世纪后期电力工程和商业供电逐步发展。',tech:'electricity'},
-{year:1947,name:'晶体管',era:'信息时代',description:'贝尔实验室成功演示早期晶体管，推动固态电子技术。',tech:'electronics'},
-{year:1969,name:'ARPANET',era:'信息时代',description:'早期分组交换网络开始连接节点，成为互联网发展历史的一环。',tech:'telecom'},
-{year:2020,name:'大规模机器学习',era:'智能时代',description:'以 2020 年为示意观察节点，代表大规模模型与计算基础设施的发展阶段。',tech:'ai'}];
 export const supply=[{id:'energy',name:'能源供应',color:'#e0b36d',x:110,y:195,requires:[],description:'为工业过程与电力提供能量。'},{id:'ore',name:'矿产原料',color:'#86c56d',x:110,y:365,requires:[],description:'为材料生产提供输入。'},{id:'power',name:'电力系统',color:'#75a9ed',x:345,y:135,requires:['energy'],description:'将能源转换为工业可用电力。'},{id:'materials',name:'基础材料',color:'#75a9ed',x:345,y:300,requires:['ore','energy'],description:'包括金属和基础化工材料。'},{id:'logistics',name:'交通运输',color:'#75a9ed',x:345,y:465,requires:['energy'],description:'实现原料与成品的流通。'},{id:'equipment',name:'工业装备',color:'#b69bea',x:585,y:180,requires:['power','materials'],description:'生产设备与工业维护能力。'},{id:'food',name:'食品供应',color:'#b69bea',x:585,y:365,requires:['power','logistics'],description:'食品生产、处理与配送。'},{id:'chips',name:'电子器件',color:'#56d6bd',x:815,y:180,requires:['equipment','power','materials'],description:'代表现代电子制造链。'},{id:'services',name:'社会服务',color:'#56d6bd',x:815,y:365,requires:['food','logistics','power'],description:'代表依赖工业系统运行的服务。'}];
 export const sources=[['Natural Earth','https://www.naturalearthdata.com/','低分辨率国界底图；随环境提供的 Natural Earth 数据副本，精确发行版本未核实。'],['Our World in Data · Technology','https://ourworldindata.org/technology-long-run','历史技术变迁的参考概览；原型中的事件仅作示意，未完成逐条文献考证。']];
