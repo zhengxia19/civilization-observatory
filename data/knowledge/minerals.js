@@ -203,6 +203,102 @@ export const mineralSources = {
   "mi_dust": [
     "OSHA · Crystalline Silica",
     "https://www.osha.gov/silica-crystalline"
+  ],
+  "k04d_reserve": [
+    "Geoscience Australia · Australia's Estimated Ore Reserves, 2024",
+    "https://www.ga.gov.au/aimr2025/australias-estimated-ore-reserves"
+  ],
+  "k04d_terms": [
+    "USGS · Mineral resources and reserves terminology",
+    "https://www.usgs.gov/media/images/maybe-mineable-terms-describe-mineral-resources-and-reserves"
+  ],
+  "k04d_key": [
+    "MSA · Mineral Identification Key",
+    "https://msaweb.org/mineral-id-key/"
+  ],
+  "k04d_gallery": [
+    "Princeton University · Mineral collection",
+    "https://minerals.princeton.edu/"
+  ],
+  "k04d_nhm": [
+    "Natural History Museum · Ores collection",
+    "https://www.nhm.ac.uk/our-science/services/collections/mineralogy/ores.html"
+  ],
+  "k04d_hematite": [
+    "University of New Brunswick · Hematite specimen",
+    "https://unbgeology.lib.unb.ca/specimens/unb-2017-0087"
+  ],
+  "k04d_quartz": [
+    "University of New Brunswick · Quartz specimen",
+    "https://unbgeology.lib.unb.ca/specimens/unb-2017-0227"
+  ],
+  "k04d_iron": [
+    "Geoscience Australia · Iron",
+    "https://www.ga.gov.au/education/minerals-energy/australian-mineral-facts/iron"
+  ],
+  "k04d_copper": [
+    "Geoscience Australia · Copper",
+    "https://www.ga.gov.au/education/minerals-energy/australian-mineral-facts/copper"
+  ],
+  "k04d_tin": [
+    "Geoscience Australia · Tin",
+    "https://www.ga.gov.au/education/minerals-energy/australian-mineral-facts/tin"
+  ],
+  "k04d_lead": [
+    "Geoscience Australia · Lead",
+    "https://www.ga.gov.au/education/minerals-energy/australian-mineral-facts/lead"
+  ],
+  "k04d_gold": [
+    "Geoscience Australia · Gold",
+    "https://www.ga.gov.au/education/minerals-energy/australian-mineral-facts/gold"
+  ],
+  "k04d_facts": [
+    "Geoscience Australia · Australian mineral facts",
+    "https://www.ga.gov.au/education/minerals-energy/australian-mineral-facts"
+  ],
+  "k04d_coal": [
+    "EIA · Coal explained",
+    "https://www.eia.gov/energyexplained/coal/index.php"
+  ],
+  "k04d_oil": [
+    "EIA · Oil and petroleum products explained, in depth",
+    "https://www.eia.gov/energyexplained/oil-and-petroleum-products/in-depth.php"
+  ],
+  "k04d_gas": [
+    "EIA · Natural gas explained",
+    "https://www.eia.gov/energyexplained/natural-gas/"
+  ],
+  "k04d_usmin": [
+    "USGS · USMIN Mineral Deposit Database",
+    "https://www.usgs.gov/centers/gggsc/science/usmin-mineral-deposit-database"
+  ],
+  "k04d_earthmri": [
+    "USGS · Assessing mineral resources",
+    "https://www.usgs.gov/programs/mineral-resources-program/science/assessing-mineral-resources"
+  ],
+  "k04d_models": [
+    "USGS · Mineral Deposit Models",
+    "https://pubs.usgs.gov/publication/ds64"
+  ],
+  "k04d_process": [
+    "EPA · Explore a metal mine, text description",
+    "https://www.epa.gov/toxics-release-inventory-tri-program/explore-metal-mine-reports-tri-program-text-description"
+  ],
+  "k04d_energy": [
+    "Energy Efficiency Analysis of Copper Ore Ball Mill Drive Systems (2021)",
+    "https://www.mdpi.com/1996-1073/14/6/1786"
+  ],
+  "k04d_effluent": [
+    "EPA · Ore mining and dressing effluent guidelines",
+    "https://www.epa.gov/eg/ore-mining-and-dressing-effluent-guidelines"
+  ],
+  "k04d_tailings": [
+    "Global Tailings Review · Global Industry Standard on Tailings Management",
+    "https://globaltailingsreview.org/global-industry-standard/"
+  ],
+  "k04d_amd": [
+    "USGS · Mining and Water Quality",
+    "https://www.usgs.gov/water-science-school/science/mining-and-water-quality"
   ]
 };
 export const mineralKnowledge = [
@@ -342,7 +438,104 @@ export const mineralKnowledge = [
           "mi_stats"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "资源量、储量与真实统计",
+          "Resources, reserves and actual statistics"
+        ],
+        "text": [
+          "地质资源量并不等于经济可采储量。澳大利亚地球科学局 AIMR 2025 的2024年统计分别列出矿石量和金属量。下表仅代表澳大利亚及指定年份；储量与年产量之比不是矿山剩余寿命，因为价格、技术、矿山计划和新增资源会变化。",
+          "Geological resources are not identical to economically mineable reserves. Australia's AIMR 2025 reports 2024 figures in ore or contained-metal units. The table is specific to Australia and the stated year; reserve-to-production ratios are not mine-life forecasts."
+        ],
+        "refs": [
+          "k04d_reserve",
+          "k04d_terms"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "矿种",
+                "Commodity"
+              ],
+              [
+                "2024储量",
+                "2024 reserves"
+              ],
+              [
+                "2024矿山产量",
+                "2024 mine output"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "铁矿石",
+                  "Iron ore"
+                ],
+                "12,330 Mt",
+                "954 Mt"
+              ],
+              [
+                [
+                  "铜（金属量）",
+                  "Copper (contained metal)"
+                ],
+                "19.11 Mt Cu",
+                "0.75 Mt Cu"
+              ],
+              [
+                [
+                  "金（金属量）",
+                  "Gold (contained metal)"
+                ],
+                "3,369 t Au",
+                "284 t Au"
+              ],
+              [
+                [
+                  "铝土矿",
+                  "Bauxite"
+                ],
+                "1,783 Mt",
+                "100.5 Mt"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "低品位矿的成本边界",
+          "Cost boundary of low-grade ore"
+        ],
+        "text": [
+          "假设每吨原矿处理成本30单位货币，回收率80%，金属净结算价值每千克5单位货币，忽略其他费用。每吨原矿的可回收金属收入必须至少达到30，才抵消假设处理成本；所得0.75%只是教学盈亏平衡品位，不是实际矿山的边界品位。",
+          "Assume processing costs 30 currency units per tonne of ore, 80% recovery, and net settlement value 5 per kg of metal, ignoring all other costs. Recoverable-metal revenue must reach 30 per tonne to cover this assumed cost. The resulting 0.75% is an illustrative break-even grade, not a real mine cutoff."
+        ],
+        "refs": [
+          "k04d_terms"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "g = 30/(1000 × 0.80 × 5) = 0.0075 = 0.75%",
+            "caption": [
+              "假设算例；g为质量分数",
+              "Illustrative; g is mass fraction"
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "矿石品位",
+      "ore grade"
     ]
   },
   {
@@ -497,7 +690,120 @@ export const mineralKnowledge = [
           "mi_key"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "矿物判别矩阵与实物复核",
+          "Diagnostic matrix and specimen checks"
+        ],
+        "text": [
+          "先对已知安全标本作非破坏观察，再根据检索键选择必要测试。照片来自真实馆藏而不是合成矿物图；同一矿物的色泽、晶形可变化。 XRD确认晶相，XRF提供元素数据，两者回答不同问题。不得在可疑有毒、放射性或纤维状标本上自行制作粉末。",
+          "Start with nondestructive observation of known-safe specimens, then select necessary tests using the identification key. Collection photographs are actual specimens, not generated mineral images. Color and habit vary. XRD identifies crystalline phases; XRF gives elemental data. Do not powder suspected toxic, radioactive or fibrous samples."
+        ],
+        "refs": [
+          "k04d_key",
+          "k04d_gallery",
+          "k04d_hematite",
+          "k04d_quartz"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "特征",
+                "Property"
+              ],
+              [
+                "对照",
+                "Comparison"
+              ],
+              [
+                "限制",
+                "Limitation"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "光泽",
+                  "Luster"
+                ],
+                [
+                  "石英玻璃光泽；金属矿可呈金属光泽",
+                  "Glassy quartz; metallic luster in some ores"
+                ],
+                [
+                  "风化会改变表面",
+                  "Weathering changes surface"
+                ]
+              ],
+              [
+                [
+                  "硬度",
+                  "Hardness"
+                ],
+                [
+                  "方解石3，石英7",
+                  "Calcite 3, quartz 7"
+                ],
+                [
+                  "混合矿不能取单值",
+                  "Mixed ores lack one value"
+                ]
+              ],
+              [
+                [
+                  "条痕",
+                  "Streak"
+                ],
+                [
+                  "赤铁矿红褐，磁铁矿黑",
+                  "Hematite red-brown; magnetite black"
+                ],
+                [
+                  "仅适合安全标本",
+                  "Known-safe samples only"
+                ]
+              ],
+              [
+                [
+                  "解理",
+                  "Cleavage"
+                ],
+                [
+                  "方解石菱面体；石英通常无解理",
+                  "Rhombohedral calcite; quartz normally lacks cleavage"
+                ],
+                [
+                  "观察现成断面",
+                  "Observe existing surfaces"
+                ]
+              ],
+              [
+                [
+                  "磁性",
+                  "Magnetism"
+                ],
+                [
+                  "磁铁矿常明显",
+                  "Magnetite often strongly magnetic"
+                ],
+                [
+                  "混矿也可被吸引",
+                  "Mixed ore may respond"
+                ]
+              ]
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "矿物检索",
+      "mineral identification"
     ]
   },
   {
@@ -637,7 +943,90 @@ export const mineralKnowledge = [
           "mi_nepa"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "含铁矿物的鉴别与选矿条件",
+          "Iron mineral comparison and beneficiation conditions"
+        ],
+        "text": [
+          "澳大利亚铁矿资料给出纯赤铁矿约70%、磁铁矿约72%、针铁矿约63%的理论含铁量，与前文化学计量一致。铁矿石产品还受磷、硫、硅铝杂质和水分制约；磁性可以筛选候选物，但不能替代总铁化验。赤铁矿馆藏图可直接查阅。",
+          "Australian mineral facts gives approximately 70%, 72%, and 63% iron in pure hematite, magnetite and goethite, consistent with stoichiometry. Products also depend on P, S, silica/alumina and moisture. Magnetic response screens candidates but does not replace total-iron assay. An actual hematite specimen is linked."
+        ],
+        "refs": [
+          "k04d_iron",
+          "k04d_hematite",
+          "k04d_gallery"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "矿相",
+                "Phase"
+              ],
+              [
+                "典型识别",
+                "Typical clues"
+              ],
+              [
+                "纯相Fe",
+                "Pure-phase Fe"
+              ],
+              [
+                "路线依据",
+                "Route basis"
+              ]
+            ],
+            "rows": [
+              [
+                "Fe₂O₃",
+                [
+                  "红褐条痕",
+                  "Red-brown streak"
+                ],
+                "≈70%",
+                [
+                  "解离、重力或磁响应试验",
+                  "Liberation and gravity/magnetic tests"
+                ]
+              ],
+              [
+                "Fe₃O₄",
+                [
+                  "黑色、强磁性常见",
+                  "Black, often strongly magnetic"
+                ],
+                "≈72%",
+                [
+                  "充分解离后磁选试验",
+                  "Magnetic test after liberation"
+                ]
+              ],
+              [
+                "FeO(OH)",
+                [
+                  "黄褐条痕",
+                  "Yellow-brown streak"
+                ],
+                "≈63%",
+                [
+                  "含水、黏土及分级试验",
+                  "Moisture, clay and classification tests"
+                ]
+              ]
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "赤铁矿",
+      "magnetite",
+      "goethite"
     ]
   },
   {
@@ -777,7 +1166,90 @@ export const mineralKnowledge = [
           "mi_process"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "氧化带与硫化矿的路线分流",
+          "Oxidized and sulfide ore routing"
+        ],
+        "text": [
+          "天然历史博物馆矿石馆藏展示赤铜矿与孔雀石共生；绿色外皮不代表整块铜矿石的品位。澳大利亚铜资料说明硫化矿常经浮选生产精矿。工业流程首先取得矿物相及铜品位，再比较矿物解离、回收率、杂质与冶金要求，氧化带和硫化矿可分批评价。",
+          "NHM ore specimens illustrate cuprite–malachite associations; green coating does not establish bulk grade. Australian copper information describes flotation of sulfide ores. Industrial route selection starts with mineral phases and Cu assay, then compares liberation, recovery, impurities and metallurgical requirements. Oxidized and sulfide material may be evaluated separately."
+        ],
+        "refs": [
+          "k04d_nhm",
+          "k04d_copper"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "候选矿物",
+                "Candidate"
+              ],
+              [
+                "外观线索",
+                "Visual clue"
+              ],
+              [
+                "复核对象",
+                "Verify"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "自然铜",
+                  "Native copper"
+                ],
+                [
+                  "铜红金属色、延展",
+                  "Copper-red, malleable"
+                ],
+                [
+                  "金属相、夹杂",
+                  "Metal phase, inclusions"
+                ]
+              ],
+              [
+                [
+                  "孔雀石/蓝铜矿",
+                  "Malachite/azurite"
+                ],
+                [
+                  "绿色或蓝色",
+                  "Green or blue"
+                ],
+                [
+                  "碳酸盐铜相和实际品位",
+                  "Carbonate phases and grade"
+                ]
+              ],
+              [
+                [
+                  "黄铜矿",
+                  "Chalcopyrite"
+                ],
+                [
+                  "黄铜色、可有氧化膜",
+                  "Brassy, may tarnish"
+                ],
+                [
+                  "硫化相、铜铁硫及伴生物",
+                  "Sulfide phases, Cu/Fe/S and associates"
+                ]
+              ]
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "氧化铜矿",
+      "copper sulfide"
     ]
   },
   {
@@ -915,7 +1387,93 @@ export const mineralKnowledge = [
           "mi_drain"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "多金属矿的共生关系",
+          "Polymetallic mineral associations"
+        ],
+        "text": [
+          "NHM实际矿石标本有闪锌矿与方铅矿共生；锡石也可能与其他重矿物一起富集。锡石重选可行性取决于已解离粒级；铅锌矿的分流必须依赖专业选矿试验和不同精矿化验。不得把含铅矿石在家庭环境粉碎或加热。2024澳大利亚锡储量113 kt Sn、产量11.3 kt Sn；锌储量15.56 Mt Zn、产量1.10 Mt Zn，均为金属量。",
+          "NHM ore specimens include sphalerite–galena intergrowths; cassiterite can occur with other dense minerals. Tin gravity separation depends on liberated size fractions. Lead/zinc routing requires professional beneficiation tests and separate concentrate assays. Do not crush or heat lead ore at home. Australian 2024 tin reserves and output were 113 and 11.3 kt Sn, zinc 15.56 and 1.10 Mt Zn, respectively, in contained-metal units."
+        ],
+        "refs": [
+          "k04d_nhm",
+          "k04d_tin",
+          "k04d_lead",
+          "k04d_reserve"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "矿物",
+                "Mineral"
+              ],
+              [
+                "识别线索",
+                "Clues"
+              ],
+              [
+                "专业验证",
+                "Professional verification"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "锡石 SnO₂",
+                  "Cassiterite"
+                ],
+                [
+                  "较重，常褐黑",
+                  "Dense, often brown-black"
+                ],
+                [
+                  "矿物相、粒级、重选试验",
+                  "Phase, sizing, gravity test"
+                ]
+              ],
+              [
+                [
+                  "方铅矿 PbS",
+                  "Galena"
+                ],
+                [
+                  "铅灰、立方解理",
+                  "Lead-gray, cubic cleavage"
+                ],
+                [
+                  "Pb及伴生Ag、杂质",
+                  "Pb, associated Ag, impurities"
+                ]
+              ],
+              [
+                [
+                  "闪锌矿 ZnS",
+                  "Sphalerite"
+                ],
+                [
+                  "树脂光泽、颜色多变",
+                  "Resinous, variable color"
+                ],
+                [
+                  "Zn、Fe和矿物嵌布",
+                  "Zn, Fe and intergrowth"
+                ]
+              ]
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "锡石",
+      "galena",
+      "sphalerite"
     ]
   },
   {
@@ -1061,7 +1619,91 @@ export const mineralKnowledge = [
           "mi_mcs"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "工业金属矿的证据与数据口径",
+          "Evidence and data basis for industrial metal ores"
+        ],
+        "text": [
+          "自然金与黄铁矿可能同为金黄色，但自然金具有延展性、较高密度，细粒金也可能肉眼不可见。铝土矿不是单矿物，其可利用性取决于含铝矿相、反应性硅和工艺。澳大利亚地球科学局按矿种分别发布资料；2024年金储量3369 t Au、铝土矿储量1783 Mt矿石，不可直接把两者作金属量比较。",
+          "Native gold and pyrite can both look golden, but native gold is malleable and dense; fine gold may be invisible. Bauxite is a mixture, with usability dependent on Al phases, reactive silica and process. Australian mineral facts covers individual commodities. The 2024 figures of 3,369 t Au and 1,783 Mt bauxite ore cannot be compared directly as metal mass."
+        ],
+        "refs": [
+          "k04d_gold",
+          "k04d_facts",
+          "k04d_reserve"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "矿类",
+                "Ore class"
+              ],
+              [
+                "关键数据",
+                "Key evidence"
+              ],
+              [
+                "常见误区",
+                "Common error"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "金银",
+                  "Au/Ag"
+                ],
+                [
+                  "代表样g/t及粒度分布",
+                  "Representative g/t and size distribution"
+                ],
+                [
+                  "亮点数量代替化验",
+                  "Counting shiny grains instead of assay"
+                ]
+              ],
+              [
+                [
+                  "铝土矿",
+                  "Bauxite"
+                ],
+                [
+                  "Al₂O₃、反应性硅、矿相",
+                  "Al₂O₃, reactive silica, phases"
+                ],
+                [
+                  "红土即铝土矿",
+                  "Any red soil is bauxite"
+                ]
+              ],
+              [
+                [
+                  "镍/锂/钨等",
+                  "Ni/Li/W etc."
+                ],
+                [
+                  "赋存矿物和适合路线",
+                  "Host mineral and suitable route"
+                ],
+                [
+                  "元素存在即经济可采",
+                  "Element presence implies economic mining"
+                ]
+              ]
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "铝土矿",
+      "gold grade"
     ]
   },
   {
@@ -1208,7 +1850,99 @@ export const mineralKnowledge = [
           "mi_stats"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "非金属原料按产品验收",
+          "Nonmetallic feedstock acceptance by product"
+        ],
+        "text": [
+          "非金属矿物的目标往往是物理或化学性能，而非提取金属。石英实物可查UNB馆藏，其他矿种可查澳大利亚矿产资料。天然原料须保留代表性样品及实验室结果；玻璃、陶瓷和肥料的杂质限制取决于产品规格，不设置无出处的统一纯度。",
+          "Nonmetallic minerals often serve a physical or chemical function rather than metal extraction. A quartz specimen is linked from UNB; Australian mineral facts covers other commodities. Keep representative samples and lab results. Glass, ceramic and fertilizer impurity limits depend on product specifications; no universal purity is asserted."
+        ],
+        "refs": [
+          "k04d_quartz",
+          "k04d_facts",
+          "k04d_key"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "原料",
+                "Feed"
+              ],
+              [
+                "拟定用途",
+                "Use"
+              ],
+              [
+                "需取得的检测",
+                "Required tests"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "石英砂",
+                  "Silica sand"
+                ],
+                [
+                  "玻璃",
+                  "Glass"
+                ],
+                "SiO₂, Fe₂O₃, size"
+              ],
+              [
+                [
+                  "黏土/长石",
+                  "Clay/feldspar"
+                ],
+                [
+                  "陶器与陶瓷",
+                  "Ceramics"
+                ],
+                [
+                  "矿相、塑性、烧成试样",
+                  "Phases, plasticity, fired sample"
+                ]
+              ],
+              [
+                [
+                  "石膏",
+                  "Gypsum"
+                ],
+                [
+                  "建材",
+                  "Construction"
+                ],
+                [
+                  "组成、含水、杂质",
+                  "Composition, moisture, impurities"
+                ]
+              ],
+              [
+                [
+                  "磷矿石",
+                  "Phosphate rock"
+                ],
+                [
+                  "肥料原料",
+                  "Fertilizer feed"
+                ],
+                "P₂O₅, contaminants"
+              ]
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "工业矿物",
+      "industrial minerals"
     ]
   },
   {
@@ -1345,7 +2079,91 @@ export const mineralKnowledge = [
           "mi_gas"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "煤级与油气储集条件",
+          "Coal rank and hydrocarbon accumulation"
+        ],
+        "text": [
+          "EIA将煤分为褐煤、次烟煤、烟煤和无烟煤。煤级描述煤化程度，具体热值仍需结合收到基水分及灰分检验。油气系统涉及烃源岩、运移、储集层与封闭；存在这些地质单元不等于发现商业油气田。图为概念剖面，不是可用于钻井的地层图。",
+          "EIA distinguishes lignite, subbituminous, bituminous and anthracite coal. Rank reflects coalification; usable heating value still depends on as-received moisture and ash. Petroleum systems involve source, migration, reservoir and seal; their presence does not establish a commercial discovery. The cross-section is conceptual, not a drilling model."
+        ],
+        "refs": [
+          "k04d_coal",
+          "k04d_oil",
+          "k04d_gas"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/minerals/petroleum-system.svg",
+            "alt": [
+              "油气地质系统概念",
+              "Petroleum system concept"
+            ],
+            "caption": [
+              "油气地质系统概念；非比例工程图。",
+              "Petroleum system concept; conceptual, not an engineering drawing."
+            ],
+            "credit": [
+              "项目原创示意",
+              "Original project diagram"
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "能源原料",
+                "Energy feed"
+              ],
+              [
+                "评价数据",
+                "Evaluation data"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "煤",
+                  "Coal"
+                ],
+                [
+                  "煤级、低位热值、灰分、水分、硫",
+                  "Rank, LHV, ash, moisture, sulfur"
+                ]
+              ],
+              [
+                [
+                  "原油",
+                  "Crude oil"
+                ],
+                [
+                  "原油性质、伴生气、专业储层评价",
+                  "Crude properties, associated gas, reservoir evaluation"
+                ]
+              ],
+              [
+                [
+                  "天然气",
+                  "Natural gas"
+                ],
+                [
+                  "组成、杂质、可采量、输送条件",
+                  "Composition, impurities, recoverability, transport"
+                ]
+              ]
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "煤级",
+      "petroleum system"
     ]
   },
   {
@@ -1499,7 +2317,38 @@ export const mineralKnowledge = [
           "mi_closure"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "从公开矿床数据到代表性样品",
+          "From public deposit records to representative samples"
+        ],
+        "text": [
+          "USMIN数据库和USGS矿床模型可作为美国示例的调查起点，Earth MRI提供区域地质、地球物理等资源评价背景。记录数据库版本、地质类型、样品位置、检测方法和不确定性；不能把矿点坐标当成准许采集或已证实储量。实验室质控可比较重复样、标准物质和空白。假设同一样品两个铜化验值1.80%与2.00%，相对百分差10.53%；是否可接受由方法和项目质量计划确定。",
+          "USMIN and USGS deposit models provide a US example starting point; Earth MRI supplies regional geological and geophysical context. Record database version, deposit type, sample location, analytical method and uncertainty. A deposit point is not permission to collect or proof of reserves. Lab QA may include duplicates, reference materials and blanks. Hypothetical duplicate Cu assays 1.80% and 2.00% give 10.53% relative percent difference; acceptance depends on the method and project QA plan."
+        ],
+        "refs": [
+          "k04d_usmin",
+          "k04d_earthmri",
+          "k04d_models"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "RPD = |1.80 − 2.00| / ((1.80 + 2.00)/2) × 100% = 10.53%",
+            "caption": [
+              "重复样假设算例",
+              "Hypothetical duplicate assay"
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "地质勘查",
+      "USMIN"
     ]
   },
   {
@@ -1654,7 +2503,106 @@ export const mineralKnowledge = [
           "mi_amd"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "方式选择及设施依赖",
+          "Method selection and infrastructure dependencies"
+        ],
+        "text": [
+          "开采方式首先取决于矿体几何、覆盖层、地下水和地质稳定性，其次比较矿废运输、设备、通风排水和环境责任。EPA的金属矿流程说明展示从开采、破磨到选矿与废物流的整体关联。剖面仅帮助理解空间关系；不用于边坡、支护或地下施工设计。",
+          "Method choice begins with deposit geometry, overburden, groundwater and geotechnical stability, followed by haulage, equipment, ventilation, dewatering and environmental obligations. EPA's metal-mine process describes the overall extraction, comminution, separation and waste streams. The diagram only illustrates spatial relationships, not slope or underground design."
+        ],
+        "refs": [
+          "k04d_process",
+          "k04d_models"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/minerals/mining-methods.svg",
+            "alt": [
+              "采矿方式概念剖面",
+              "Mining method concepts"
+            ],
+            "caption": [
+              "采矿方式概念剖面；非比例工程图。",
+              "Mining method concepts; conceptual, not an engineering drawing."
+            ],
+            "credit": [
+              "项目原创示意",
+              "Original project diagram"
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "方式",
+                "Method"
+              ],
+              [
+                "主要依赖",
+                "Dependencies"
+              ],
+              [
+                "限制",
+                "Constraints"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "露天",
+                  "Surface"
+                ],
+                [
+                  "道路、剥离、边坡监测",
+                  "Roads, stripping, slope monitoring"
+                ],
+                [
+                  "废石及占地",
+                  "Waste rock and footprint"
+                ]
+              ],
+              [
+                [
+                  "地下",
+                  "Underground"
+                ],
+                [
+                  "专业支护、通风、排水、运输",
+                  "Engineered support, ventilation, drainage, transport"
+                ],
+                [
+                  "地压、气体及应急",
+                  "Ground pressure, gases, emergencies"
+                ]
+              ],
+              [
+                [
+                  "砂矿",
+                  "Placer"
+                ],
+                [
+                  "粒级、重选及水管理",
+                  "Sizing, gravity separation, water management"
+                ],
+                [
+                  "河床生态、许可",
+                  "River ecology, permits"
+                ]
+              ]
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "露天矿",
+      "underground mining"
     ]
   },
   {
@@ -1794,7 +2742,54 @@ export const mineralKnowledge = [
           "mi_dust"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "破磨回路与实际能耗边界",
+          "Comminution circuit and measured energy boundary"
+        ],
+        "text": [
+          "颚式等设备用于降低粗块粒度，球磨等设备用于后续解离，分级粗粒可返回磨机。2021年铜矿球磨驱动研究报告旧式低速电机SAS驱动平均比能耗7.53 kWh/Mg（1 Mg=1 t）；该数值只对应论文讨论的驱动/磨机条件，不能当整个选厂电耗。现场应记录给料、产品粒度、处理量和计量边界。",
+          "Jaw-type crushers reduce coarse feed, grinding mills promote liberation, and classifier coarse fractions may return to grinding. A 2021 copper-ore mill drive study reports average specific energy of 7.53 kWh/Mg for the old low-speed SAS drive (1 Mg = 1 t). This is study-specific mill/drive energy, not whole-plant consumption. Record feed, product sizing, throughput and meter boundary."
+        ],
+        "refs": [
+          "k04d_process",
+          "k04d_energy"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/minerals/comminution.svg",
+            "alt": [
+              "破磨分级主流程",
+              "Comminution and classification"
+            ],
+            "caption": [
+              "破磨分级主流程；非比例工程图。",
+              "Comminution and classification; conceptual, not an engineering drawing."
+            ],
+            "credit": [
+              "项目原创示意",
+              "Original project diagram"
+            ]
+          },
+          {
+            "type": "formula",
+            "value": "E_specific = 753 kWh / 100 t = 7.53 kWh/t",
+            "caption": [
+              "仅演示相同单位换算；753 kWh与100 t是假设，不是论文原始测量",
+              "Unit example; 753 kWh and 100 t are hypothetical, not the paper's raw readings"
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "球磨",
+      "P80",
+      "comminution"
     ]
   },
   {
@@ -1952,7 +2947,89 @@ export const mineralKnowledge = [
           "mi_water"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "不同分选原理与回收率权衡",
+          "Separation principles and recovery trade-offs"
+        ],
+        "text": [
+          "重选依赖密度等运动差异，磁选依赖磁响应，浮选依赖表面性质。EPA流程说明及澳大利亚铜矿资料支持这些工艺分流。假设同样100 t原矿含铜2%，路线A得到8 t、20% Cu精矿，路线B得到5 t、30% Cu精矿。A回收80%，B回收75%；更高品位不一定意味着更多可回收铜。两路线均为假设，不是选矿厂实测。",
+          "Gravity uses differences in particle motion, magnetic separation uses magnetic response, and flotation uses surface properties. EPA process descriptions and Australian copper facts document these routes. For identical hypothetical 100 t feed at 2% Cu, route A produces 8 t at 20% Cu; B produces 5 t at 30% Cu. Recovery is 80% versus 75%. Higher grade does not necessarily recover more Cu. Neither route is measured plant data."
+        ],
+        "refs": [
+          "k04d_process",
+          "k04d_copper"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/minerals/beneficiation.svg",
+            "alt": [
+              "选矿路线与验证",
+              "Beneficiation and verification"
+            ],
+            "caption": [
+              "选矿路线与验证；非比例工程图。",
+              "Beneficiation and verification; conceptual, not an engineering drawing."
+            ],
+            "credit": [
+              "项目原创示意",
+              "Original project diagram"
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "假设路线",
+                "Illustrative route"
+              ],
+              [
+                "精矿量",
+                "Concentrate"
+              ],
+              [
+                "铜品位",
+                "Cu grade"
+              ],
+              [
+                "铜回收率",
+                "Recovery"
+              ]
+            ],
+            "rows": [
+              [
+                "A",
+                "8 t",
+                "20%",
+                "80%"
+              ],
+              [
+                "B",
+                "5 t",
+                "30%",
+                "75%"
+              ]
+            ]
+          },
+          {
+            "type": "formula",
+            "value": "R = Cc/(Ff) × 100%",
+            "caption": [
+              "干基质量和品位一致",
+              "Consistent dry-mass and grade basis"
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "重选",
+      "磁选",
+      "flotation"
     ]
   },
   {
@@ -2110,7 +3187,54 @@ export const mineralKnowledge = [
           "mi_closure"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "尾矿设施全生命周期及水量核对",
+          "Tailings lifecycle and water accounting"
+        ],
+        "text": [
+          "GISTM将尾矿管理视为贯穿选址、设计、运行、闭矿与后续管理的责任体系。EPA矿业排水规则及USGS矿山水质说明强调污染与排放需独立管理。假设日输入水120 m³，其中回收75 m³、蒸发15 m³、合规排出20 m³、设施库存增加10 m³，则收支闭合；若次日运行仍需120 m³、可用回水75 m³，新水需求45 m³。该算例不证明排放水质合规，不提供尾矿坝设计参数。",
+          "GISTM treats tailings management as a lifecycle responsibility spanning siting, design, operation, closure and aftercare. EPA effluent rules and USGS mining-water information distinguish pollution and discharge management. Hypothetical daily input is 120 m³: 75 recovered, 15 evaporated, 20 discharged subject to compliance, and 10 added to inventory. Balance closes; next-day demand of 120 with 75 usable recovered requires 45 m³ of makeup. This does not establish effluent compliance or provide dam design parameters."
+        ],
+        "refs": [
+          "k04d_tailings",
+          "k04d_effluent",
+          "k04d_amd"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/minerals/tailings-water.svg",
+            "alt": [
+              "尾矿与水量收支边界",
+              "Tailings and water balance"
+            ],
+            "caption": [
+              "尾矿与水量收支边界；非比例工程图。",
+              "Tailings and water balance; conceptual, not an engineering drawing."
+            ],
+            "credit": [
+              "项目原创示意",
+              "Original project diagram"
+            ]
+          },
+          {
+            "type": "formula",
+            "value": "120 = 75 + 15 + 20 + 10;  Q_makeup = 120 − 75 = 45 m³/d",
+            "caption": [
+              "假设日水量边界",
+              "Hypothetical daily water boundary"
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "尾矿水循环",
+      "tailings water balance"
     ]
   }
 ];
