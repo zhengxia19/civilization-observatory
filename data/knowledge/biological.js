@@ -151,6 +151,30 @@ export const biologicalSources = {
   "bio_herbs": [
     "UMN Extension · Growing herbs in home gardens",
     "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-herbs"
+  ],
+  "bio_d05_id": [
+    "UMN Extension · Tree identification field guide",
+    "https://trees.umn.edu/trees/tree-identification"
+  ],
+  "bio_d05_kew": [
+    "Kew · Broussonetia papyrifera — specimen and image collection",
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A850861-1/images"
+  ],
+  "bio_d05_dyes": [
+    "Cambridge University Botanic Garden · Botanic dyes — living collection",
+    "https://www.botanic.cam.ac.uk/collections/botanic-dyes/"
+  ],
+  "bio_d05_cdc26": [
+    "CDC MMWR · Amanita Species Mushroom Poisonings, Northern California, Nov 2025–Mar 2026",
+    "https://www.cdc.gov/mmwr/volumes/75/wr/mm7520a2.htm"
+  ],
+  "bio_d05_sample": [
+    "FAO · Resource assessment of non-wood forest products — sampling and inventory",
+    "https://www.fao.org/4/Y1457e/Y1457e10.htm"
+  ],
+  "bio_d05_monitor": [
+    "FAO · Resource assessment — permanent sample plots and yield monitoring",
+    "https://www.fao.org/4/y1457e/Y1457e08.htm"
   ]
 };
 export const biologicalKnowledge = [
@@ -299,8 +323,133 @@ export const biologicalKnowledge = [
           "bio_poison"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "资源识别卡与部位图",
+          "Field identification card and organ map"
+        ],
+        "text": [
+          "调查必须将物种、器官与产品分开：例如马铃薯块茎是变态茎而非根，棉纤维生于种子表面，构树纸浆原料为内皮。对照 OSU 植物器官资料及植物志记录叶序、叶脉、茎节、花果和完整植株，留存可靠来源的实物参考图；不凭局部外形判断可食性。资源分类不等于植物分类。",
+          "Separate species, organ and product: potato tubers are modified stems, cotton fibres occur on seeds and paper mulberry supplies inner bark. Use OSU morphology and regional flora to document leaf arrangement, venation, nodes, flowers/fruits and the whole plant, with authoritative specimen references; never infer edibility from a part's appearance. Resource classification is not taxonomy."
+        ],
+        "refs": [
+          "bio_parts",
+          "bio_tree",
+          "bio_d05_id",
+          "bio_d05_kew"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "器官",
+                "Organ"
+              ],
+              [
+                "代表来源",
+                "Example"
+              ],
+              [
+                "产品入口",
+                "Product route"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "茎/木质部",
+                  "Stem/wood"
+                ],
+                [
+                  "木材、竹秆",
+                  "Wood, bamboo culm"
+                ],
+                [
+                  "结构、木工 [[K08-01]]",
+                  "Structures, woodworking [[K08-01]]"
+                ]
+              ],
+              [
+                [
+                  "内皮/韧皮",
+                  "Inner bark/bast"
+                ],
+                [
+                  "构树、亚麻",
+                  "Paper mulberry, flax"
+                ],
+                [
+                  "纸浆、纺织 [[K17-02]]",
+                  "Pulp, textiles [[K17-02]]"
+                ]
+              ],
+              [
+                [
+                  "种子表面",
+                  "Seed surface"
+                ],
+                [
+                  "棉",
+                  "Cotton"
+                ],
+                [
+                  "纺纱 [[K12-02]]",
+                  "Spinning [[K12-02]]"
+                ]
+              ],
+              [
+                [
+                  "叶/果壳",
+                  "Leaf/husk"
+                ],
+                [
+                  "剑麻、椰棕",
+                  "Sisal, coir"
+                ],
+                [
+                  "粗纤维、编织",
+                  "Coarse fibre, weaving"
+                ]
+              ],
+              [
+                [
+                  "种仁/果肉",
+                  "Kernel/flesh"
+                ],
+                [
+                  "芝麻、橄榄",
+                  "Sesame, olive"
+                ],
+                [
+                  "油脂 [[K05-04]]",
+                  "Oils [[K05-04]]"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k05-01-guide.svg",
+            "alt": [
+              "材料分类和检查项目示意，非实物图",
+              "Material categories and checks; schematic, not specimen photograph"
+            ],
+            "caption": [
+              "原创双语分类示意；实物核对参见本节来源。",
+              "Original bilingual classification diagram; see cited sources for specimen references."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K05-02",
@@ -459,8 +608,53 @@ export const biologicalKnowledge = [
           "bio_inventory"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "木材与竹材横截面及分级",
+          "Cross-section and grading of wood and bamboo"
+        ],
+        "text": [
+          "木材选材先核实材种，再观察端面年轮、髓心、边心材、裂缝、节疤和纹理。竹材记录秆径、壁厚、节间长、节点及秆龄；不要把圆木的截面积计算直接套到中空竹秆。工程数据优先采用 USDA Wood Handbook 对具体材种和含水状态的试验；竹材须按具体品种和等级另取试验。采收量依据经营地块的更新监测，而非固定年龄。",
+          "Identify the species before inspecting end grain, growth rings, pith, sapwood/heartwood, cracks, knots and grain. For bamboo record diameter, wall thickness, internode length, nodes and age; a solid-log cross section is not valid for a hollow culm. Use USDA species- and moisture-specific engineering data and separately validated bamboo grades. Harvest is governed by monitored regeneration, not a universal age."
+        ],
+        "refs": [
+          "bio_wood",
+          "bio_moisture",
+          "bio_woodspecies",
+          "bio_bamboo",
+          "bio_d05_id"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "Awood = πD²/4\nAbamboo = π(D² − d²)/4",
+            "caption": [
+              "圆截面近似；D外径、d内径，单位一致。只计算几何面积，不推断承载强度。",
+              "Circular approximation, outer D and inner d in matching units. Geometric area only, not structural capacity."
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k05-02-guide.svg",
+            "alt": [
+              "材料分类和检查项目示意，非实物图",
+              "Material categories and checks; schematic, not specimen photograph"
+            ],
+            "caption": [
+              "原创双语分类示意；实物核对参见本节来源。",
+              "Original bilingual classification diagram; see cited sources for specimen references."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K05-03",
@@ -614,8 +808,118 @@ export const biologicalKnowledge = [
           "bio_coir"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "分离设备与纤维用途对照",
+          "Extraction equipment and end-use comparison"
+        ],
+        "text": [
+          "按产品反推原料和预处理：棉籽与纤维通过轧花分离；韧皮纤维需从茎组织分离，叶纤维以剥离为主，椰棕从果壳提取。FAO 对椰棕与剑麻、蕉麻的比较指出椰棕相对拉伸强度较低但浸水性能衰减较小。先统一湿度、标距、线密度和测试对象，才比较纤维与绳材性能。Kew 构树图像可作来源核对，不能代替现场鉴定。",
+          "Work backward from product requirements: ginning separates cotton lint from seed; bast separation releases stem fibres, leaf extraction removes surrounding tissue, and coir comes from husks. FAO compares coir with sisal/abaca: relatively lower tensile strength but less impairment after immersion. Match conditioning, gauge length, linear density and specimen type before comparing fibre/rope performance. Kew paper-mulberry images support provenance, not field identification."
+        ],
+        "refs": [
+          "bio_fibres",
+          "bio_coir",
+          "bio_d05_kew"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "原料",
+                "Feedstock"
+              ],
+              [
+                "设备/分离工序",
+                "Equipment/separation"
+              ],
+              [
+                "质量检查",
+                "Quality check"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "棉",
+                  "Cotton"
+                ],
+                [
+                  "除籽、梳理",
+                  "Ginning, carding"
+                ],
+                [
+                  "长度、异物",
+                  "Length, trash"
+                ]
+              ],
+              [
+                [
+                  "麻类韧皮",
+                  "Bast"
+                ],
+                [
+                  "剥取、受控沤制或脱胶、梳理",
+                  "Decortication, controlled retting or degumming, combing"
+                ],
+                [
+                  "残胶、束强力",
+                  "Residual gum, bundle strength"
+                ]
+              ],
+              [
+                [
+                  "剑麻",
+                  "Sisal"
+                ],
+                [
+                  "剥离、清洁、干燥",
+                  "Decortication, cleaning, drying"
+                ],
+                [
+                  "粗细、断裂",
+                  "Fineness, breaks"
+                ]
+              ],
+              [
+                [
+                  "椰棕",
+                  "Coir"
+                ],
+                [
+                  "果壳分离、清洗、干燥",
+                  "Husk separation, cleaning, drying"
+                ],
+                [
+                  "含水、湿态性能",
+                  "Moisture, wet performance"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k05-03-guide.svg",
+            "alt": [
+              "材料分类和检查项目示意，非实物图",
+              "Material categories and checks; schematic, not specimen photograph"
+            ],
+            "caption": [
+              "原创双语分类示意；实物核对参见本节来源。",
+              "Original bilingual classification diagram; see cited sources for specimen references."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K05-04",
@@ -774,8 +1078,118 @@ export const biologicalKnowledge = [
           "bio_resin"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "分离路线及批次收支",
+          "Separation routes and batch accounting"
+        ],
+        "text": [
+          "FAO 小型油料加工资料将压榨与工业溶剂提取区分；种皮薄的部分油料不必去壳，榨饼用途还取决于原料安全和残留。树脂、胶和乳胶采集需按树种、经营方案和产品规格确定，优先合法副产物及专业供应。不要通过燃烧、试尝或未知溶剂鉴别分泌物。",
+          "FAO distinguishes pressing from industrial solvent extraction; some thin-coated seeds do not require decortication, and cake use depends on safety and residues. Gum, resin and latex harvesting depends on species, management and product specification; prioritize legal by-products and professional supply. Do not identify exudates by burning, tasting or unknown solvents."
+        ],
+        "refs": [
+          "bio_oilpress",
+          "bio_gum",
+          "bio_resin"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "物料",
+                "Material"
+              ],
+              [
+                "分离方式",
+                "Separation"
+              ],
+              [
+                "检验/限制",
+                "Check/limit"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "种子油",
+                  "Seed oil"
+                ],
+                [
+                  "适配压榨、澄清",
+                  "Suitable pressing, clarification"
+                ],
+                [
+                  "含水、酸价、氧化；食品级另验",
+                  "Moisture, acid value, oxidation; food grade separately verified"
+                ]
+              ],
+              [
+                [
+                  "树脂",
+                  "Resin"
+                ],
+                [
+                  "来源明确的采收物分级",
+                  "Grade documented harvest"
+                ],
+                [
+                  "异物、软化行为",
+                  "Contamination, softening"
+                ]
+              ],
+              [
+                [
+                  "植物胶",
+                  "Gum"
+                ],
+                [
+                  "按等级纯化和分级",
+                  "Purification and grading"
+                ],
+                [
+                  "溶解性、黏度、卫生",
+                  "Solubility, viscosity, hygiene"
+                ]
+              ],
+              [
+                [
+                  "乳胶",
+                  "Latex"
+                ],
+                [
+                  "工业收集和稳定化",
+                  "Industrial collection and stabilization"
+                ],
+                [
+                  "固含量、凝聚、过敏风险",
+                  "Solids, coagulation, allergy risk"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k05-04-guide.svg",
+            "alt": [
+              "材料分类和检查项目示意，非实物图",
+              "Material categories and checks; schematic, not specimen photograph"
+            ],
+            "caption": [
+              "原创双语分类示意；实物核对参见本节来源。",
+              "Original bilingual classification diagram; see cited sources for specimen references."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K05-05",
@@ -942,8 +1356,118 @@ export const biologicalKnowledge = [
           "bio_manage"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "代表物种与色素/鞣质证据",
+          "Representative plants and pigment/tannin evidence"
+        ],
+        "text": [
+          "Cambridge 植物园活体染料收藏提供茜草、菘蓝、木犀草等历史染料植物的图文参照。比较染料须同时记录植物部位、提取介质、纤维类型与媒染条件；单宁含量应由适用分析方法获得，颜色深浅不是鞣质浓度。表中为研究对象而不是食用或用药建议。",
+          "Cambridge's living dye collection provides illustrated references for historical plants including madder, woad and weld. Dye comparisons must document plant part, extraction medium, fibre and mordant conditions; use suitable assays for tannin concentration rather than colour intensity. The examples are research materials, not food or medicine advice."
+        ],
+        "refs": [
+          "bio_d05_dyes",
+          "bio_dyegarden",
+          "bio_tannin"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "植物/部位",
+                "Plant/part"
+              ],
+              [
+                "候选用途",
+                "Potential use"
+              ],
+              [
+                "证据与检查",
+                "Evidence/check"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "茜草 Rubia tinctorum / 根",
+                  "Madder / root"
+                ],
+                [
+                  "红色染料",
+                  "Red dye"
+                ],
+                [
+                  "色牢度及色谱辨认",
+                  "Fastness and chromatographic identification"
+                ]
+              ],
+              [
+                [
+                  "菘蓝 Isatis tinctoria / 叶",
+                  "Woad / leaves"
+                ],
+                [
+                  "靛蓝类染料",
+                  "Indigo dye"
+                ],
+                [
+                  "色素转化和工艺条件",
+                  "Pigment conversion and process conditions"
+                ]
+              ],
+              [
+                [
+                  "木犀草 Reseda luteola / 地上部",
+                  "Weld / aerial parts"
+                ],
+                [
+                  "黄色染料",
+                  "Yellow dye"
+                ],
+                [
+                  "纤维适配、色牢度",
+                  "Fibre compatibility and fastness"
+                ]
+              ],
+              [
+                [
+                  "栎类树皮、虫瘿",
+                  "Oak bark, galls"
+                ],
+                [
+                  "单宁候选原料",
+                  "Candidate tannin source"
+                ],
+                [
+                  "物种、提取物含量及鞣制测试",
+                  "Species, extract assay and tanning test"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k05-05-guide.svg",
+            "alt": [
+              "材料分类和检查项目示意，非实物图",
+              "Material categories and checks; schematic, not specimen photograph"
+            ],
+            "caption": [
+              "原创双语分类示意；实物核对参见本节来源。",
+              "Original bilingual classification diagram; see cited sources for specimen references."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K05-06",
@@ -1098,8 +1622,118 @@ export const biologicalKnowledge = [
           "bio_hides"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "原料分级与卫生交接",
+          "Grading and sanitary handover"
+        ],
+        "text": [
+          "FAO 小反刍动物屠宰副产品资料说明生皮保存及分级的重要性；不同材料的保存不能混用。USDA 羊毛等级同时使用平均纤维直径和离散程度，例其最细等级条件之一为平均直径≤17.69 μm、标准差≤3.59 μm；这不是所有国家或所有毛种的标准。CDC 指出感染动物的皮、毛等即使外观正常也可能传播炭疽，未经可靠处理的未知来源原料拒收。",
+          "FAO small-ruminant by-product guidance describes preservation and grading of skins; methods differ by material. USDA wool grades consider both mean diameter and dispersion; one finest grade criterion is mean ≤17.69 μm and SD ≤3.59 μm, not a universal standard across breeds or countries. CDC notes infected animal hides and wool may carry anthrax despite normal appearance; reject unknown untreated sources."
+        ],
+        "refs": [
+          "bio_hides",
+          "bio_wool",
+          "bio_anthrax"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "部位",
+                "Part"
+              ],
+              [
+                "记录项",
+                "Records"
+              ],
+              [
+                "去向",
+                "Next process"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "生皮",
+                  "Hide"
+                ],
+                [
+                  "来源、厚度、伤损、保存",
+                  "Origin, thickness, damage, preservation"
+                ],
+                [
+                  "制革 [[K11-05]]",
+                  "Leather [[K11-05]]"
+                ]
+              ],
+              [
+                [
+                  "毛",
+                  "Wool"
+                ],
+                [
+                  "纤维直径、长度、杂质、净得率",
+                  "Diameter, length, impurities, clean yield"
+                ],
+                [
+                  "纺织 [[K12-03]]",
+                  "Textiles [[K12-03]]"
+                ]
+              ],
+              [
+                [
+                  "骨/角",
+                  "Bone/horn"
+                ],
+                [
+                  "组织类别、裂纹、卫生处理",
+                  "Tissue type, cracks, sanitation"
+                ],
+                [
+                  "工艺材料 [[K07-04]]",
+                  "Craft material [[K07-04]]"
+                ]
+              ],
+              [
+                [
+                  "筋",
+                  "Tendon"
+                ],
+                [
+                  "来源、组织完整性、卫生处理",
+                  "Origin, integrity, sanitation"
+                ],
+                [
+                  "胶原、连接材料研究",
+                  "Collagen and fastening research"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k05-06-guide.svg",
+            "alt": [
+              "材料分类和检查项目示意，非实物图",
+              "Material categories and checks; schematic, not specimen photograph"
+            ],
+            "caption": [
+              "原创双语分类示意；实物核对参见本节来源。",
+              "Original bilingual classification diagram; see cited sources for specimen references."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K05-07",
@@ -1242,8 +1876,83 @@ export const biologicalKnowledge = [
           "bio_poison"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "鉴定证据与近期中毒反例",
+          "Identification evidence and recent poisoning counterexample"
+        ],
+        "text": [
+          "食品原料必须经过可靠物种鉴定，并有针对部位、成熟阶段及加工条件的食用证据。药用证据需分别记录传统使用、实验研究和人体临床证据，不能据此自行确定剂量。CDC 2026 年报道北加州 2025 年11月至2026年3月的鹅膏属毒菇中毒调查，说明相似外形和既往采集经验不能保证安全。可核对标本图像和当地专家意见，但不把图像鉴定用于决定食用。",
+          "Food feedstocks require reliable taxonomic identification and evidence for the specific part, maturity and processing. Distinguish traditional use, experimental findings and human clinical evidence for medicinal plants; do not infer dosage. CDC's 2026 investigation of Amanita poisonings in northern California from Nov 2025 to Mar 2026 illustrates why resemblance and previous foraging experience do not ensure safety. Specimen images and local expert review aid documentation, not a decision to eat."
+        ],
+        "refs": [
+          "bio_med",
+          "bio_evidence",
+          "bio_d05_cdc26",
+          "bio_poison"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "证据",
+                "Evidence"
+              ],
+              [
+                "允许结论",
+                "Permitted conclusion"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "标本/检索表",
+                  "Voucher/key"
+                ],
+                [
+                  "支持物种身份，不证明可食",
+                  "Supports identity, not edibility"
+                ]
+              ],
+              [
+                [
+                  "可靠食品资料",
+                  "Reliable food reference"
+                ],
+                [
+                  "限定部位及加工条件",
+                  "Specific part and processing conditions"
+                ]
+              ],
+              [
+                [
+                  "传统药用记录",
+                  "Traditional use"
+                ],
+                [
+                  "历史使用线索，不证明疗效",
+                  "Historical evidence, not clinical efficacy"
+                ]
+              ],
+              [
+                [
+                  "临床和监管资料",
+                  "Clinical and regulatory evidence"
+                ],
+                [
+                  "专业评估依据，不能自行外推剂量",
+                  "Basis for expert assessment, no dose extrapolation"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K05-08",
@@ -1404,8 +2113,35 @@ export const biologicalKnowledge = [
           "bio_oil"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "含水率与储藏条件的实证边界",
+          "Moisture and storage evidence"
+        ],
+        "text": [
+          "UMN 北部美国粮食储藏建议：小麦存放少于6个月时含水率不高于14%，超过9个月时不高于13%；该建议需结合粮温、通风和当地气候，不适用于所有粮种、纤维、木材和食品。记录湿基与干基的区别；对相同干物质量，干燥后总质量下降不能全部算作材料损失。发现霉变、结露、虫害或异味须隔离评估，不以再次干燥证明食品安全。",
+          "UMN's northern US wheat storage guidance suggests ≤14% moisture for under six months and ≤13% for more than nine months; consider grain temperature, aeration and local climate, not a universal rule for grains, fibres, wood or foods. Distinguish wet and dry basis; mass decrease at constant dry matter is not necessarily material loss. Isolate and assess mould, condensation, pests or abnormal odour; redrying does not establish food safety."
+        ],
+        "refs": [
+          "bio_grainstore",
+          "bio_grain",
+          "bio_wooddry"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "Md = M0(1 − w0)\nM1 = Md/(1 − w1)",
+            "caption": [
+              "湿基含水率 w 以0–1表示；M为质量，Md为干物质量。假设无干物质损失。",
+              "Wet-basis moisture w is a fraction; M is mass, Md dry matter. Assumes no dry-matter loss."
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K05-09",
@@ -1579,7 +2315,35 @@ export const biologicalKnowledge = [
           "bio_regen"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "调查样地、年度回填与替代成本",
+          "Sample plots, annual review and substitution cost"
+        ],
+        "text": [
+          "FAO 非木质资源评估建议按物种分布、产品形态和地形选择抽样方法，并监测再生与采收频率。用固定样地重复记录数量、健康、产量和更新；稀有或斑块状物种不能用一次便利抽样推断整个区域。替代原料需同时满足功能、可采量、处理得率、能源及生态限制。假设样地10株每年产生合格可采部分0.5 kg/株，总量5 kg；不表示这5 kg可全部采走，仍需保留更新及生态份额。",
+          "FAO non-wood resource assessment matches sampling to species distribution, product form and terrain and monitors regeneration and harvest frequency. Revisit permanent plots for abundance, health, yield and recruitment; convenience samples cannot represent rare or patchy populations. Substitute feedstocks must satisfy function, sustainable availability, yield, energy and ecological constraints. In an illustrative plot of ten plants with 0.5 kg usable annual production each, gross production is 5 kg, not permission to take it all; retain regeneration and ecological allocations."
+        ],
+        "refs": [
+          "bio_d05_sample",
+          "bio_d05_monitor",
+          "bio_inventory",
+          "bio_manage"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "Mraw = Mgood / y\nCunit = (Craw + Cprocess + Ctransport + Cwaste) / Mgood",
+            "caption": [
+              "按同一合格产品质量与功能比较；y为合格得率，成本边界一致。",
+              "Compare equivalent functional output; y is usable yield and costs share a boundary."
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   }
 ];
