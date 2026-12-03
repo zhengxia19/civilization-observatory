@@ -155,6 +155,30 @@ export const woodSources = {
   "wd_fire": [
     "OSHA · Woodworking: Fire and Explosion",
     "https://www.osha.gov/etools/woodworking/safety-hazards/fire-explosion"
+  ],
+  "wd_d08_handbook": [
+    "USDA FPL · Wood Handbook, 2021",
+    "https://research.fs.usda.gov/fpl/wood-handbook"
+  ],
+  "wd_d08_dry": [
+    "USDA FPL · Drying and control of moisture content and dimensional changes",
+    "https://research.fs.usda.gov/treesearch/62261"
+  ],
+  "wd_d08_kerf": [
+    "Thomas & Buehlmann · Effect of Kerf Thickness on Hardwood Log Recovery (2022)",
+    "https://research.fs.usda.gov/treesearch/64164"
+  ],
+  "wd_d08_preserve": [
+    "USDA FPL · Wood preservatives",
+    "https://research.fs.usda.gov/treesearch/62259"
+  ],
+  "wd_d08_comp": [
+    "USDA FPL · Wood-based composite materials",
+    "https://research.fs.usda.gov/treesearch/62258"
+  ],
+  "wd_d08_fast": [
+    "USDA FPL · Fastenings",
+    "https://research.fs.usda.gov/treesearch/62253"
   ]
 };
 export const woodKnowledge = [
@@ -312,8 +336,77 @@ export const woodKnowledge = [
           "wd_hand"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "木材端面与选材记录",
+          "End-grain selection record"
+        ],
+        "text": [
+          "端面观察需区分髓心、年轮、边材、心材及裂纹；针叶材/阔叶材并不是硬度等级。USDA 手册第4章给出具体材种物性，径向与弦向收缩不同。对同规格件记录密度、含水率和纹理方向，承重材采用专业分级。",
+          "Inspect pith, growth rings, sapwood/heartwood and checks; softwood/hardwood is not a hardness grade. USDA handbook chapter 4 provides species-specific properties and different radial/tangential shrinkage. Record density, moisture and grain; structural timber requires professional grading."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "wd_d08_handbook",
+          "wd_d08_dry"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "项目",
+                "Item"
+              ],
+              [
+                "核查/比较",
+                "Check/comparison"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "材种与状态",
+                  "Species and state"
+                ],
+                [
+                  "材性表、含水率",
+                  "Property table, moisture"
+                ]
+              ],
+              [
+                [
+                  "端面与纹理",
+                  "End grain"
+                ],
+                [
+                  "裂纹、斜纹、节疤",
+                  "Checks, slope of grain, knots"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k08-01-deepening.svg",
+            "alt": [
+              "材料或结构概念图",
+              "Material or structure concept"
+            ],
+            "caption": [
+              "原创示意及检查项目，非实物照片或施工图。",
+              "Original concept and checks; not specimen photograph or engineering drawing."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K08-02",
@@ -472,8 +565,61 @@ export const woodKnowledge = [
           "wd_dust"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "制材路线与锯缝",
+          "Sawing routes and kerf"
+        ],
+        "text": [
+          "USDA 2022 LORCAT 研究考察锯缝厚度对硬木原木得率的影响；薄锯缝有减少损耗潜力，但锯偏、缺陷及边材也影响合格产量。径切板与弦切板的端面年轮方向不同；按用途及设备选择。例4件各120 mm、4道3 mm锯缝耗492 mm，不含修边。",
+          "USDA's 2022 LORCAT study examines kerf and hardwood recovery. Narrow kerfs may reduce losses, but sawing variation, defects and edging also affect accepted yield. Radial and tangential cuts differ in ring orientation. Four 120 mm parts with four 3 mm cuts consume 492 mm before trimming."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "wd_d08_kerf",
+          "wd_d08_handbook"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "项目",
+                "Item"
+              ],
+              [
+                "核查/比较",
+                "Check/comparison"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "劈材",
+                  "Splitting"
+                ],
+                [
+                  "顺纹、简单设备",
+                  "Along grain, simple tools"
+                ]
+              ],
+              [
+                [
+                  "锯解",
+                  "Sawing"
+                ],
+                [
+                  "尺寸、锯缝与得率",
+                  "Size, kerf, yield"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K08-03",
@@ -630,8 +776,87 @@ export const woodKnowledge = [
           "wd_emc"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "干燥缺陷与监测",
+          "Drying defects and monitoring"
+        ],
+        "text": [
+          "USDA 第13章讨论干燥与尺寸变化，第15章讨论防腐。风干按气候、板厚、垫条和堆放条件控制；窑干由适用计划控制温湿度。记录绝干基水分、端裂、翘曲、霉变及不同位置水分梯度。防腐首先避免持续潮湿，化学处理按认证用途而非通用配方。",
+          "USDA chapters 13 and 15 cover drying and preservation. Air drying depends on climate, thickness, stickers and stacking; kiln drying uses an appropriate schedule. Record dry-basis moisture, checks, warp, mould and gradients. Prevent sustained dampness first; chemical treatment requires approved use, not a universal recipe."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "wd_d08_dry",
+          "wd_d08_preserve"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "项目",
+                "Item"
+              ],
+              [
+                "核查/比较",
+                "Check/comparison"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "端裂",
+                  "End checks"
+                ],
+                [
+                  "端部干燥不均",
+                  "Uneven end drying"
+                ]
+              ],
+              [
+                [
+                  "翘曲",
+                  "Warp"
+                ],
+                [
+                  "纹理、收缩与支承",
+                  "Grain, shrinkage, support"
+                ]
+              ],
+              [
+                [
+                  "霉变",
+                  "Mould"
+                ],
+                [
+                  "水分、通风及卫生",
+                  "Moisture, ventilation, hygiene"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k08-03-deepening.svg",
+            "alt": [
+              "材料或结构概念图",
+              "Material or structure concept"
+            ],
+            "caption": [
+              "原创示意及检查项目，非实物照片或施工图。",
+              "Original concept and checks; not specimen photograph or engineering drawing."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K08-04",
@@ -800,8 +1025,61 @@ export const woodKnowledge = [
           "wd_dust"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "加工基准与尺寸链",
+          "Machining datum and dimensional chain"
+        ],
+        "text": [
+          "木工应先建立基准面与基准边，再量取成品线和加工余量。横纹与顺纹切削有不同崩边风险；试件检查平直、垂直及表面缺陷。目标20 mm板厚若两面各需去除1.5 mm，初坯至少23 mm，另计干燥和缺陷；不是通用加工余量。",
+          "Establish face and edge datums before marking final size and allowances. Across- and along-grain cutting have different breakout risks; inspect straightness, squareness and surface. A 20 mm board with 1.5 mm removal on each face needs at least 23 mm before other losses, an example not a universal allowance."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "wd_d08_handbook",
+          "wd_d08_dry"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "项目",
+                "Item"
+              ],
+              [
+                "核查/比较",
+                "Check/comparison"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "斧锛",
+                  "Axe/adze"
+                ],
+                [
+                  "粗加工、纹理",
+                  "Roughing, grain"
+                ]
+              ],
+              [
+                [
+                  "锯刨凿",
+                  "Saw/plane/chisel"
+                ],
+                [
+                  "形状、精整与测量",
+                  "Shape, finishing, measurement"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K08-05",
@@ -960,8 +1238,87 @@ export const woodKnowledge = [
           "wd_dry"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "榫卯、搭接及连接检查",
+          "Mortise, lap and joint checks"
+        ],
+        "text": [
+          "榫卯的传力受配合面、木纹、孔位和截面削弱影响；搭接便于定位但减小有效截面；销及螺钉可限制移动。USDA 第8章为机械紧固件参考，专业结构不能由简单几何图推算载重。非承重样品按对角线、直角、间隙及可拆卸性验收。",
+          "Mortise joints depend on bearing surfaces, grain, hole locations and reduced sections; lap joints locate parts but reduce effective sections; pins/screws restrain movement. USDA chapter 8 covers fastenings. Structural capacity cannot be inferred from a sketch; check diagonals, square, fit and disassembly for noncritical samples."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "wd_d08_fast",
+          "wd_d08_handbook"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "项目",
+                "Item"
+              ],
+              [
+                "核查/比较",
+                "Check/comparison"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "榫卯",
+                  "Mortise"
+                ],
+                [
+                  "几何配合",
+                  "Geometric fit"
+                ]
+              ],
+              [
+                [
+                  "搭接",
+                  "Lap"
+                ],
+                [
+                  "接触面积与截面",
+                  "Contact and section"
+                ]
+              ],
+              [
+                [
+                  "紧固",
+                  "Fastener"
+                ],
+                [
+                  "适配尺寸与材料",
+                  "Matching size and material"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k08-05-deepening.svg",
+            "alt": [
+              "材料或结构概念图",
+              "Material or structure concept"
+            ],
+            "caption": [
+              "原创示意及检查项目，非实物照片或施工图。",
+              "Original concept and checks; not specimen photograph or engineering drawing."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K08-06",
@@ -1119,8 +1476,77 @@ export const woodKnowledge = [
           "wd_hand"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "木桶结构与卫生验收",
+          "Coopered vessel and hygienic acceptance"
+        ],
+        "text": [
+          "桶板受箍约束形成闭合外壁，底板通过底槽及适配接合形成容器。木材湿胀可能影响接缝，但不能依靠持续渗漏或未知涂层解决密封；与陶罐相比木桶便于轻质大容量，陶罐耐清洗性与脆性不同。饮水接触材料与清洁性单独验证。",
+          "Staves are confined by hoops, and a bottom fitted into a groove forms the vessel. Swelling affects joints but persistent leaks or unknown coatings are not acceptable sealing solutions. Wood can provide lightweight large vessels; ceramics differ in brittleness and cleaning. Verify potable-water contact suitability separately."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "wd_d08_handbook",
+          "wd_d08_dry"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "项目",
+                "Item"
+              ],
+              [
+                "核查/比较",
+                "Check/comparison"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "木桶",
+                  "Wooden barrel"
+                ],
+                [
+                  "箍、接缝、清洁",
+                  "Hoops, seams, cleaning"
+                ]
+              ],
+              [
+                [
+                  "陶罐",
+                  "Ceramic vessel"
+                ],
+                [
+                  "吸水、釉面、破裂",
+                  "Absorption, glaze, fracture"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k08-06-deepening.svg",
+            "alt": [
+              "材料或结构概念图",
+              "Material or structure concept"
+            ],
+            "caption": [
+              "原创示意及检查项目，非实物照片或施工图。",
+              "Original concept and checks; not specimen photograph or engineering drawing."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K08-07",
@@ -1259,8 +1685,77 @@ export const woodKnowledge = [
           "wd_build"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "构件荷载路径",
+          "Load paths in timber frames"
+        ],
+        "text": [
+          "梁将荷载传至柱及基础，斜撑帮助限制框架侧移；连接、支撑和节点失效会使单独合格的构件不能形成安全结构。截面惯性矩矩形 I=bh³/12 仅为几何量，木材材性、荷载组合和规范还需专业设计。",
+          "Beams transfer loads to columns and foundations; bracing restrains racking. Connection or support failure can defeat sound individual members. Rectangular section I=bh³/12 is geometric only; properties, load combinations and codes require professional design."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "wd_d08_handbook",
+          "wd_d08_fast"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "项目",
+                "Item"
+              ],
+              [
+                "核查/比较",
+                "Check/comparison"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "受弯构件",
+                  "Bending member"
+                ],
+                [
+                  "截面与材料等级",
+                  "Section and grade"
+                ]
+              ],
+              [
+                [
+                  "连接",
+                  "Joint"
+                ],
+                [
+                  "受力、间隙、变形",
+                  "Load, clearance, deformation"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k08-07-deepening.svg",
+            "alt": [
+              "材料或结构概念图",
+              "Material or structure concept"
+            ],
+            "caption": [
+              "原创示意及检查项目，非实物照片或施工图。",
+              "Original concept and checks; not specimen photograph or engineering drawing."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K08-08",
@@ -1414,8 +1909,77 @@ export const woodKnowledge = [
           "wd_safe"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "木质机械件检查与替代",
+          "Wooden mechanical parts and substitutions"
+        ],
+        "text": [
+          "木轮、轴和齿轮对圆度、同轴度、耐磨及湿胀的要求不同。连接处局部承压与木材沿纹/横纹性质有关；机械试件记录空载转动、间隙、磨耗、负载与维护，现代交通或高负荷设备用额定部件。齿轮传动比 z2/z1 只给转速关系，不代表承载。",
+          "Wheels, shafts and gears require different roundness, concentricity, wear and moisture control. Local bearing depends on grain orientation. Document free rotation, clearance, wear, load and maintenance; use rated components for modern transport/high loads. Gear ratio z2/z1 gives speed relation, not capacity."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "wd_d08_handbook",
+          "wd_d08_fast"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "项目",
+                "Item"
+              ],
+              [
+                "核查/比较",
+                "Check/comparison"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "轮轴",
+                  "Wheel/axle"
+                ],
+                [
+                  "圆度、间隙与磨耗",
+                  "Roundness, clearance, wear"
+                ]
+              ],
+              [
+                [
+                  "齿轮",
+                  "Gear"
+                ],
+                [
+                  "齿形、啮合与纹理",
+                  "Tooth profile, mesh, grain"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k08-08-deepening.svg",
+            "alt": [
+              "材料或结构概念图",
+              "Material or structure concept"
+            ],
+            "caption": [
+              "原创示意及检查项目，非实物照片或施工图。",
+              "Original concept and checks; not specimen photograph or engineering drawing."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K08-09",
@@ -1577,7 +2141,71 @@ export const woodKnowledge = [
           "wd_panelmech"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "工程木材与边角料物料流",
+          "Engineered wood and residues"
+        ],
+        "text": [
+          "USDA 第11章区分胶合板、OSB、层积材和胶合木等。单板交错铺设、定向刨片及纤维板的原料形态不同；胶黏剂、热压、尺寸和含水检验按相应产品规范。回收边角料须分出处理木、胶合板、污染及清洁木料，不能混作燃料。",
+          "USDA chapter 11 distinguishes plywood, OSB, laminated veneer lumber and glued laminated timber. Veneers, oriented strands and fibreboards use different feedstocks; adhesives, pressing, dimensions and moisture testing follow product specifications. Separate treated, bonded, contaminated and clean residues; do not mix them as fuel."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "wd_d08_comp",
+          "wd_d08_handbook",
+          "wd_d08_preserve"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "项目",
+                "Item"
+              ],
+              [
+                "核查/比较",
+                "Check/comparison"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "胶合板",
+                  "Plywood"
+                ],
+                [
+                  "单板、方向、胶合",
+                  "Veneer, direction, bonds"
+                ]
+              ],
+              [
+                [
+                  "OSB/纤维板",
+                  "OSB/fibreboard"
+                ],
+                [
+                  "刨片或纤维、压制",
+                  "Strands/fibre, pressing"
+                ]
+              ],
+              [
+                [
+                  "胶合木",
+                  "Glulam"
+                ],
+                [
+                  "层板、结构分级",
+                  "Laminations, structural grade"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   }
 ];

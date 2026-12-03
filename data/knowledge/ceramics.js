@@ -195,6 +195,46 @@ export const ceramicSources = {
   "ce_catalog": [
     "SCHOTT · Optical Glass product catalog",
     "https://us.shop.schott.com/advanced-optics/en/Optical-Glass/c/optical-glass"
+  ],
+  "ce_d09_clay": [
+    "USGS · Clays Statistics and Information",
+    "https://www.usgs.gov/centers/national-minerals-information-center/clays-statistics-and-information"
+  ],
+  "ce_d09_acers": [
+    "American Ceramic Society · Branches of Ceramics",
+    "https://ceramics.org/about/what-are-ceramics/branches-of-ceramics/"
+  ],
+  "ce_d09_dry": [
+    "Ceramic Arts Network · Hints for even drying",
+    "https://ceramicartsnetwork.org/daily/article/Protecting-Your-Pottery-and-Ceramic-Sculpture-Hints-for-Even-Drying"
+  ],
+  "ce_d09_maturity": [
+    "Ceramic Arts Network · Stoneware Maturity",
+    "https://ceramicartsnetwork.org/ceramics-monthly/ceramics-monthly-article/Techno-File-Stoneware-Maturity"
+  ],
+  "ce_d09_fda": [
+    "FDA · Questions and Answers on Lead-Glazed Traditional Pottery",
+    "https://www.fda.gov/food/environmental-contaminants-food/questions-and-answers-lead-glazed-traditional-pottery"
+  ],
+  "ce_d09_refr": [
+    "American Ceramic Society · Industrial ceramic products and refractories",
+    "https://ceramics.org/about/what-are-ceramics/industry/"
+  ],
+  "ce_d09_glass": [
+    "Corning · How Glass is Made",
+    "https://www.corning.com/worldwide/en/innovation/materials-science/glass/how-glass-made.html"
+  ],
+  "ce_d09_core": [
+    "Corning Museum of Glass · Core forming",
+    "https://allaboutglass.cmog.org/definition/core-forming"
+  ],
+  "ce_d09_float": [
+    "Pilkington · The Float Process Step by Step",
+    "https://www.pilkington.com/en-us/united-states-and-canada/knowledge-hub-selection/architectural-and-technical-glass-knowledge-hub/learn-about-glass-technology/the-float-process/the-float-process-step-by-step"
+  ],
+  "ce_d09_opt": [
+    "SCHOTT · Optical glass catalog",
+    "https://us.shop.schott.com/advanced-optics/en/Optical-Glass/c/optical-glass"
   ]
 };
 export const ceramicKnowledge = [
@@ -356,8 +396,71 @@ export const ceramicKnowledge = [
           "ce_fda"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "黏土原料类别与试样",
+          "Clay categories and test specimens"
+        ],
+        "text": [
+          "USGS 以矿物组成、塑性、吸水和烧成性能等区分不同黏土，普通黏土常用于砖和建材，球黏土用于陶瓷，耐火黏土用于耐火材料。湿捏仅为初筛；记录产地、夹杂、干燥收缩、试烧及吸水率，未知矿物粉尘需控制。",
+          "USGS distinguishes clay types by mineralogy, plasticity, absorption and firing behaviour; common clay serves brick/building materials, ball clay ceramics, fire clay refractories. Hand testing is screening only; document provenance, inclusions, drying shrinkage, firing test and absorption; control unknown mineral dust."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "ce_d09_clay",
+          "ce_d09_acers"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "项目",
+                "Item"
+              ],
+              [
+                "核查/比较",
+                "Check/comparison"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "球黏土",
+                  "Ball clay"
+                ],
+                [
+                  "陶瓷原料候选",
+                  "Ceramic feedstock"
+                ]
+              ],
+              [
+                [
+                  "普通黏土",
+                  "Common clay"
+                ],
+                [
+                  "砖瓦候选",
+                  "Brick/tile candidate"
+                ]
+              ],
+              [
+                [
+                  "耐火黏土",
+                  "Fire clay"
+                ],
+                [
+                  "耐火用途候选",
+                  "Refractory candidate"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K09-02",
@@ -508,8 +611,77 @@ export const ceramicKnowledge = [
           "ce_dry"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "成形路线与壁厚",
+          "Forming routes and wall thickness"
+        ],
+        "text": [
+          "手捏及盘筑不依赖旋转设备，泥板和模具便于重复几何，拉坯需要旋转平台和合适坯料，工业注浆、压制和挤出需要相应模具及控制。比较同一产品的壁厚、圆度、裂纹、劳动与废品率，不以工艺名称判定质量。",
+          "Pinching/coiling need no rotating equipment; slabs and moulds repeat geometry, wheel throwing needs a rotating platform and suitable body, and industrial casting/pressing/extrusion require controls. Compare thickness, roundness, cracks, labour and reject rates for equivalent output."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "ce_d09_acers",
+          "ce_d09_dry"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "项目",
+                "Item"
+              ],
+              [
+                "核查/比较",
+                "Check/comparison"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "手捏/盘筑",
+                  "Pinch/coil"
+                ],
+                [
+                  "低设备、形状灵活",
+                  "Low equipment, flexible shape"
+                ]
+              ],
+              [
+                [
+                  "模具/拉坯",
+                  "Mould/wheel"
+                ],
+                [
+                  "重复性或旋转对称",
+                  "Repeatability or symmetry"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k09-02-deepening.svg",
+            "alt": [
+              "材料或结构概念图",
+              "Material or structure concept"
+            ],
+            "caption": [
+              "原创示意及检查项目，非实物照片或施工图。",
+              "Original concept and checks; not specimen photograph or engineering drawing."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K09-03",
@@ -669,8 +841,87 @@ export const ceramicKnowledge = [
           "ce_cone"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "干燥、烧成及冷却缺陷",
+          "Drying, firing and cooling defects"
+        ],
+        "text": [
+          "陶坯水分迁移不均会导致收缩差和裂缝；烧成热历程取决于坯料、尺寸、窑型和温度时间。测温锥反映热作用而非单一瞬时温度。假设湿长100 mm、干长94 mm、烧后90 mm，干燥收缩6%、总收缩10%，不能把两阶段百分数简单相加。",
+          "Uneven moisture migration causes differential shrinkage and cracking; firing history depends on body, dimensions, kiln and temperature/time. Cones indicate heatwork, not instantaneous temperature alone. Hypothetical wet 100 mm, dry 94 mm and fired 90 mm give 6% drying and 10% total shrinkage; stage percentages are not simply additive."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "ce_d09_dry",
+          "ce_d09_maturity"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "项目",
+                "Item"
+              ],
+              [
+                "核查/比较",
+                "Check/comparison"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "干裂",
+                  "Dry cracks"
+                ],
+                [
+                  "水分及厚度差",
+                  "Moisture/thickness gradients"
+                ]
+              ],
+              [
+                [
+                  "变形",
+                  "Warp"
+                ],
+                [
+                  "成形、热工及支承",
+                  "Forming, heatwork, support"
+                ]
+              ],
+              [
+                [
+                  "冷裂",
+                  "Cooling cracks"
+                ],
+                [
+                  "热应力",
+                  "Thermal stresses"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k09-03-deepening.svg",
+            "alt": [
+              "材料或结构概念图",
+              "Material or structure concept"
+            ],
+            "caption": [
+              "原创示意及检查项目，非实物照片或施工图。",
+              "Original concept and checks; not specimen photograph or engineering drawing."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K09-04",
@@ -814,8 +1065,61 @@ export const ceramicKnowledge = [
           "ce_test"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "烧结与吸水率检验",
+          "Sintering and water absorption"
+        ],
+        "text": [
+          "Ceramic Arts Network 的炻器成熟度文章强调坯体成熟需结合吸水、变形和配方，而非只看标称烧成温度；陶器、炻器、瓷器的产品分类标准可能不同。试样按适用方法测干重及饱和重；100 g干样吸水后104 g为4%吸水率的假设演算，不是分类标准。",
+          "Stoneware maturity depends on absorption, deformation and body formulation, not nominal temperature alone. Product classifications vary. Determine dry and saturated masses by an applicable method; a hypothetical 100 g dry and 104 g saturated specimen gives 4% absorption, not a classification threshold."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "ce_d09_maturity",
+          "ce_d09_acers"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "项目",
+                "Item"
+              ],
+              [
+                "核查/比较",
+                "Check/comparison"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "陶器",
+                  "Earthenware"
+                ],
+                [
+                  "按吸水与用途",
+                  "By absorption and use"
+                ]
+              ],
+              [
+                [
+                  "炻器/瓷器",
+                  "Stoneware/porcelain"
+                ],
+                [
+                  "按成熟度、性能与规范",
+                  "Maturity, properties, specification"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K09-05",
@@ -956,8 +1260,77 @@ export const ceramicKnowledge = [
           "ce_dust"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "坯釉匹配及食品接触",
+          "Body–glaze fit and food contact"
+        ],
+        "text": [
+          "釉层与坯体在热膨胀、附着及化学耐久上须匹配。FDA 指出传统陶器即使标称无铅，也可能存在可萃取铅超标；外观或标签不能代替合格检测。记录配方、批次、釉面裂纹、适用迁移测试及产品用途，不提供含有害成分的配方。",
+          "Glaze and body must match in expansion, adhesion and chemical durability. FDA reports that even traditional pottery labelled lead-free may have excessive extractable lead; appearance/label is not testing. Record formulation, batch, crazing, applicable migration tests and intended use; no hazardous formulations."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "ce_d09_fda",
+          "ce_d09_acers"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "项目",
+                "Item"
+              ],
+              [
+                "核查/比较",
+                "Check/comparison"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "开片",
+                  "Crazing"
+                ],
+                [
+                  "热膨胀差、检验",
+                  "Expansion mismatch, test"
+                ]
+              ],
+              [
+                [
+                  "食品接触",
+                  "Food contact"
+                ],
+                [
+                  "迁移检测和法规",
+                  "Migration testing and rules"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k09-05-deepening.svg",
+            "alt": [
+              "材料或结构概念图",
+              "Material or structure concept"
+            ],
+            "caption": [
+              "原创示意及检查项目，非实物照片或施工图。",
+              "Original concept and checks; not specimen photograph or engineering drawing."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K09-06",
@@ -1102,8 +1475,87 @@ export const ceramicKnowledge = [
           "ce_shock"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "炉衬、坩埚与耐火选择",
+          "Lining, crucible and refractory selection"
+        ],
+        "text": [
+          "ACerS 将耐火产品分为砖块、整体不定形及坩埚等特种形状。炉衬承受气氛、渣蚀和热循环，坩埚直接接触熔体，保温层关注热损；耐火度不能替代抗热震、荷重软化和相容性测试。实际高温设备由专业材料和工程设计确定。",
+          "ACerS groups refractories into bricks/shapes, monoliths and special products such as crucibles. Linings see atmosphere, slag and thermal cycles; crucibles contact melts; insulation limits heat loss. Refractoriness is not thermal shock, load softening or compatibility. High-temperature systems require professional design."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "ce_d09_refr",
+          "ce_d09_acers"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "项目",
+                "Item"
+              ],
+              [
+                "核查/比较",
+                "Check/comparison"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "炉衬",
+                  "Lining"
+                ],
+                [
+                  "热震、气氛、渣蚀",
+                  "Thermal shock, atmosphere, slag"
+                ]
+              ],
+              [
+                [
+                  "坩埚",
+                  "Crucible"
+                ],
+                [
+                  "熔体相容性",
+                  "Melt compatibility"
+                ]
+              ],
+              [
+                [
+                  "保温层",
+                  "Insulation"
+                ],
+                [
+                  "热导率及工况",
+                  "Conductivity, service"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k09-06-deepening.svg",
+            "alt": [
+              "材料或结构概念图",
+              "Material or structure concept"
+            ],
+            "caption": [
+              "原创示意及检查项目，非实物照片或施工图。",
+              "Original concept and checks; not specimen photograph or engineering drawing."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K09-07",
@@ -1247,8 +1699,71 @@ export const ceramicKnowledge = [
           "ce_dust"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "玻璃原料功能与配料口径",
+          "Glass ingredient functions and batch basis"
+        ],
+        "text": [
+          "Corning 说明钠钙玻璃中硅质网络、钠助熔和钙稳定作用；不能把原料质量百分数直接当烧后氧化物百分数，碳酸盐分解释放气体。记录硅砂纯度、铁杂质、碎玻璃来源和最终产品化学分析，不提供无依据的通用配方。",
+          "Corning explains silica network, soda flux and lime stabilization in soda-lime glass. Raw batch percentages differ from fired oxide percentages because carbonates release gases. Record sand purity, iron impurities, cullet provenance and product chemistry; no universal formulation."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "ce_d09_glass",
+          "ce_d09_acers"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "项目",
+                "Item"
+              ],
+              [
+                "核查/比较",
+                "Check/comparison"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "硅质",
+                  "Silica"
+                ],
+                [
+                  "玻璃网络",
+                  "Network"
+                ]
+              ],
+              [
+                [
+                  "钠/钙组分",
+                  "Soda/lime"
+                ],
+                [
+                  "助熔、稳定",
+                  "Flux, stabilization"
+                ]
+              ],
+              [
+                [
+                  "碎玻璃",
+                  "Cullet"
+                ],
+                [
+                  "相容性、污染",
+                  "Compatibility, contamination"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K09-08",
@@ -1403,8 +1918,77 @@ export const ceramicKnowledge = [
           "ce_anneal"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "芯模与浮法的真实案例",
+          "Core forming and float-glass cases"
+        ],
+        "text": [
+          "Corning Museum 描述芯模法在支撑芯上成形、退火后移除芯。Pilkington 美国技术页的浮法例给出玻璃约1100°C进入锡槽、约600°C离开后进入退火段；这是特定现代工业流程描述，不可套用于传统窑或小型装置。记录残余应力、气泡、夹杂、厚度及光学缺陷。",
+          "Corning Museum describes forming around a supported core, removing it after annealing. Pilkington's US float-process page describes entry to tin bath about 1100°C and exit about 600°C before annealing; this industrial example is not a traditional-kiln or small-device specification. Inspect residual stress, bubbles, inclusions, thickness and optical defects."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "ce_d09_core",
+          "ce_d09_float"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "项目",
+                "Item"
+              ],
+              [
+                "核查/比较",
+                "Check/comparison"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "芯模",
+                  "Core forming"
+                ],
+                [
+                  "支撑芯、退火",
+                  "Core, anneal"
+                ]
+              ],
+              [
+                [
+                  "浮法",
+                  "Float process"
+                ],
+                [
+                  "熔炉、锡槽、退火窑",
+                  "Melter, tin bath, lehr"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k09-08-deepening.svg",
+            "alt": [
+              "材料或结构概念图",
+              "Material or structure concept"
+            ],
+            "caption": [
+              "原创示意及检查项目，非实物照片或施工图。",
+              "Original concept and checks; not specimen photograph or engineering drawing."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K09-09",
@@ -1566,7 +2150,70 @@ export const ceramicKnowledge = [
           "ce_optical"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "功能陶瓷和光学玻璃检验",
+          "Technical ceramic and optical glass verification"
+        ],
+        "text": [
+          "ACerS 的功能分类涵盖耐磨、绝缘、光学、过滤及生物材料。光学玻璃目录以折射率nd与阿贝数vd等指标区分牌号，另需均匀性、透过率、气泡和应力；普通窗玻璃不能自动替代精密光学件。陶瓷测试需匹配实际功能和加工精度。",
+          "ACerS describes technical ceramics for wear, insulation, optics, filtration and biomedical uses. Optical-glass catalogues distinguish grades by nd and Abbe number vd, plus uniformity, transmission, bubbles and stress. Ordinary window glass is not a precision optical substitute. Match ceramic tests to the function and tolerance."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "ce_d09_acers",
+          "ce_d09_opt"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "项目",
+                "Item"
+              ],
+              [
+                "核查/比较",
+                "Check/comparison"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "电绝缘件",
+                  "Insulator"
+                ],
+                [
+                  "耐压、缺陷及材料",
+                  "Dielectric strength, defects, material"
+                ]
+              ],
+              [
+                [
+                  "耐磨件",
+                  "Wear part"
+                ],
+                [
+                  "硬度、磨耗、韧性",
+                  "Hardness, wear, toughness"
+                ]
+              ],
+              [
+                [
+                  "光学件",
+                  "Optic"
+                ],
+                [
+                  "折射率、色散、均匀性",
+                  "Index, dispersion, uniformity"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   }
 ];
