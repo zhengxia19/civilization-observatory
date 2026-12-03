@@ -39,6 +39,70 @@ export const healthSources = {
   "k22_uhc": [
     "WHO Universal Health Coverage",
     "https://www.who.int/news-room/questions-and-answers/item/q-a-universal-health-coverage"
+  ],
+  "k22_d1": [
+    "MedlinePlus: vital signs",
+    "https://www.medlineplus.gov/ency/article/002341.htm"
+  ],
+  "k22_d2": [
+    "WHO healthy diet",
+    "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+  ],
+  "k22_d3": [
+    "WHO/UNICEF JMP health facility WASH report, 2015–2025",
+    "https://www.who.int/publications/m/item/progress-on-water--sanitation--hygiene--environmental-cleaning-and-waste-management-in-health-care-facilities-2015-2025"
+  ],
+  "k22_d4": [
+    "WHO sanitation",
+    "https://www.who.int/news-room/fact-sheets/detail/sanitation"
+  ],
+  "k22_d5": [
+    "CDC standard precautions",
+    "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html"
+  ],
+  "k22_d6": [
+    "CDC transmission-based precautions",
+    "https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html"
+  ],
+  "k22_d7": [
+    "WHO Basic Emergency Care programme",
+    "https://www.who.int/teams/integrated-health-services/clinical-services-and-systems/emergency-and-critical-care/bec"
+  ],
+  "k22_d8": [
+    "NCCIH herb-drug interactions",
+    "https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions-science"
+  ],
+  "k22_d9": [
+    "CDC steam sterilization guidance",
+    "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/steam-sterilization.html"
+  ],
+  "k22_d10": [
+    "CDC disinfection/sterilization recommendations",
+    "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/summary-recommendations.html"
+  ],
+  "k22_d11": [
+    "WHO laboratory quality stepwise implementation",
+    "https://extranet.who.int/lqsi/content/homepage"
+  ],
+  "k22_d12": [
+    "WHO pharmaceutical quality assurance, GMP compendium, 10th ed.",
+    "https://www.who.int/publications/i/item/9789240086081"
+  ],
+  "k22_d13": [
+    "WHO vaccine supply chain",
+    "https://www.who.int/teams/immunization-vaccines-and-biologicals/essential-programme-on-immunization/supply-chain"
+  ],
+  "k22_d14": [
+    "WHO vaccine controlled temperature chain",
+    "https://www.who.int/teams/immunization-vaccines-and-biologicals/essential-programme-on-immunization/supply-chain/controlled-temperature-chain-%28ctc%29"
+  ],
+  "k22_d15": [
+    "WHO Global Health Estimates",
+    "https://www.who.int/data/global-health-estimates"
+  ],
+  "k22_d16": [
+    "WHO UHC fact sheet",
+    "https://www.who.int/news-room/fact-sheets/detail/universal-health-coverage-%28uhc%29"
   ]
 };
 export const healthKnowledge = [
@@ -120,8 +184,71 @@ export const healthKnowledge = [
           "k22_uhc"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "体征测量及解释",
+          "Vital signs and interpretation"
+        ],
+        "text": [
+          "MedlinePlus列出健康成人静息脉搏参考范围60–100次/min；年龄、运动、发热和药物均影响读数，不能将此值用于所有人。体温需记录测量部位和仪器，血压需适配袖带和规范测量。营养状态、感染症状与体征分别记录，异常或持续症状由专业人员评估。",
+          "MedlinePlus lists 60–100 beats/min as an adult resting pulse reference; age, activity, fever and drugs alter readings. Record temperature site and instrument; use appropriate blood-pressure cuffs and technique. Record nutrition, symptoms and vital signs separately; persistent or concerning abnormalities require professional assessment."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k22_d1",
+          "k22_d2"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "脉搏",
+                  "Pulse"
+                ],
+                [
+                  "频率、节律、静息条件",
+                  "Rate, rhythm, rest"
+                ]
+              ],
+              [
+                [
+                  "体温",
+                  "Temperature"
+                ],
+                [
+                  "部位与方法",
+                  "Site and method"
+                ]
+              ],
+              [
+                [
+                  "营养",
+                  "Nutrition"
+                ],
+                [
+                  "饮食、体重趋势、必要检验",
+                  "Diet, weight trends, relevant tests"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K22-02",
@@ -202,8 +329,77 @@ export const healthKnowledge = [
           "k22_water"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "水、洗手与可达性",
+          "Water, hand hygiene and access"
+        ],
+        "text": [
+          "安全饮水链从受保护水源、适用处理到洁净储存与分配，按K02验证。洗手设施须有水、肥皂、排水及维护责任，不以安装数量代替实际可用性。WHO/UNICEF JMP 2015–2025医疗机构报告将水、卫生、个人卫生、环境清洁和废物服务分别统计。",
+          "Safe water requires protected source, suitable treatment, clean storage and distribution, verified under K02. Handwashing stations need water, soap, drainage and maintenance, not merely installed fixtures. WHO/UNICEF's 2015–2025 facility report separates water, sanitation, hygiene, cleaning and waste services."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k22_d3",
+          "k22_d5"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "供水",
+                  "Water"
+                ],
+                [
+                  "水源、水质及中断记录",
+                  "Source, quality, interruptions"
+                ]
+              ],
+              [
+                [
+                  "洗手",
+                  "Handwashing"
+                ],
+                [
+                  "水、肥皂、排水、可达",
+                  "Water, soap, drainage, access"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k22-02-process.svg",
+            "alt": [
+              "水、洗手与可达性",
+              "Water, hand hygiene and access"
+            ],
+            "caption": [
+              "服务与质量控制概念图，不代替医疗规程",
+              "Service and quality-control schematic, not a clinical protocol"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K22-03",
@@ -287,8 +483,77 @@ export const healthKnowledge = [
           "k22_waste"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "卫生系统边界",
+          "Sanitation system boundaries"
+        ],
+        "text": [
+          "WHO指出卫生设施须安全管理排泄物，避免污染水、食物和生活环境。旱厕、化粪设施、管网与集中处理的工程前提不同；按地下水、洪涝、人口密度、土地和运维能力选择。生活垃圾、医疗锐器和感染性废物独立分类，专业收集处置。",
+          "WHO sanitation guidance emphasizes safe excreta management to protect water, food and surroundings. Dry toilets, septic systems and sewered treatment need different conditions; consider groundwater, floods, density, land and operations. Separate household waste, sharps and infectious healthcare waste for appropriate disposal."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k22_d4",
+          "k22_d3"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "分散旱式",
+                  "Dry decentralized"
+                ],
+                [
+                  "当地土水条件、清掏与维护",
+                  "Local soil/water, emptying, maintenance"
+                ]
+              ],
+              [
+                [
+                  "水冲及管网",
+                  "Waterborne"
+                ],
+                [
+                  "供水、排污、处理与监测",
+                  "Water, conveyance, treatment, monitoring"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k22-03-process.svg",
+            "alt": [
+              "卫生系统边界",
+              "Sanitation system boundaries"
+            ],
+            "caption": [
+              "服务与质量控制概念图，不代替医疗规程",
+              "Service and quality-control schematic, not a clinical protocol"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K22-04",
@@ -369,8 +634,87 @@ export const healthKnowledge = [
           "k22_ipc"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "感染传播链及屏障",
+          "Transmission chain and barriers"
+        ],
+        "text": [
+          "感染风险由病原来源、传播途径和易感者等环节组成。CDC医疗环境要求对所有患者实施标准预防，并对特定传播风险叠加相应防护。手卫生、通风、隔离、食品和水卫生、疫苗各针对不同环节，效果取决于病原及执行，不设统一百分比。",
+          "Risk depends on source, transmission route and susceptible hosts. CDC healthcare guidance applies standard precautions to all patients, with additional route-specific precautions where indicated. Hand hygiene, ventilation, isolation, safe food/water and vaccines interrupt different links; effectiveness is pathogen- and implementation-specific."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k22_d5",
+          "k22_d6"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "接触",
+                  "Contact"
+                ],
+                [
+                  "手卫生、表面管理",
+                  "Hand hygiene, surface management"
+                ]
+              ],
+              [
+                [
+                  "呼吸传播",
+                  "Respiratory"
+                ],
+                [
+                  "适用通风、隔离与防护",
+                  "Appropriate ventilation, isolation, protection"
+                ]
+              ],
+              [
+                [
+                  "粪口",
+                  "Fecal-oral"
+                ],
+                [
+                  "水、食品、排泄物管理",
+                  "Water, food, excreta management"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k22-04-process.svg",
+            "alt": [
+              "感染传播链及屏障",
+              "Transmission chain and barriers"
+            ],
+            "caption": [
+              "服务与质量控制概念图，不代替医疗规程",
+              "Service and quality-control schematic, not a clinical protocol"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K22-05",
@@ -451,8 +795,86 @@ export const healthKnowledge = [
           "k22_first"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "急救服务链与职责",
+          "Emergency service chain and roles"
+        ],
+        "text": [
+          "WHO BEC面向第一接触医护人员，强调系统评估、及时处置和转诊。社区急救建设需通信、受训人员、合适急救器材、交通与接收机构；现场先确保安全并呼叫当地急救服务。医疗操作以受训资质及当地规范为限，不自制侵入器械。",
+          "WHO BEC is for first-contact health workers and emphasizes systematic assessment, timely care and referral. Community systems need communication, trained responders, appropriate supplies, transport and receiving facilities. Ensure scene safety and contact local emergency services. Clinical interventions require training and applicable protocols."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k22_d7"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "现场",
+                  "Scene"
+                ],
+                [
+                  "安全、呼救、受训帮助",
+                  "Safety, call, trained aid"
+                ]
+              ],
+              [
+                [
+                  "转运",
+                  "Transport"
+                ],
+                [
+                  "通信、接收能力",
+                  "Communication and destination capacity"
+                ]
+              ],
+              [
+                [
+                  "机构",
+                  "Facility"
+                ],
+                [
+                  "专业人员、设备、记录",
+                  "Staff, equipment, records"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k22-05-process.svg",
+            "alt": [
+              "急救服务链与职责",
+              "Emergency service chain and roles"
+            ],
+            "caption": [
+              "服务与质量控制概念图，不代替医疗规程",
+              "Service and quality-control schematic, not a clinical protocol"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K22-06",
@@ -530,8 +952,71 @@ export const healthKnowledge = [
           "k22_med"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "药物识别及证据等级",
+          "Medicine identification and evidence"
+        ],
+        "text": [
+          "药材应记录拉丁学名、部位、批次、鉴定及污染物检查；药品另核对有效成分、剂型、批准信息与有效期。传统用途不等于临床疗效，体外、动物、临床研究和监管审查不可混同。NCCIH指出草药与药物相互作用证据强弱不同；未经专业确认不得作为自行配药依据。",
+          "Record botanical name, part, batch, identity and contaminant tests; for medicines verify active ingredient, dosage form, authorization and expiry. Traditional use is not clinical efficacy; distinguish in-vitro, animal, clinical and regulatory evidence. NCCIH describes varying evidence for herb–drug interactions; do not use this as a self-compounding guide."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k22_d8",
+          "k22_d12"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "来源",
+                  "Identity"
+                ],
+                [
+                  "物种/有效成分及批号",
+                  "Species/ingredient and lot"
+                ]
+              ],
+              [
+                [
+                  "证据",
+                  "Evidence"
+                ],
+                [
+                  "适应证、研究质量、监管",
+                  "Indication, study quality, authorization"
+                ]
+              ],
+              [
+                [
+                  "风险",
+                  "Risk"
+                ],
+                [
+                  "相互作用、污染、误用",
+                  "Interactions, contamination, misuse"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K22-07",
@@ -614,8 +1099,87 @@ export const healthKnowledge = [
           "k22_sterile"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "消毒与灭菌质量关口",
+          "Disinfection and sterilization quality gates"
+        ],
+        "text": [
+          "清洁先去除污物，消毒与灭菌按器械用途及材料选择。蒸汽灭菌依饱和蒸汽、温度、时间、装载及排气条件，不能把锅内沸水视为已验证灭菌。CDC要求机械、化学和生物指示监测，失败负载依机构程序隔离、调查及重处理。",
+          "Cleaning removes soil before appropriate disinfection or sterilization. Steam sterilization depends on saturated steam, temperature, time, loading and air removal; boiling water is not validated sterilization. CDC requires mechanical, chemical and biological monitoring, with failed loads quarantined, investigated and reprocessed under facility procedures."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k22_d9",
+          "k22_d10"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "物理记录",
+                  "Mechanical"
+                ],
+                [
+                  "时间温度压力",
+                  "Time, temperature, pressure"
+                ]
+              ],
+              [
+                [
+                  "化学指示",
+                  "Chemical"
+                ],
+                [
+                  "接触条件指示",
+                  "Exposure indicator"
+                ]
+              ],
+              [
+                [
+                  "生物指示",
+                  "Biological"
+                ],
+                [
+                  "适用指示物及验证",
+                  "Appropriate indicator and validation"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k22-07-process.svg",
+            "alt": [
+              "消毒与灭菌质量关口",
+              "Disinfection and sterilization quality gates"
+            ],
+            "caption": [
+              "服务与质量控制概念图，不代替医疗规程",
+              "Service and quality-control schematic, not a clinical protocol"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K22-08",
@@ -699,8 +1263,86 @@ export const healthKnowledge = [
           "k22_uhc"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "检测链与质量管理",
+          "Diagnostic chain and quality management"
+        ],
+        "text": [
+          "医学检测区分样品采集、保存运输、分析及结果报告。显微镜依光学与制样，生化检测依反应和校准，影像设备依专用物理信号；每种系统需适用供电、清洁、试剂、维护和受训人员。WHO LQSI提供面向ISO 15189的质量体系实施路径；设备自检不能替代质量控制与专业解释。",
+          "Diagnostic workflows separate collection, transport, analysis and reporting. Microscopy needs optics and preparation; biochemical testing needs reactions/calibration; imaging uses modality-specific signals. Systems require suitable power, hygiene, reagents, service and trained staff. WHO LQSI supports ISO 15189 quality management; self-tests do not replace QC or professional interpretation."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k22_d11"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "显微",
+                  "Microscopy"
+                ],
+                [
+                  "光学、制样和质量检查",
+                  "Optics, preparation, QC"
+                ]
+              ],
+              [
+                [
+                  "化验",
+                  "Laboratory assays"
+                ],
+                [
+                  "试剂、校准和对照",
+                  "Reagents, calibration, controls"
+                ]
+              ],
+              [
+                [
+                  "影像",
+                  "Imaging"
+                ],
+                [
+                  "专用设备、屏蔽和人员",
+                  "Dedicated equipment, protection, staff"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k22-08-process.svg",
+            "alt": [
+              "检测链与质量管理",
+              "Diagnostic chain and quality management"
+            ],
+            "caption": [
+              "服务与质量控制概念图，不代替医疗规程",
+              "Service and quality-control schematic, not a clinical protocol"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K22-09",
@@ -785,8 +1427,88 @@ export const healthKnowledge = [
           "k22_med"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "医药工业质量链与冷链",
+          "Medical manufacturing and cold chain"
+        ],
+        "text": [
+          "WHO GMP将原料验收、受控生产、过程验证、质量检验、批放行、追溯与召回作为体系。许多疫苗长期冷链采用+2至+8°C，但不同产品可能要求冷冻或其他温度；WHO CTC只适用经批准的特定产品、时限及监测条件。无验证温度记录的偏差产品依专业程序处理。",
+          "WHO GMP integrates material acceptance, controlled production, validation, QC, lot release, traceability and recall. Many vaccines use +2 to +8°C storage, while some require frozen or other conditions; WHO CTC applies only to approved product-specific time and monitoring conditions. Manage temperature excursions through professional procedures."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k22_d12",
+          "k22_d13",
+          "k22_d14"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "制造",
+                  "Manufacture"
+                ],
+                [
+                  "GMP、验证、检验",
+                  "GMP, validation, tests"
+                ]
+              ],
+              [
+                [
+                  "配送",
+                  "Distribution"
+                ],
+                [
+                  "产品专用冷链、记录",
+                  "Product-specific cold chain, logs"
+                ]
+              ],
+              [
+                [
+                  "接种/用药",
+                  "Use"
+                ],
+                [
+                  "合规机构、追溯",
+                  "Authorized care and traceability"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k22-09-process.svg",
+            "alt": [
+              "医药工业质量链与冷链",
+              "Medical manufacturing and cold chain"
+            ],
+            "caption": [
+              "服务与质量控制概念图，不代替医疗规程",
+              "Service and quality-control schematic, not a clinical protocol"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K22-10",
@@ -866,7 +1588,60 @@ export const healthKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "健康统计与服务约束",
+          "Health statistics and service constraints"
+        ],
+        "text": [
+          "WHO GHE按年龄、性别、病因及时间提供寿命、死亡与疾病负担估计；DALY综合早死损失年和伤残生存损失年。UHC监测以服务覆盖与财务困难指标区分可及性和负担。聚落模拟应分开人力、床位、药品、运输时间和供水电力，不把全国统计或模型系数当本地实测。",
+          "WHO GHE estimates life expectancy, mortality and burden by age, sex, cause and time. DALYs combine years of life lost and years lived with disability. UHC monitoring separates service coverage and financial hardship. A settlement model should distinguish staff, beds, medicines, travel time, water and electricity, not treat national estimates or model coefficients as local measurements."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k22_d15",
+          "k22_d16"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "疾病负担",
+                  "Burden"
+                ],
+                [
+                  "死亡、伤残、人口口径",
+                  "Mortality, disability, population basis"
+                ]
+              ],
+              [
+                [
+                  "服务可达",
+                  "Access"
+                ],
+                [
+                  "覆盖、距离、能力、费用",
+                  "Coverage, distance, capacity, cost"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   }
 ];
