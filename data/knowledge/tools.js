@@ -147,6 +147,22 @@ export const toolSources = {
   "tl_sickle": [
     "Metropolitan Museum · Sickle Insert, New Kingdom, Ramesside",
     "https://www.metmuseum.org/art/collection/search/568317"
+  ],
+  "tl_d07_oldowan": [
+    "Smithsonian · Oldowan Tools from Lokalalei, Kenya",
+    "https://humanorigins.si.edu/evidence/behavior/stone-tools/early-stone-age-tools/oldowan-tools-lokalalei-kenya"
+  ],
+  "tl_d07_cord": [
+    "Hardy et al. (2020) · Direct evidence of Neanderthal fibre technology",
+    "https://www.nature.com/articles/s41598-020-61839-w"
+  ],
+  "tl_d07_osha": [
+    "OSHA · 1926.300 General requirements for hand and power tools",
+    "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.300"
+  ],
+  "tl_d07_sickle": [
+    "Met · Bifacial Sickle Insert, probably Neolithic–Predynastic",
+    "https://www.metmuseum.org/art/collection/search/568448"
   ]
 };
 export const toolKnowledge = [
@@ -292,8 +308,103 @@ export const toolKnowledge = [
           "tl_hand"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "工作对象与工序工具矩阵",
+          "Workpiece and operation matrix"
+        ],
+        "text": [
+          "先定义工件材质、目标形状和表面要求，再选择施力、切削、磨料、夹持与测量器具。Smithsonian 早期工具实例显示石核、石片和敲击石组成不同功能的工具组；博物馆实物用途推断不能代替现代性能试验。表中只列普通生产用途，不意味着一种工具适合所有载荷。",
+          "Define workpiece, target geometry and surface before choosing force, cutting, abrasive, holding and measurement tools. Smithsonian examples distinguish cores, flakes and hammerstones; artifact-use inference cannot replace modern performance tests. The matrix covers ordinary production uses, not universal load ratings."
+        ],
+        "refs": [
+          "tl_old",
+          "tl_kit",
+          "tl_hand",
+          "tl_d07_osha"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "工序",
+                "Operation"
+              ],
+              [
+                "候选器具",
+                "Candidate tools"
+              ],
+              [
+                "检验",
+                "Check"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "切断/刮削",
+                  "Cut/scrape"
+                ],
+                [
+                  "适配石片、锯、刮刀",
+                  "Suitable flake, saw, scraper"
+                ],
+                [
+                  "尺寸、表面、崩损",
+                  "Dimension, surface, damage"
+                ]
+              ],
+              [
+                [
+                  "压碎/研磨",
+                  "Crush/grind"
+                ],
+                [
+                  "臼杵、研磨板",
+                  "Mortar/pestle, grinding slab"
+                ],
+                [
+                  "粒度、污染、磨耗",
+                  "Particle size, contamination, wear"
+                ]
+              ],
+              [
+                [
+                  "钻孔/夹持",
+                  "Drill/hold"
+                ],
+                [
+                  "钻、夹具、工作台",
+                  "Drill, fixture, bench"
+                ],
+                [
+                  "孔位、稳定性",
+                  "Hole location, stability"
+                ]
+              ],
+              [
+                [
+                  "测量",
+                  "Measure"
+                ],
+                [
+                  "尺、规、天平 [[K18-02]]",
+                  "Rule, compass, balance [[K18-02]]"
+                ],
+                [
+                  "校准、误差",
+                  "Calibration, error"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K07-02",
@@ -430,8 +541,88 @@ export const toolKnowledge = [
           "tl_silica"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "石器实物识别及考古记录",
+          "Artifact identification and archaeological record"
+        ],
+        "text": [
+          "Smithsonian 的肯尼亚 Lokalalei 石核与石片标本约230万年前，展示打制技术中石核和分离石片的关系。鉴别时记录标本来源、原料岩性、石核剥片疤、石片断面与边缘损伤；自然破裂也可产生尖锐边缘，因此单凭外形不能确定人为加工。用同类非关键材料实验记录劳动、破损和得率，不把遗物尺寸当作制造规格。",
+          "Smithsonian's Lokalalei core and flake, about 2.3 million years old, illustrates the relationship between core and detached flake. Record provenance, lithology, flake scars, fracture surface and damage. Natural fractures can also produce sharp edges; shape alone does not establish human manufacture. Use documented noncritical trials for labor, damage and yield, not artifact dimensions as specifications."
+        ],
+        "refs": [
+          "tl_d07_oldowan",
+          "tl_lithic",
+          "tl_silica"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "观察对象",
+                "Object"
+              ],
+              [
+                "可记录特征",
+                "Recordable features"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "石核",
+                  "Core"
+                ],
+                [
+                  "剥片疤、材料和缺陷",
+                  "Flake scars, material, flaws"
+                ]
+              ],
+              [
+                [
+                  "石片",
+                  "Flake"
+                ],
+                [
+                  "断面、完整性及来源",
+                  "Fracture surface, integrity, provenance"
+                ]
+              ],
+              [
+                [
+                  "碎屑",
+                  "Debitage"
+                ],
+                [
+                  "粒级、质量、污染",
+                  "Size, mass, contamination"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k07-02-artifact-parts.svg",
+            "alt": [
+              "工具组成及材料结构概念图",
+              "Tool components/material structure concept"
+            ],
+            "caption": [
+              "原创示意，非实物复原、尺寸或承载说明；实物图参见来源。",
+              "Original schematic, not artifact reconstruction, dimensions or load rating; see sources for specimens."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K07-03",
@@ -585,8 +776,51 @@ export const toolKnowledge = [
           "tl_guard"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "磨制石器的磨耗和工时证据",
+          "Ground-stone wear and labor evidence"
+        ],
+        "text": [
+          "NPS 北美带槽磨制石斧资料给出 Archaic 时期及磨制木工器具实例，并列出锛、槌、凿等相关类型；不能据此推出统一磨制工时或磨料粒度。复原实验按初坯体积、去除质量、磨料消耗、用水、工时及缺陷记录，比较加工阶段。食品磨具需要适用接触材料与独立工位。",
+          "NPS documents Archaic grooved axes and other ground-stone woodworking tools such as adzes, mauls and gouges; this does not establish a universal production time or grit size. Record blank volume, removal mass, abrasive and water use, time and defects in replication studies. Food grinding requires compatible contact materials and separate equipment."
+        ],
+        "refs": [
+          "tl_axes",
+          "tl_mortar",
+          "tl_silica"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "r = (m_before − m_after) / t\nY = m_good / m_input",
+            "caption": [
+              "去除速率与合格得率描述不同指标；记录实际磨料和岩性。",
+              "Removal rate and usable yield are distinct; record abrasive and lithology."
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k07-03-grinding.svg",
+            "alt": [
+              "工具组成及材料结构概念图",
+              "Tool components/material structure concept"
+            ],
+            "caption": [
+              "原创示意，非实物复原、尺寸或承载说明；实物图参见来源。",
+              "Original schematic, not artifact reconstruction, dimensions or load rating; see sources for specimens."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K07-04",
@@ -726,8 +960,104 @@ export const toolKnowledge = [
           "tl_guard"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "骨角组织与加工验收",
+          "Bone/horn tissue and acceptance"
+        ],
+        "text": [
+          "动物组织来源不同会改变加工方法与缺陷：骨的致密外层与松质内部不同，鹿角为骨性组织，真角主要为角蛋白外鞘。NPS 骨锥残件与考古资料提供真实器物照片；记录其年代、馆藏号及材料推定，不将历史图像当作卫生或载荷认证。CDC 指出有感染来源的动物产品不能靠目视排除危险。",
+          "Different tissues require different handling: compact bone differs from trabecular interior, antler is bony and true horn has a keratin sheath. NPS awl fragments provide real artifact images; record date, accession and material attribution, not sanitary or load certification. CDC warns contaminated animal products cannot be cleared by appearance."
+        ],
+        "refs": [
+          "tl_awl",
+          "tl_bone",
+          "tl_anthrax"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "原料",
+                "Material"
+              ],
+              [
+                "非关键用途",
+                "Noncritical uses"
+              ],
+              [
+                "拒收条件",
+                "Reject if"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "致密骨",
+                  "Compact bone"
+                ],
+                [
+                  "工艺针锥、装饰",
+                  "Craft awls/needles, decoration"
+                ],
+                [
+                  "裂纹、未知卫生来源",
+                  "Cracks, unknown sanitation"
+                ]
+              ],
+              [
+                [
+                  "真角",
+                  "True horn"
+                ],
+                [
+                  "薄片、包覆件",
+                  "Sheets, covers"
+                ],
+                [
+                  "分层、腐败",
+                  "Delamination, decay"
+                ]
+              ],
+              [
+                [
+                  "贝壳",
+                  "Shell"
+                ],
+                [
+                  "小器皿、装饰",
+                  "Small vessels, decoration"
+                ],
+                [
+                  "破裂、污染",
+                  "Fracture, contamination"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k07-04-bone-materials.svg",
+            "alt": [
+              "工具组成及材料结构概念图",
+              "Tool components/material structure concept"
+            ],
+            "caption": [
+              "原创示意，非实物复原、尺寸或承载说明；实物图参见来源。",
+              "Original schematic, not artifact reconstruction, dimensions or load rating; see sources for specimens."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K07-05",
@@ -868,8 +1198,44 @@ export const toolKnowledge = [
           "tl_moist"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "木柄接合与缺陷检查",
+          "Wood handle interfaces and defect inspection"
+        ],
+        "text": [
+          "木柄需兼顾沿纹理承载和横纹劈裂风险；含水变化使接口间隙改变。USDA 木材手册的物性、紧固件章节提供材种与连接基础，不宜按一张历史图复制冲击工具。检查工作头、承托面、柄部和固定件，重点观察头部转动、拔脱、端裂与节疤；更换部件采用制造商适配规格。",
+          "Wood handles must account for along-grain loading and across-grain splitting; moisture changes interface clearance. USDA Wood Handbook chapters on physical properties and fastenings provide foundations, not dimensions for reproducing impact tools from a historical image. Inspect head, seating, handle and fastener for rotation, pull-out, end checks and knots; use compatible manufacturer specifications for replacement."
+        ],
+        "refs": [
+          "tl_wood",
+          "tl_moist",
+          "tl_fasteners",
+          "tl_hammer"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k07-05-handle-interface.svg",
+            "alt": [
+              "工具组成及材料结构概念图",
+              "Tool components/material structure concept"
+            ],
+            "caption": [
+              "原创示意，非实物复原、尺寸或承载说明；实物图参见来源。",
+              "Original schematic, not artifact reconstruction, dimensions or load rating; see sources for specimens."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K07-06",
@@ -1022,8 +1388,51 @@ export const toolKnowledge = [
           "tl_ropesafe"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "股结构与绳索试验口径",
+          "Ply structure and rope test basis"
+        ],
+        "text": [
+          "2020年 Hardy 等报告遗址内皮纤维三股绳残片，显微观察支持早期合股技术；无法由残片推断整绳强度。记录单纤维、纱、股、成绳及接头的不同层级，测试必须明确试件调湿、标距、载荷、线密度和结型。手作绳仅用于非承重工艺，关键用途需认证绳材和配套接头。",
+          "Hardy et al. (2020) report a three-ply inner-bark cord fragment; microscopy supports early plying, not whole-rope strength. Distinguish fibre, yarn, ply, rope and termination, documenting conditioning, gauge length, load, linear density and knot. Handmade cords are non-load-bearing craft material; critical uses require certified ropes and terminations."
+        ],
+        "refs": [
+          "tl_d07_cord",
+          "tl_rope",
+          "tl_ropesafe"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "tex = 1000 × m(g) / L(m)\nε = (L − L0)/L0 × 100%",
+            "caption": [
+              "tex为g/km；伸长必须说明测量载荷，不能据此推出安全工作载荷。",
+              "tex is g/km; elongation requires a specified load and is not a safe working load."
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k07-06-cord-ply.svg",
+            "alt": [
+              "工具组成及材料结构概念图",
+              "Tool components/material structure concept"
+            ],
+            "caption": [
+              "原创示意，非实物复原、尺寸或承载说明；实物图参见来源。",
+              "Original schematic, not artifact reconstruction, dimensions or load rating; see sources for specimens."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K07-07",
@@ -1177,8 +1586,102 @@ export const toolKnowledge = [
           "tl_tarstrength"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "胶黏剂试验矩阵与破坏位置",
+          "Adhesive test matrix and failure location"
+        ],
+        "text": [
+          "USDA 木材手册胶合章节从黏附、胶层形成和服役条件评估结合性能。比较天然树脂、动物胶及淀粉胶等需同类基材、面积、调湿和加载方式；记录断裂发生在木材、胶层还是界面，不用黏性或一次干态测试替代耐久性。密封材料另看介质相容和泄漏；饮水、承压或结构用途使用适配认证材料。",
+          "USDA's adhesive chapter addresses adhesion, bond formation and service conditions. Compare resins, animal glues and starch pastes with matched substrates, area, conditioning and load mode; record wood, cohesive or interfacial failure rather than treating tack or one dry test as durability. Sealants require media compatibility and leakage assessment; use certified materials for drinking water, pressure or structural service."
+        ],
+        "refs": [
+          "tl_adh",
+          "tl_protein",
+          "tl_resin"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "候选材料",
+                "Candidate"
+              ],
+              [
+                "典型受限用途",
+                "Typical limited use"
+              ],
+              [
+                "关键测试",
+                "Key test"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "动物胶",
+                  "Animal glue"
+                ],
+                [
+                  "适配室内木作",
+                  "Compatible indoor woodwork"
+                ],
+                [
+                  "湿态、热态性能",
+                  "Wet and warm performance"
+                ]
+              ],
+              [
+                [
+                  "淀粉胶",
+                  "Starch paste"
+                ],
+                [
+                  "低负荷纸材",
+                  "Low-load paper"
+                ],
+                [
+                  "霉变、剥离",
+                  "Mould, peel"
+                ]
+              ],
+              [
+                [
+                  "树脂类",
+                  "Resin"
+                ],
+                [
+                  "适配涂层/非关键接合",
+                  "Compatible coatings/noncritical joints"
+                ],
+                [
+                  "脆性、温度影响",
+                  "Brittleness, temperature effects"
+                ]
+              ],
+              [
+                [
+                  "密封件",
+                  "Seal"
+                ],
+                [
+                  "经选型的缝隙",
+                  "Specified gaps"
+                ],
+                [
+                  "介质、泄漏、老化",
+                  "Media, leaks, aging"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K07-08",
@@ -1332,8 +1835,104 @@ export const toolKnowledge = [
           "tl_adh"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "连接受力分类与选择",
+          "Joint load categories and selection"
+        ],
+        "text": [
+          "USDA 紧固件章节区分钉、螺钉等连接形式及木材承压、拔出和横向受力。绑扎依靠摩擦及几何约束，榫接以配合面传递载荷，销和螺栓的作用还受孔位、材料、边距与变形影响。优先根据拆装需求、材料供应、维护与受力选择；本条不提供承重接头尺寸，结构连接需专业验算。",
+          "USDA's fastenings chapter distinguishes nails, screws and other connections, including bearing, withdrawal and lateral loads. Lashing uses friction and geometry, mortises use mating surfaces, and pins/bolts depend on hole location, material, edge distances and deformation. Select by disassembly, availability, maintenance and loads; structural joints require professional design, not dimensions from this entry."
+        ],
+        "refs": [
+          "tl_fasteners",
+          "tl_wood",
+          "tl_hand"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "连接",
+                "Joint"
+              ],
+              [
+                "主要机理",
+                "Mechanism"
+              ],
+              [
+                "适用选择",
+                "Selection"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "绑扎",
+                  "Lashing"
+                ],
+                [
+                  "摩擦与约束",
+                  "Friction, restraint"
+                ],
+                [
+                  "低负荷可调整",
+                  "Low-load adjustable"
+                ]
+              ],
+              [
+                [
+                  "榫接",
+                  "Mortise joint"
+                ],
+                [
+                  "几何配合",
+                  "Geometric engagement"
+                ],
+                [
+                  "木工加工与修整",
+                  "Wood machining and fit"
+                ]
+              ],
+              [
+                [
+                  "销/螺栓",
+                  "Pin/bolt"
+                ],
+                [
+                  "剪切、承压或夹紧",
+                  "Shear, bearing or clamping"
+                ],
+                [
+                  "需匹配规格及专业设计",
+                  "Matched specifications/design"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k07-08-joint-types.svg",
+            "alt": [
+              "工具组成及材料结构概念图",
+              "Tool components/material structure concept"
+            ],
+            "caption": [
+              "原创示意，非实物复原、尺寸或承载说明；实物图参见来源。",
+              "Original schematic, not artifact reconstruction, dimensions or load rating; see sources for specimens."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K07-09",
@@ -1489,8 +2088,35 @@ export const toolKnowledge = [
           "tl_silica"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "通用加工过程卡与维修记录",
+          "Process sheet and maintenance record"
+        ],
+        "text": [
+          "OSHA 1926.300 要求手工和动力工具保持安全状态，动力机械防护另有要求。工艺记录先确定成品尺寸与容差，再检查坯料、定位基准、夹具、切削余量、刀具状态和测量方法。非关键试件先试加工；损坏工具隔离并由适当人员维修。不得把提高产量作为拆除防护或超额使用的理由。",
+          "OSHA 1926.300 requires safe condition of hand and power tools and includes guarding requirements. Define dimensions/tolerance before checking blanks, datum, fixtures, allowances, tool condition and measurement. Trial noncritical samples first; isolate damaged tools for appropriate repair. Production targets do not justify removing guards or overload."
+        ],
+        "refs": [
+          "tl_d07_osha",
+          "tl_guard",
+          "tl_saw"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "Cgood = (Ctool + Cservice + Cconsumables + Clabor) / Ngood",
+            "caption": [
+              "同一期间的合格件数；另记录报废原因和停机。",
+              "Use accepted units over the same period; record scrap and downtime separately."
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K07-10",
@@ -1652,7 +2278,88 @@ export const toolKnowledge = [
           "tl_hand"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "铜、青铜、铁钢与石器的并存证据",
+          "Coexistence of copper, bronze, iron/steel and stone tools"
+        ],
+        "text": [
+          "大都会博物馆 Neolithic–Predynastic 镰片藏品说明埃及长期使用燧石镰片，直到铁更广泛可用；中王国铜合金凿与其他时期铁凿可交叉观察。材料替代不是单向淘汰：比较成形能力、维护性、材料供给、实际试验和制造前置条件。铜、青铜、铁和钢的硬度区间取决于成分与状态，未取得具体试件数据不设统一数值。",
+          "The Met's Neolithic–Predynastic sickle insert notes long use of flint sickle inserts in Egypt until iron became more available; compare Middle Kingdom copper-alloy chisels and later iron chisels. Substitution is not one-way elimination: compare forming, maintenance, availability, test results and prerequisites. Hardness depends on composition and condition, so do not assign universal ranges without specimen data."
+        ],
+        "refs": [
+          "tl_d07_sickle",
+          "tl_bronze",
+          "tl_iron",
+          "tl_haft"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "材料",
+                "Material"
+              ],
+              [
+                "技术依赖",
+                "Technical dependency"
+              ],
+              [
+                "检验",
+                "Check"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "石材",
+                  "Stone"
+                ],
+                [
+                  "岩性与加工 [[K03-08]]",
+                  "Lithology and processing [[K03-08]]"
+                ],
+                [
+                  "完整性、加工性能",
+                  "Integrity, performance"
+                ]
+              ],
+              [
+                [
+                  "铜/青铜",
+                  "Copper/bronze"
+                ],
+                [
+                  "冶金与成形 [[K16-02]]",
+                  "Metallurgy and forming [[K16-02]]"
+                ],
+                [
+                  "成分、铸造缺陷",
+                  "Composition, casting flaws"
+                ]
+              ],
+              [
+                [
+                  "铁/钢",
+                  "Iron/steel"
+                ],
+                [
+                  "冶炼与热处理 [[K16-07]]",
+                  "Smelting/heat treatment [[K16-07]]"
+                ],
+                [
+                  "组织、硬度、韧性",
+                  "Structure, hardness, toughness"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   }
 ];
