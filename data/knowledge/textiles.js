@@ -19,6 +19,50 @@ export const textileSources = {
   "k12_pulp": [
     "FAO non-wood fibre supply",
     "https://www.fao.org/4/w7990e/w7990e08.htm"
+  ],
+  "k12_d1": [
+    "CCI natural fibre identification, microscopy reference images",
+    "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/identification-natural-fibres.html"
+  ],
+  "k12_d2": [
+    "CottonWorks cotton opening and cleaning",
+    "https://cottonworks.com/product-innovation/nonwovens/technical-and-performance-guide/"
+  ],
+  "k12_d3": [
+    "FAO AGRIS: retting of bast fibre crops review",
+    "https://agris.fao.org/search/en/providers/122436/records/6759c1d20ce2cede71cb1040"
+  ],
+  "k12_d4": [
+    "IWTO wool first-stage processing",
+    "https://iwto.org/wool-supply-chain/first-stage-processing/"
+  ],
+  "k12_d5": [
+    "FAO silk reeling and testing, chapter 6",
+    "https://www.fao.org/4/x2099e/x2099e07.htm"
+  ],
+  "k12_d6": [
+    "CottonWorks weaving basics",
+    "https://cottonworks.com/learning-hub/weaving/weaving-basics/"
+  ],
+  "k12_d7": [
+    "CottonWorks knit basics",
+    "https://cottonworks.com/learning-hub/knitting/knit-basics/"
+  ],
+  "k12_d8": [
+    "CottonWorks dyeing basics",
+    "https://cottonworks.com/learning-hub/dyeing/dyeing-basics/"
+  ],
+  "k12_d9": [
+    "CottonWorks quality testing",
+    "https://cottonworks.com/learning-hub/quality-assurance/quality-testing/"
+  ],
+  "k12_d10": [
+    "CottonWorks garment construction",
+    "https://cottonworks.com/learning-hub/garment-manufacturing/garment-construction/"
+  ],
+  "k12_d11": [
+    "UNEP textile value chain global stocktaking",
+    "https://wedocs.unep.org/items/2769638e-ab44-4d60-8236-b527328ade61"
   ]
 };
 export const textileKnowledge = [
@@ -101,8 +145,60 @@ export const textileKnowledge = [
           "k12_fibre"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "显微识别与替代条件",
+          "Microscopy and substitution"
+        ],
+        "text": [
+          "CCI显微参考图可区分棉的扁带扭转、亚麻的节状特征、羊毛鳞片和丝的平滑长丝。混纺、染整及老化会妨碍识别；需与已知样品比对或由实验室分析。纤维性能须在规定湿度、样长和方法下测定，实际强度数据未入库。",
+          "CCI microscopy reference images distinguish cotton convolutions, flax nodes, wool scales and smooth silk filaments. Blends, finishes and degradation complicate identification; compare known samples or use laboratory analysis. Test properties under specified humidity, gauge length and method; measured strength values remain missing."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k12_d1"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "棉/麻",
+                  "Cotton/flax"
+                ],
+                [
+                  "纤维素；吸湿、纺纱准备不同",
+                  "Cellulose; moisture and preparation differ"
+                ]
+              ],
+              [
+                [
+                  "羊毛/丝",
+                  "Wool/silk"
+                ],
+                [
+                  "蛋白质；热湿与化学敏感性不同",
+                  "Protein; differing thermal/chemical sensitivity"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K12-02",
@@ -181,8 +277,77 @@ export const textileKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "轧花与韧皮分离",
+          "Ginning and bast separation"
+        ],
+        "text": [
+          "棉轧花分离种子与纤维，后续开松清洁去除残杂；麻类沤麻帮助韧皮束从茎秆分离，再破茎、打麻与梳理。沤制效果随品种与条件变化，过度处理损伤纤维。假设100 kg原料得30 kg合格纤维，得率30%，不是实际棉麻标准。",
+          "Ginning separates seed and lint; opening and cleaning remove remaining trash. Retting bast crops releases fibre bundles from stems before breaking, scutching and hackling. Overprocessing can damage fibres. Illustrative 30 kg acceptable fibre from 100 kg feed is 30%, not an actual crop standard."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k12_d2",
+          "k12_d3"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "棉",
+                  "Cotton"
+                ],
+                [
+                  "轧花、开松、除杂",
+                  "Gin, open, clean"
+                ]
+              ],
+              [
+                [
+                  "麻",
+                  "Bast"
+                ],
+                [
+                  "沤制、破茎、梳理",
+                  "Ret, break, hackle"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k12-02-process.svg",
+            "alt": [
+              "轧花与韧皮分离",
+              "Ginning and bast separation"
+            ],
+            "caption": [
+              "功能与工序概念图，非工程尺寸图",
+              "Functional/process diagram, not dimensioned engineering drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K12-03",
@@ -261,8 +426,77 @@ export const textileKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "毛纤维与丝长丝",
+          "Wool and silk filaments"
+        ],
+        "text": [
+          "IWTO将原毛去脂、去杂和梳理分成工序，纤维直径、长度及洁净得率影响后续毛纺路线。FAO丝缫手册第6章说明多根茧丝并合成单根生丝，检查断头、均匀性及生丝回收。两路线不能采用相同的纺前处理。",
+          "IWTO separates scouring, cleaning and carding; diameter, staple length and clean yield affect wool spinning. FAO silk manual chapter 6 describes combining cocoon filaments into one raw-silk thread; check breaks, uniformity and recovery. The routes require different preparation."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k12_d4",
+          "k12_d5"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "羊毛",
+                  "Wool"
+                ],
+                [
+                  "分级、洗毛、梳理",
+                  "Grade, scour, card"
+                ]
+              ],
+              [
+                [
+                  "蚕丝",
+                  "Silk"
+                ],
+                [
+                  "茧丝解舒、并合、卷绕",
+                  "Unreel, combine, wind"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k12-03-process.svg",
+            "alt": [
+              "毛纤维与丝长丝",
+              "Wool and silk filaments"
+            ],
+            "caption": [
+              "功能与工序概念图，非工程尺寸图",
+              "Functional/process diagram, not dimensioned engineering drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K12-04",
@@ -340,8 +574,87 @@ export const textileKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "纺纱计量与传动关系",
+          "Spinning measurement and drive"
+        ],
+        "text": [
+          "纺锤旋转给纤维束加捻，牵伸控制单位长度质量；纺车用轮与带传递旋转，机械纺纱另需稳定牵伸、加捻及卷绕。tex为1000 m纱线的克数，假设100 m重2 g即20 tex；实测捻度应注明捻向与每米转数。产能用合格纱质量/有效工时，而非空载转速。",
+          "A spindle twists fibres while drafting sets mass per length; a wheel transfers rotation through a drive, while industrial spinning coordinates drafting, twisting and winding. Tex is grams per 1,000 m: an illustrative 100 m weighing 2 g gives 20 tex. Record twist direction and turns per metre; measure accepted yarn per working hour, not unloaded speed."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k12_fibre",
+          "k12_d6"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "手纺",
+                  "Hand spindle"
+                ],
+                [
+                  "牵伸、捻度靠操作者",
+                  "Manual drafting/twist"
+                ]
+              ],
+              [
+                [
+                  "纺车",
+                  "Spinning wheel"
+                ],
+                [
+                  "轮、带、纺锤",
+                  "Wheel, belt, spindle"
+                ]
+              ],
+              [
+                [
+                  "机械纺",
+                  "Machine spinning"
+                ],
+                [
+                  "牵伸、加捻、卷绕协调",
+                  "Coordinated draft, twist, winding"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k12-04-process.svg",
+            "alt": [
+              "纺纱计量与传动关系",
+              "Spinning measurement and drive"
+            ],
+            "caption": [
+              "功能与工序概念图，非工程尺寸图",
+              "Functional/process diagram, not dimensioned engineering drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K12-05",
@@ -420,8 +733,87 @@ export const textileKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "织机机构与织物组织",
+          "Loom mechanisms and fabric structures"
+        ],
+        "text": [
+          "经纱由经轴供给，综框形成梭口，纬纱横向插入，筘打纬后卷布。平纹经纬交替，斜纹交织点逐行移位；针织以线圈连接，毡制以纤维纠缠形成片材。比较伸长、孔隙、面密度和用途，不按组织名称直接推断强度。",
+          "A warp beam supplies warp; heddles form sheds, weft is inserted, a reed beats it into place, and cloth is taken up. Plain weave alternates crossings; twill shifts them row to row. Knits interconnect loops and felt entangles fibres. Compare extension, porosity, mass per area and use, not presumed strength."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k12_d6",
+          "k12_d7"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "机织",
+                  "Woven"
+                ],
+                [
+                  "经纬交错",
+                  "Warp/weft interlacing"
+                ]
+              ],
+              [
+                [
+                  "针织",
+                  "Knit"
+                ],
+                [
+                  "线圈连接",
+                  "Interlooping"
+                ]
+              ],
+              [
+                [
+                  "毡",
+                  "Felt"
+                ],
+                [
+                  "纤维纠缠",
+                  "Fibre entanglement"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k12-05-process.svg",
+            "alt": [
+              "织机机构与织物组织",
+              "Loom mechanisms and fabric structures"
+            ],
+            "caption": [
+              "功能与工序概念图，非工程尺寸图",
+              "Functional/process diagram, not dimensioned engineering drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K12-06",
@@ -501,8 +893,88 @@ export const textileKnowledge = [
           "k12_andean"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "染整质量与废物流",
+          "Dyeing quality and effluent"
+        ],
+        "text": [
+          "按纤维与染料体系选择前处理、染色、洗除浮色和干燥；植物染料需确认物种与有效色素，媒染剂并非都安全。CottonWorks将耐洗、摩擦、光照等色牢度与批间色差作为不同检验；工业废水需要分流与处理。",
+          "Match preparation, dyeing, removal of unfixed color and drying to fibre and dye. Identify botanical dyes and active pigments; mordants are not universally safe. CottonWorks distinguishes wash, rub and light fastness and shade consistency. Industrial effluent requires segregation and treatment."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k12_d8",
+          "k12_d9",
+          "k12_d11"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "染色",
+                  "Dyeing"
+                ],
+                [
+                  "整批颜色与均匀性",
+                  "Shade and uniformity"
+                ]
+              ],
+              [
+                [
+                  "印花",
+                  "Printing"
+                ],
+                [
+                  "定位、图案与固色",
+                  "Registration and fixation"
+                ]
+              ],
+              [
+                [
+                  "验收",
+                  "Release"
+                ],
+                [
+                  "色牢度、废水与残留",
+                  "Fastness, effluent, residues"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k12-06-process.svg",
+            "alt": [
+              "染整质量与废物流",
+              "Dyeing quality and effluent"
+            ],
+            "caption": [
+              "功能与工序概念图，非工程尺寸图",
+              "Functional/process diagram, not dimensioned engineering drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K12-07",
@@ -580,8 +1052,77 @@ export const textileKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "裁剪排料与接缝",
+          "Marker layout and seams"
+        ],
+        "text": [
+          "纸样标注布纹方向、接缝余量与配对部件；工业排料把多个裁片布置于铺布幅面。假设用布2 m²，合格裁片1.6 m²，利用率80%。接缝类型、针距、线与面料须匹配，检查脱线、跳针、接缝滑移和耐洗尺寸变化。",
+          "Mark grain direction, seam allowance and matched pieces. Industrial markers arrange pieces over fabric width. Illustrative 1.6 m² cut from 2 m² gives 80% utilization. Match seam, stitch, thread and fabric; inspect unraveling, skipped stitches, seam slippage and wash dimensional changes."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k12_d10",
+          "k12_d9"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "平接/缝合",
+                  "Joined seam"
+                ],
+                [
+                  "缝份、滑移及强度",
+                  "Allowance, slippage, strength"
+                ]
+              ],
+              [
+                [
+                  "包边",
+                  "Edge finish"
+                ],
+                [
+                  "防散边、弯折检查",
+                  "Fray control and flex"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k12-07-process.svg",
+            "alt": [
+              "裁剪排料与接缝",
+              "Marker layout and seams"
+            ],
+            "caption": [
+              "功能与工序概念图，非工程尺寸图",
+              "Functional/process diagram, not dimensioned engineering drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K12-08",
@@ -663,8 +1204,71 @@ export const textileKnowledge = [
           "k12_fibre"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "功能织物的性能定义",
+          "Functional textile metrics"
+        ],
+        "text": [
+          "网具按网目尺寸、线径和结节/无结结构描述；过滤布须按孔径分布、压降和颗粒截留效率验证，帆布关注耐候与载荷。测孔径或拉断力不能替代实际过滤或承力认证；生命安全用途只用合格产品。具体网帆实测数据待补。",
+          "Describe nets by mesh opening, twine and knot structure. Verify filter cloth through pore distribution, pressure drop and particle retention; sailcloth requires weather/load performance. Pore size or breaking force alone does not certify filtration or load-bearing. Use certified products for safety-critical applications. Measured net/sail data remain pending."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k12_d6",
+          "k12_d9"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "网",
+                  "Net"
+                ],
+                [
+                  "孔径、拉伸和结节",
+                  "Opening, tensile and knots"
+                ]
+              ],
+              [
+                [
+                  "过滤布",
+                  "Filter"
+                ],
+                [
+                  "压降、截留率",
+                  "Pressure drop and retention"
+                ]
+              ],
+              [
+                [
+                  "帆",
+                  "Sail"
+                ],
+                [
+                  "受力与耐候",
+                  "Load and weathering"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K12-09",
@@ -746,7 +1350,75 @@ export const textileKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "工业链及环境核算",
+          "Industrial chain and environmental accounting"
+        ],
+        "text": [
+          "UNEP全链分析指出湿加工、合成纤维生产和使用期洗涤是重要气候影响环节，而棉种植与使用期对缺水影响重要。机械回收纤维常缩短，化学再生需分选及纯度。比较每kg合格织物的水、电、热、废水与使用寿命，具体工厂能水耗仍待统计。",
+          "UNEP identifies wet processing, synthetic fibre production and laundering as important climate-impact stages, and cotton cultivation/use as water-scarcity hotspots. Mechanical recycling can shorten fibres; chemical recycling requires sorting and purity. Compare water, power, heat, effluent and lifetime per kg of accepted fabric. Plant-level measured intensities remain pending."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k12_d11"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "原生天然/合成",
+                  "Virgin natural/synthetic"
+                ],
+                [
+                  "土地水或石化原料、加工",
+                  "Land/water or petrochemical inputs"
+                ]
+              ],
+              [
+                [
+                  "机械/化学回收",
+                  "Mechanical/chemical recycle"
+                ],
+                [
+                  "纤维长度或纯度及能耗",
+                  "Fibre length or purity and energy"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k12-09-process.svg",
+            "alt": [
+              "工业链及环境核算",
+              "Industrial chain and environmental accounting"
+            ],
+            "caption": [
+              "功能与工序概念图，非工程尺寸图",
+              "Functional/process diagram, not dimensioned engineering drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   }
 ];

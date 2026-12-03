@@ -39,6 +39,54 @@ export const foodSources = {
   "k13_heat": [
     "USDA FSIS reheating",
     "https://ask.fsis.usda.gov/article/What-methods-of-reheating-food-are-safe"
+  ],
+  "k13_d1": [
+    "WHO healthy diet",
+    "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+  ],
+  "k13_d2": [
+    "FAO rural food industries, commodity quality assurance",
+    "https://www.fao.org/4/v5380e/v5380e06.htm"
+  ],
+  "k13_d3": [
+    "FAO manual crop processing equipment",
+    "https://www.fao.org/family-farming/detail/es/c/1619210/"
+  ],
+  "k13_d4": [
+    "USDA FSIS safe internal temperatures",
+    "https://ask.fsis.usda.gov/article/What-is-a-safe-internal-temperature-for-cooking-meat-and-poultry"
+  ],
+  "k13_d5": [
+    "FDA flour safety",
+    "https://www.fda.gov/food/buy-store-serve-safe-food/handling-flour-safely-what-you-need-know"
+  ],
+  "k13_d6": [
+    "NCHFP general fermentation guidance",
+    "https://nchfp.uga.edu/how/ferment/general-information-on-fermenting/general-information-on-fermenting/"
+  ],
+  "k13_d7": [
+    "FDA water activity in foods",
+    "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-technical-guides/water-activity-aw-foods"
+  ],
+  "k13_d8": [
+    "USDA FSIS leftovers guidance",
+    "https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely"
+  ],
+  "k13_d9": [
+    "NCHFP canning preservation principles",
+    "https://nchfp.uga.edu/how/can/general-information/how-canning-preserves-foods/"
+  ],
+  "k13_d10": [
+    "FAO grain storage structures",
+    "https://www.fao.org/4/s1250e/S1250E0w.htm"
+  ],
+  "k13_d11": [
+    "FDA HACCP principles",
+    "https://www.fda.gov/food/hazard-analysis-critical-control-point-haccp/haccp-principles-application-guidelines"
+  ],
+  "k13_d12": [
+    "IRRI head rice yield laboratory method",
+    "https://isl.irri.org/services/rice-plant-grain-and-soil-physico-chemical-analyses/hry"
   ]
 };
 export const foodKnowledge = [
@@ -119,8 +167,70 @@ export const foodKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "食物组及需求口径",
+          "Food groups and requirement basis"
+        ],
+        "text": [
+          "WHO强调健康膳食的充足、平衡、适度与多样性；不能从某种谷物供给量推断完整营养。按可食部和每100 g含水状态比较食物成分，并区分儿童、孕期、成人和高劳动人群需求。实际配给需引用适用食物成分数据库及专业指南。",
+          "WHO emphasizes adequacy, balance, moderation and diversity; grain supply alone cannot establish nutritional adequacy. Compare edible portions and moisture basis per 100 g; distinguish children, pregnancy, adults and heavy labor. Real rations need applicable composition data and professional guidance."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k13_d1"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "谷薯",
+                  "Cereals/tubers"
+                ],
+                [
+                  "淀粉与部分蛋白",
+                  "Starch and some protein"
+                ]
+              ],
+              [
+                [
+                  "豆类/动物食品",
+                  "Legumes/animal foods"
+                ],
+                [
+                  "蛋白和各异微量营养",
+                  "Protein and differing micronutrients"
+                ]
+              ],
+              [
+                [
+                  "油脂/蔬果",
+                  "Fats/produce"
+                ],
+                [
+                  "能量/维生素纤维",
+                  "Energy/vitamins and fibre"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K13-02",
@@ -200,8 +310,77 @@ export const foodKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "分选与脱壳的质量关口",
+          "Cleaning and hulling quality gates"
+        ],
+        "text": [
+          "粒径筛去大杂小杂，风选按空气动力学差异分离轻杂，砻谷将稻壳与糙米分离，后续碾白另去糠。IRRI整精米测定分阶段称重；同时记录原粮、杂质、壳、糠、碎米与整米，统一水分基准。",
+          "Screens remove oversized and undersized matter; air separation removes lighter fractions. Hulling separates husk from brown rice; polishing removes bran. IRRI head rice testing weighs intermediate stages; record raw grain, trash, husk, bran, broken and whole rice on a consistent moisture basis."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k13_d2",
+          "k13_d12"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "筛/风选",
+                  "Screen/winnow"
+                ],
+                [
+                  "尺寸、轻杂与损失",
+                  "Size, light trash and loss"
+                ]
+              ],
+              [
+                [
+                  "脱壳",
+                  "Hulling"
+                ],
+                [
+                  "未脱壳、破碎、壳回收",
+                  "Unhulled, broken grain, husk"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k13-02-process.svg",
+            "alt": [
+              "分选与脱壳的质量关口",
+              "Cleaning and hulling quality gates"
+            ],
+            "caption": [
+              "功能与工序概念图，非工程尺寸图",
+              "Functional/process diagram, not dimensioned engineering drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K13-03",
@@ -282,8 +461,77 @@ export const foodKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "磨具结构与质量比较",
+          "Mill structures and quality comparison"
+        ],
+        "text": [
+          "臼杵以冲击压碎，盘磨利用两个相对运动磨面，辊磨将压碎、磨细和筛分组合。测定单位工时产量、筛上物与筛下物、发热及异物。不同磨机必须以相同粒度规格比较；工业粉尘需防护。实际设备产能数据仍按机型待补。",
+          "Mortar/pestle use impact, querns use relative grinding surfaces, and roller mills combine crushing, grinding and screening. Measure accepted throughput, retained/passing fractions, heating and contamination. Compare equal particle specifications; industrial dust requires protection. Measured machine-specific capacity is not yet stored."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k13_d2",
+          "k13_d3"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "臼杵",
+                  "Mortar/pestle"
+                ],
+                [
+                  "小批、粗碎",
+                  "Small batches, coarse crushing"
+                ]
+              ],
+              [
+                [
+                  "盘磨/辊磨",
+                  "Quern/roller"
+                ],
+                [
+                  "连续进料及分级",
+                  "Continuous feed and grading"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k13-03-process.svg",
+            "alt": [
+              "磨具结构与质量比较",
+              "Mill structures and quality comparison"
+            ],
+            "caption": [
+              "功能与工序概念图，非工程尺寸图",
+              "Functional/process diagram, not dimensioned engineering drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K13-04",
@@ -363,8 +611,86 @@ export const foodKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "传热装置及熟制依据",
+          "Heat transfer and cooking criteria"
+        ],
+        "text": [
+          "煮、蒸和烤分别通过液体、凝结蒸汽、热空气/辐射向食物传热；锅、蒸架、烤炉均需适合食品与热源。USDA家用指南：整块牛猪羊肉内部至少145°F（约63°C）并休息3分钟，绞肉160°F（约71°C），禽肉165°F（约74°C）。这些是美国指南对应类别，不用于罐藏。",
+          "Boiling, steaming and baking transfer heat through liquid, condensing steam, and hot air/radiation. Use suitable food-contact vessels and heat sources. USDA household guidance: whole beef/pork/lamb cuts at least 145°F (~63°C) plus 3-minute rest, ground meat 160°F (~71°C), poultry 165°F (~74°C). These apply to specified US categories, not canning."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k13_d4"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "煮",
+                  "Boil"
+                ],
+                [
+                  "液体传热",
+                  "Liquid heat transfer"
+                ]
+              ],
+              [
+                [
+                  "蒸",
+                  "Steam"
+                ],
+                [
+                  "蒸汽凝结",
+                  "Steam condensation"
+                ]
+              ],
+              [
+                [
+                  "烤",
+                  "Bake"
+                ],
+                [
+                  "热空气、辐射",
+                  "Hot air, radiation"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k13-04-process.svg",
+            "alt": [
+              "传热装置及熟制依据",
+              "Heat transfer and cooking criteria"
+            ],
+            "caption": [
+              "功能与工序概念图，非工程尺寸图",
+              "Functional/process diagram, not dimensioned engineering drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K13-05",
@@ -445,8 +771,77 @@ export const foodKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "面粉到面制品的工序差异",
+          "Flour-to-food processing routes"
+        ],
+        "text": [
+          "同一粉料可走粥、无酵面饼、发酵面包路线；筛分和混合影响均匀，水合和机械操作影响面团网络，发酵气体膨胀需与面团持气性配合。烘焙后冷却再包装以减小冷凝。FDA强调普通面粉是生食品，不以面团外观或发酵判断安全。",
+          "The same flour can yield porridge, unleavened flatbread or leavened bread. Screening and mixing affect uniformity; hydration and working develop dough structure; fermentation gas requires gas retention. Cool baked goods before packing to reduce condensation. FDA treats ordinary flour as raw; appearance or fermentation does not establish safety."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k13_d2",
+          "k13_d5"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "粥/薄饼",
+                  "Porridge/flatbread"
+                ],
+                [
+                  "不依赖发酵",
+                  "No fermentation required"
+                ]
+              ],
+              [
+                [
+                  "面包",
+                  "Bread"
+                ],
+                [
+                  "持气、醒发、烘烤",
+                  "Gas retention, proofing, baking"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k13-05-process.svg",
+            "alt": [
+              "面粉到面制品的工序差异",
+              "Flour-to-food processing routes"
+            ],
+            "caption": [
+              "功能与工序概念图，非工程尺寸图",
+              "Functional/process diagram, not dimensioned engineering drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K13-06",
@@ -526,8 +921,77 @@ export const foodKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "压榨物料与品质指标",
+          "Pressing mass balance and quality"
+        ],
+        "text": [
+          "FAO手动加工技术含框架、压榨腔和活塞原理；榨油将液态油与固体饼分离，过滤去悬浮固体不等于去除溶解污染物。记录含油率、油得率、饼残油、酸价、过氧化值与批次。动物脂另需合规来源和验证热处理；实际限值按油品规范。",
+          "FAO manual processing describes a frame, pressing chamber and piston. Pressing separates liquid oil from cake; filtering particles does not remove dissolved contaminants. Record oil content, yield, residual cake oil, acid/peroxide values and batch. Animal fats need inspected sources and validated thermal processing; limits are oil-specific."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k13_d3",
+          "k13_d2"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "机械压榨",
+                  "Mechanical press"
+                ],
+                [
+                  "清选、压榨、过滤",
+                  "Clean, press, filter"
+                ]
+              ],
+              [
+                [
+                  "动物脂熬炼",
+                  "Rendering"
+                ],
+                [
+                  "合规原料与热工验证",
+                  "Inspected input and validated heat"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k13-06-process.svg",
+            "alt": [
+              "压榨物料与品质指标",
+              "Pressing mass balance and quality"
+            ],
+            "caption": [
+              "功能与工序概念图，非工程尺寸图",
+              "Functional/process diagram, not dimensioned engineering drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K13-07",
@@ -609,8 +1073,61 @@ export const foodKnowledge = [
           "k13_ferment"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "发酵体系与监控指标",
+          "Fermentation systems and monitoring"
+        ],
+        "text": [
+          "面包酵母产生二氧化碳，乳酸发酵食品通过适配微生物及基质条件形成酸度。NCHFP要求发酵/腌渍遵循研究验证配方，不随意改变醋、水、食材比例及盐量。不同乳品和蔬菜不能共用参数；记录菌种来源、温度、时间、pH及偏差，未验证批次不放行。",
+          "Bread yeast generates carbon dioxide; lactic-fermented foods depend on suitable organisms and substrate conditions. NCHFP requires tested formulations without arbitrary changes to vinegar, water, ingredients or salt. Dairy and vegetables need separate parameters; record culture, time, temperature, pH and deviations; do not release unvalidated batches."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k13_d6",
+          "k13_d11"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "酵母",
+                  "Yeast"
+                ],
+                [
+                  "膨松与风味",
+                  "Leavening and flavor"
+                ]
+              ],
+              [
+                [
+                  "乳酸菌",
+                  "Lactic bacteria"
+                ],
+                [
+                  "酸化；产品专用验证",
+                  "Acidification; product validation"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K13-08",
@@ -689,8 +1206,77 @@ export const foodKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "水分活度及保藏设备",
+          "Water activity and preservation equipment"
+        ],
+        "text": [
+          "FDA定义水分活度为同温条件食品平衡水蒸气压与纯水蒸气压的比值；含水量相同不意味着aw相同。干燥设备由气流、热源、托盘及排湿构成，盐藏降低可用水，烟熏不是统一灭菌方法。选择针对食材验证的工艺、包装与冷链；测量aw不单独证明安全。",
+          "FDA defines water activity as equilibrium vapor pressure relative to pure water at the same temperature; equal moisture content does not imply equal aw. Dryers use airflow, heat, trays and exhaust; salting reduces available water; smoking is not universal sterilization. Use validated food-specific processes, packaging and refrigeration; aw alone does not prove safety."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k13_d7",
+          "k13_d11"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "干燥",
+                  "Dry"
+                ],
+                [
+                  "水分迁移与排湿",
+                  "Moisture movement and exhaust"
+                ]
+              ],
+              [
+                [
+                  "盐藏/烟熏",
+                  "Salt/smoke"
+                ],
+                [
+                  "适用配方、冷链及验证",
+                  "Applicable formulation, cold chain, validation"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k13-08-process.svg",
+            "alt": [
+              "水分活度及保藏设备",
+              "Water activity and preservation equipment"
+            ],
+            "caption": [
+              "功能与工序概念图，非工程尺寸图",
+              "Functional/process diagram, not dimensioned engineering drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K13-09",
@@ -773,8 +1359,77 @@ export const foodKnowledge = [
           "k13_cold"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "冷链与罐藏不可互换",
+          "Cold chain versus canning"
+        ],
+        "text": [
+          "USDA家用建议冷藏不高于40°F（约4.4°C），易腐剩菜两小时内冷藏，环境高于90°F（约32.2°C）则一小时。罐藏依食品酸度和经验证热处理；NCHFP指出低酸食品需适用压力罐及专用程序，不以普通煮沸或自制密封设备替代。",
+          "USDA household guidance uses refrigeration at or below 40°F (~4.4°C), within two hours for perishables or one hour above 90°F (~32.2°C). Canning depends on acidity and validated thermal processing; NCHFP requires appropriate pressure canning for low-acid foods, not ordinary boiling or improvised sealed equipment."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k13_d8",
+          "k13_d9"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "冷藏",
+                  "Refrigeration"
+                ],
+                [
+                  "连续温控和记录",
+                  "Continuous temperature control"
+                ]
+              ],
+              [
+                [
+                  "罐藏",
+                  "Canning"
+                ],
+                [
+                  "经验证酸度/热处理/容器",
+                  "Validated acidity, heating and container"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k13-09-process.svg",
+            "alt": [
+              "冷链与罐藏不可互换",
+              "Cold chain versus canning"
+            ],
+            "caption": [
+              "功能与工序概念图，非工程尺寸图",
+              "Functional/process diagram, not dimensioned engineering drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K13-10",
@@ -856,8 +1511,76 @@ export const foodKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "粮仓构成与损耗核对",
+          "Granary components and losses"
+        ],
+        "text": [
+          "FAO粮仓资料要求防雨、防鼠虫、保持干燥并控制温度；仓壁冷点可凝结水分，局部热点提示呼吸、虫霉或受潮。袋仓离地，通风仓按外界湿度决定通风。库存账按相同水分折算质量，水分下降不全是干物质损失。",
+          "FAO storage guidance calls for water exclusion, pest protection, dryness and temperature control. Cold walls can cause condensation; hot spots indicate respiration, infestation or moisture. Elevate bags and ventilate only under suitable humidity. Normalize stock mass to a common moisture basis; water loss is not all dry-matter loss."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k13_d10"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "袋仓",
+                  "Bag store"
+                ],
+                [
+                  "托盘、检查通道",
+                  "Pallets and inspection aisles"
+                ]
+              ],
+              [
+                [
+                  "散装仓",
+                  "Bulk store"
+                ],
+                [
+                  "防水、测温、通风条件",
+                  "Water exclusion, temperature, aeration"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k13-10-process.svg",
+            "alt": [
+              "粮仓构成与损耗核对",
+              "Granary components and losses"
+            ],
+            "caption": [
+              "功能与工序概念图，非工程尺寸图",
+              "Functional/process diagram, not dimensioned engineering drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K13-11",
@@ -939,7 +1662,70 @@ export const foodKnowledge = [
           "k13_quality"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "危害分析与放行记录",
+          "Hazard analysis and release records"
+        ],
+        "text": [
+          "FDA HACCP将危害分析、关键控制点、限值、监测、纠偏、验证和记录分开。先通过清洁与生熟隔离控制普遍风险，再按产品判断需要关键控制的环节。微生物、化学、物理和过敏原检测各有目的，抽样合格不能代替失控过程纠偏。",
+          "FDA HACCP separates hazard analysis, critical control points, limits, monitoring, corrective action, verification and records. Control baseline risks through sanitation and separation, then identify product-specific critical steps. Microbial, chemical, physical and allergen testing serve different purposes; sample acceptance cannot excuse process failure."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k13_d11",
+          "k13_safe"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "微生物",
+                  "Microbial"
+                ],
+                [
+                  "经验证热工、卫生、冷链",
+                  "Validated heat, hygiene, cold chain"
+                ]
+              ],
+              [
+                [
+                  "化学/过敏原",
+                  "Chemical/allergen"
+                ],
+                [
+                  "来源、标签、隔离",
+                  "Source, labels, separation"
+                ]
+              ],
+              [
+                [
+                  "物理",
+                  "Physical"
+                ],
+                [
+                  "筛检与设备检查",
+                  "Screens and equipment inspection"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   }
 ];
