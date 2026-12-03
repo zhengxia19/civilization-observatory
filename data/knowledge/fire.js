@@ -139,6 +139,26 @@ export const fireSources = {
   "fi_cooking": [
     "USFA · Cooking Fire Safety",
     "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/"
+  ],
+  "fi_d06_metal": [
+    "FAO · Metal kilns, Simple Technologies for Charcoal Making, chapter 8",
+    "https://www.fao.org/4/x5328e/x5328e09.htm"
+  ],
+  "fi_d06_moz": [
+    "FAO · Review of woodfuel and charcoal studies in Mozambique",
+    "https://www.fao.org/4/X6796E/X6796E05.htm"
+  ],
+  "fi_d06_coke": [
+    "EIA glossary · Coke (coal)",
+    "https://www.eia.gov/tools/glossary/index.php?id=Coke+%28coal%29"
+  ],
+  "fi_d06_doe": [
+    "DOE · Full Text Glossary — combustion air and efficiency",
+    "https://www.energy.gov/cmei/fuels/full-text-glossary"
+  ],
+  "fi_d06_usfa": [
+    "USFA · Choosing and Using Fire Extinguishers",
+    "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/"
   ]
 };
 export const fireKnowledge = [
@@ -282,8 +302,51 @@ export const fireKnowledge = [
           "fi_co"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "燃烧能量边界与过程诊断",
+          "Combustion energy boundary and diagnosis"
+        ],
+        "text": [
+          "氧化反应释放化学能，燃料干燥、升温及热解消耗一部分热量。对含水固体燃料应统一收到基或干基热值、记录可用热与烟气/炉壁损失；热解不等于完全燃烧。点火能力与稳定供热能力需分别验证：有火星而无稳定火焰并不证明热工设备可用。DOE 将燃烧效率定义为实际燃烧产热与燃料潜在热量之比，系统有用热效率还受传热与排烟影响。",
+          "Oxidation releases chemical energy; drying, heating and pyrolysis consume part of the heat. Use a consistent as-received or dry heating-value basis and account for useful heat, exhaust and wall losses. Ignition is distinct from sustained heat delivery. DOE defines combustion efficiency against potential fuel heat; overall useful-heat efficiency also depends on transfer and exhaust losses."
+        ],
+        "refs": [
+          "fi_d06_doe",
+          "fi_eff",
+          "fi_process"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "Qfuel = m × H\nηuse = Quse / Qfuel",
+            "caption": [
+              "H 使用明确的热值基准；同一系统边界和周期。",
+              "Specify heating-value basis and consistent boundary/period."
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k06-01-heat-balance.svg",
+            "alt": [
+              "原理与组成示意",
+              "Principle and components schematic"
+            ],
+            "caption": [
+              "原创概念图，不表示工程尺寸、施工规范或操作指导。",
+              "Original conceptual schematic; not dimensions, design or operating instructions."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K06-02",
@@ -431,8 +494,89 @@ export const fireKnowledge = [
           "fi_prehistory"
         ],
         "type": "history"
+      },
+      {
+        "title": [
+          "手钻与弓钻器具对照",
+          "Hand drill versus bow drill"
+        ],
+        "text": [
+          "科罗拉多大学博物馆资料列出弓钻的弓、钻杆、承板、握持座和火绒。手钻依靠双手直接驱动，弓钻通过弓绳将往复运动转换成钻杆旋转，握持座承担轴向力。比较时应记录木材配对、含水状况、摩擦端状态、工具磨损和环境；没有普适点火时间。以受控考古实验为依据，不把现代复原结果当作史前普遍操作参数。",
+          "The Colorado museum identifies bow, spindle, hearth board, handhold and tinder. A hand drill is driven directly by the hands; a bow converts reciprocation to spindle rotation and a bearing block supports axial load. Record wood pairing, moisture, friction surface, wear and environment; no universal ignition time exists. Controlled experimental results are not universal prehistoric operating parameters."
+        ],
+        "refs": [
+          "fi_bow",
+          "fi_prehistory"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "器具",
+                "Device"
+              ],
+              [
+                "驱动",
+                "Drive"
+              ],
+              [
+                "额外依赖",
+                "Additional requirements"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "手钻",
+                  "Hand drill"
+                ],
+                [
+                  "手直接驱动",
+                  "Direct manual drive"
+                ],
+                [
+                  "适合的钻杆及承板",
+                  "Suitable spindle and hearth"
+                ]
+              ],
+              [
+                [
+                  "弓钻",
+                  "Bow drill"
+                ],
+                [
+                  "往复弓与绳",
+                  "Reciprocating bow and cord"
+                ],
+                [
+                  "绳索、握持座、工具完整性 [[K07-06]]",
+                  "Cord, bearing block, integrity [[K07-06]]"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k06-02-drill-structure.svg",
+            "alt": [
+              "原理与组成示意",
+              "Principle and components schematic"
+            ],
+            "caption": [
+              "原创概念图，不表示工程尺寸、施工规范或操作指导。",
+              "Original conceptual schematic; not dimensions, design or operating instructions."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K06-03",
@@ -575,8 +719,88 @@ export const fireKnowledge = [
           "fi_camp"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "点火路线的物质基础与史料",
+          "Material basis and historical evidence"
+        ],
+        "text": [
+          "2018年 Sorensen 等通过微磨损与实验比较提出尼安德特人撞击取火证据，是考古推断而非直接记录的操作过程。NPS 的火镰实物说明钢与石英类岩石撞击可以产生火星。黄铁矿与钢火镰为不同材料系统，聚光则依赖日照及适合的光学元件；均需安全管理，不规定统一点火成功率。",
+          "Sorensen et al. (2018) infer Neandertal fire-making from microwear and experiments, not direct observation of operation. NPS describes historical steel and quartz-rock spark production. Pyrite and steel strikers are distinct material systems; solar concentration depends on sunlight and optics. No universal success rate follows from these sources."
+        ],
+        "refs": [
+          "fi_pyrite",
+          "fi_steel",
+          "fi_bow"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线",
+                "Route"
+              ],
+              [
+                "关键依赖",
+                "Key requirement"
+              ],
+              [
+                "局限",
+                "Limitation"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "矿物撞击",
+                  "Mineral percussion"
+                ],
+                [
+                  "适合石材、矿物 [[K04-02]]",
+                  "Suitable rock/mineral [[K04-02]]"
+                ],
+                [
+                  "材料来源与鉴定",
+                  "Material provenance and ID"
+                ]
+              ],
+              [
+                [
+                  "钢火镰",
+                  "Steel striker"
+                ],
+                [
+                  "合适金属与石材 [[K16-07]]",
+                  "Suitable metal and rock [[K16-07]]"
+                ],
+                [
+                  "需要金属加工能力",
+                  "Metalworking required"
+                ]
+              ],
+              [
+                [
+                  "聚光",
+                  "Solar concentration"
+                ],
+                [
+                  "日照、光学器件 [[K24-01]]",
+                  "Sunlight and optics [[K24-01]]"
+                ],
+                [
+                  "天气、季节",
+                  "Weather and season"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K06-04",
@@ -715,8 +939,88 @@ export const fireKnowledge = [
           "fi_camp"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "引火材料检查与失效分类",
+          "Tinder checks and failure categories"
+        ],
+        "text": [
+          "将接收火星或余烬的细小材料、扩大火焰的引火材料和持续供热的燃料分级。博物馆资料中的火绒只是历史器具系统的一个环节。材料干燥度、粒度、可追溯来源、保存和使用环境需检查；避免未知树脂、化学品、处理木材及有毒烟气来源，火源演示只在允许且可控场地进行。",
+          "Distinguish fine materials receiving a spark/ember, intermediate kindling and sustained fuel. Museum tinder examples are only one component of historical systems. Inspect moisture, particle form, provenance, storage and environment. Avoid unidentified resins, chemicals, treated wood and toxic smoke; demonstrations require authorized controlled conditions."
+        ],
+        "refs": [
+          "fi_bow",
+          "fi_wood",
+          "fi_camp"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "观察",
+                "Observation"
+              ],
+              [
+                "可能原因",
+                "Possible cause"
+              ],
+              [
+                "记录",
+                "Record"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "材料受潮",
+                  "Damp material"
+                ],
+                [
+                  "蒸发耗热",
+                  "Evaporation load"
+                ],
+                [
+                  "储存与湿度",
+                  "Storage and moisture"
+                ]
+              ],
+              [
+                [
+                  "只能短暂产生余烬",
+                  "Transient ember"
+                ],
+                [
+                  "供热/材料条件不匹配",
+                  "Mismatch in heat and material"
+                ],
+                [
+                  "受控实验条件",
+                  "Controlled experimental conditions"
+                ]
+              ],
+              [
+                [
+                  "大量烟尘",
+                  "Heavy smoke"
+                ],
+                [
+                  "不完全燃烧或污染物",
+                  "Incomplete combustion or contaminants"
+                ],
+                [
+                  "停止并检查场地及材料",
+                  "Stop and inspect setting/materials"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K06-05",
@@ -862,8 +1166,35 @@ export const fireKnowledge = [
           "fi_eff"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "木柴热值基准及储运计算",
+          "Wood fuel heating-value basis and logistics"
+        ],
+        "text": [
+          "EPA Burn Wise 资料建议燃木含水率低于20%，属于燃木炉使用指导，并非所有工业设备或物种的统一规格。按仪器要求测量新劈开的内部表面，记录温度、树种及读数基准。若湿基水分为25%，100 kg湿柴只含75 kg干物质；用干基热值直接乘湿重会高估能量，还需计入蒸发水分和设备损失。",
+          "EPA Burn Wise recommends wood below 20% moisture for wood burning, not a universal specification for every process or species. Follow meter instructions on a freshly split internal face and record species, temperature and reading basis. At 25% wet-basis moisture, 100 kg wet wood contains 75 kg dry matter; applying dry heating value to wet mass overstates energy, even before evaporation and equipment losses."
+        ],
+        "refs": [
+          "fi_wood",
+          "fi_moist",
+          "fi_eff"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "mdry = mwet × (1 − w)\nQgross,dry = mdry × Hdry",
+            "caption": [
+              "w为湿基水分；第二式不是收到基低位热值或有效供热。",
+              "w is wet-basis moisture; the second expression is neither as-received LHV nor useful heat."
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K06-06",
@@ -1020,8 +1351,96 @@ export const fireKnowledge = [
           "fi_co"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "不同炭化设施的产率证据",
+          "Yield evidence for different carbonization facilities"
+        ],
+        "text": [
+          "FAO 土堆窑章节以风干木料4 t产1 t木炭作为良好实践的示例（约25%风干进料基）；FAO 金属窑章节记录七国培训项目干基平均产率26%（含细炭）；莫桑比克综述另记录部分传统窑平均重量产率16%。各例原料水分、窑型、是否含细炭及统计条件不同，不宜直接排名。土窑设备简单而批次控制及排放较难，工业干馏可回收副产品但要求耐热设备与专业污染控制。",
+          "FAO's earth-mound chapter gives one tonne of charcoal per four tonnes of air-dry wood as good practice (about 25% air-dry feed basis); the metal-kiln chapter reports a seven-country training average of 26% dry-basis yield including fines; a Mozambique review reports a 16% average by weight for some traditional kilns. Moisture, inclusion of fines and conditions differ; do not rank them directly. Earth kilns require less infrastructure but offer limited control; industrial retorts may recover by-products and require professional process and emissions systems."
+        ],
+        "refs": [
+          "fi_mound",
+          "fi_d06_metal",
+          "fi_d06_moz",
+          "fi_products"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "资料",
+                "Source"
+              ],
+              [
+                "报告值",
+                "Reported yield"
+              ],
+              [
+                "基准",
+                "Basis"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "FAO 土堆良好实践",
+                  "FAO earth mound"
+                ],
+                "25%",
+                [
+                  "风干木料",
+                  "Air-dry feed"
+                ]
+              ],
+              [
+                [
+                  "FAO 金属窑培训",
+                  "FAO metal kiln training"
+                ],
+                "26%",
+                [
+                  "干基、含细炭",
+                  "Dry basis, including fines"
+                ]
+              ],
+              [
+                [
+                  "莫桑比克传统窑调查",
+                  "Mozambique review"
+                ],
+                "16%",
+                [
+                  "调查重量基准",
+                  "Survey weight basis"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k06-06-kiln-systems.svg",
+            "alt": [
+              "原理与组成示意",
+              "Principle and components schematic"
+            ],
+            "caption": [
+              "原创概念图，不表示工程尺寸、施工规范或操作指导。",
+              "Original conceptual schematic; not dimensions, design or operating instructions."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K06-07",
@@ -1161,8 +1580,88 @@ export const fireKnowledge = [
           "fi_coke"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "煤级、结焦性与冶金用途",
+          "Coal rank, caking and metallurgical use"
+        ],
+        "text": [
+          "EIA 将煤分为褐煤、次烟煤、烟煤和无烟煤四大煤级；煤级依据碳含量和热值等指标，不等于是否适合焦化。EIA 的焦炭定义指出原料为适用的低灰低硫烟煤，挥发物经工业高温处理脱除；高炉焦还承担料柱支撑、透气和还原等作用，不能仅以热值替代。采购或资源调查需记录工业分析、硫分、结焦性及成焦强度等试验，煤级不能替代这些结果。",
+          "EIA groups coal into lignite, subbituminous, bituminous and anthracite; rank reflects carbon and heat content, not coking suitability. EIA defines coke as a solid carbonaceous residue from suitable low-ash, low-sulfur bituminous coal after industrial heating removes volatiles. Blast-furnace coke also supports burden permeability and reduction, so heating value alone cannot establish substitution. Record proximate analysis, sulfur, caking behaviour and coke strength tests."
+        ],
+        "refs": [
+          "fi_coal",
+          "fi_d06_coke",
+          "fi_coke"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "燃料",
+                "Fuel"
+              ],
+              [
+                "来源",
+                "Origin"
+              ],
+              [
+                "选择依据",
+                "Selection criteria"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "木炭",
+                  "Charcoal"
+                ],
+                [
+                  "木质生物质炭化",
+                  "Wood carbonization"
+                ],
+                [
+                  "灰分、固定碳、强度、更新",
+                  "Ash, fixed carbon, strength, renewal"
+                ]
+              ],
+              [
+                [
+                  "焦炭",
+                  "Coke"
+                ],
+                [
+                  "适用炼焦煤",
+                  "Suitable coking coal"
+                ],
+                [
+                  "灰硫、强度、反应性、透气性",
+                  "Ash/sulfur, strength, reactivity, permeability"
+                ]
+              ],
+              [
+                [
+                  "原煤",
+                  "Raw coal"
+                ],
+                [
+                  "矿产",
+                  "Mineral resource"
+                ],
+                [
+                  "煤级、燃烧设备、排放",
+                  "Rank, combustion equipment, emissions"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K06-08",
@@ -1323,8 +1822,52 @@ export const fireKnowledge = [
           "fi_effheat"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "炉体热流与效率比较",
+          "Furnace heat flows and efficiency"
+        ],
+        "text": [
+          "DOE 工业热工资料把能源传入工件作为共同目标，设备可能是燃料炉、电阻炉或感应等形式。炉内能量经辐射、气体对流及接触传导进入负载，部分随排烟、外壁、开门及冷却流失；直接加热与间接加热的工件污染、气氛及效率不同。比较时统一产量、目标温度、含水率、保温时间和系统边界，不按炉膛温度 alone 判断。",
+          "DOE identifies energy transfer to the material as the shared goal of process heating. Radiation, gas convection and contact conduction transfer heat to the load; exhaust, walls, openings and cooling carry losses. Direct and indirect heating differ in contamination, atmosphere and efficiency. Match throughput, target temperature, moisture, hold time and boundary, not furnace temperature alone."
+        ],
+        "refs": [
+          "fi_process",
+          "fi_heatflow",
+          "fi_heating",
+          "fi_heattypes"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "Qin = Qload + Qexhaust + Qwall + Qother + ΔU",
+            "caption": [
+              "同一周期能量收支；ΔU为设备等储能变化。",
+              "Energy balance over one period; ΔU is change in stored energy."
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k06-08-furnace-heat.svg",
+            "alt": [
+              "原理与组成示意",
+              "Principle and components schematic"
+            ],
+            "caption": [
+              "原创概念图，不表示工程尺寸、施工规范或操作指导。",
+              "Original conceptual schematic; not dimensions, design or operating instructions."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K06-09",
@@ -1482,8 +2025,51 @@ export const fireKnowledge = [
           "fi_co"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "自然通风、机械送风与测温接口",
+          "Natural draft, mechanical air supply and temperature interfaces"
+        ],
+        "text": [
+          "自然通风由密度差及烟道压差驱动；容积式风箱由工作腔容积变化与阀控制，旋转风机利用叶轮输送气体。供风需匹配燃烧设备阻力、燃料和气氛控制；过量空气会增加烟气热损失。热电偶为接触式测温，辐射测温需考虑发射率、视线和校准，不能将外壁或火焰读数直接当工件内部温度。压力、温度及燃烧反馈由适用专业仪表与保护装置管理。",
+          "Natural draft is driven by density and pressure differences; displacement bellows use chamber volume changes and valves, rotary fans use impellers. Air supply must match equipment resistance, fuel and atmosphere; excessive air adds exhaust losses. Thermocouples measure at contact points; radiation readings require emissivity, line of sight and calibration. Wall/flame readings are not internal load temperature. Professional instrumentation and safeguards govern pressure, temperature and combustion feedback."
+        ],
+        "refs": [
+          "fi_heating",
+          "fi_radiation",
+          "fi_thermo"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "Pideal = Δp × Q\nPinput ≈ Δp × Q / η",
+            "caption": [
+              "低压差近似，Pa×m³/s=W；不能用于压缩机高压设计。",
+              "Low-pressure approximation, Pa×m³/s=W; not a high-pressure compressor design."
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k06-09-air-supply.svg",
+            "alt": [
+              "原理与组成示意",
+              "Principle and components schematic"
+            ],
+            "caption": [
+              "原创概念图，不表示工程尺寸、施工规范或操作指导。",
+              "Original conceptual schematic; not dimensions, design or operating instructions."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K06-10",
@@ -1642,7 +2228,87 @@ export const fireKnowledge = [
           "fi_ext"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "烟气与灭火类别的核查表",
+          "Flue-gas and fire-class verification"
+        ],
+        "text": [
+          "CDC 提醒一氧化碳无色无味，木炭及其他燃烧设备不可在不适宜的室内或封闭场所使用；不能靠闻味或烟色判断CO安全。USFA 美国灭火器分类包括A普通固体、B可燃液体、C带电设备、D可燃金属、K烹饪油脂，其他国家类别可能不同。先报警、撤离并按适用规范处置，只有在已训练、火势很小且有安全退路时才考虑使用适配灭火器。",
+          "CDC warns that carbon monoxide is colourless and odourless; charcoal and other combustion equipment must not be used in inappropriate indoor/enclosed spaces. Smell and smoke colour cannot establish CO safety. USFA's US classes include A ordinary combustibles, B flammable liquids, C energized equipment, D combustible metals and K cooking oils/fats; classifications vary internationally. Alert and evacuate first; only consider an appropriate extinguisher for a small fire with training and a safe exit."
+        ],
+        "refs": [
+          "fi_co",
+          "fi_d06_usfa",
+          "fi_smoke"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "监测项目",
+                "Monitor"
+              ],
+              [
+                "意义",
+                "Meaning"
+              ],
+              [
+                "限制",
+                "Limit"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "CO",
+                  "CO"
+                ],
+                [
+                  "不完全燃烧与中毒风险",
+                  "Incomplete combustion and poisoning risk"
+                ],
+                [
+                  "需适用检测器，不能凭感官",
+                  "Suitable detector, not senses"
+                ]
+              ],
+              [
+                [
+                  "烟尘/PM",
+                  "Smoke/PM"
+                ],
+                [
+                  "排放和健康风险",
+                  "Emissions and health risk"
+                ],
+                [
+                  "不代表CO浓度",
+                  "Not a CO measure"
+                ]
+              ],
+              [
+                [
+                  "温度及排烟",
+                  "Temperature/exhaust"
+                ],
+                [
+                  "工艺、排烟状态",
+                  "Process and draft status"
+                ],
+                [
+                  "不证明全部安全条件",
+                  "Does not establish complete safety"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   }
 ];
