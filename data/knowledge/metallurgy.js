@@ -43,6 +43,54 @@ export const metalSources = {
   "k16_energy": [
     "IEA Driving energy efficiency in heavy industries",
     "https://www.iea.org/articles/driving-energy-efficiency-in-heavy-industries"
+  ],
+  "k16_d1": [
+    "USGS copper statistics and information",
+    "https://www.usgs.gov/centers/national-minerals-information-center/copper-statistics-and-information"
+  ],
+  "k16_d2": [
+    "Met: Vessel with six animal friezes",
+    "https://www.metmuseum.org/art/collection/search/325693"
+  ],
+  "k16_d3": [
+    "Stepanov et al. (2022), By the hand of the smelter, Archaeological and Anthropological Sciences 14, 80",
+    "https://doi.org/10.1007/s12520-022-01516-3"
+  ],
+  "k16_d4": [
+    "worldsteel: Sustainability Indicators Report 2025, route-specific data added February 2026",
+    "https://worldsteel.org/sustainable-steel/sustainability-indicators/sustainability-indicators-report-2025/"
+  ],
+  "k16_d5": [
+    "worldsteel: Energy use in the steel industry",
+    "https://worldsteel.org/other-topics/energy-use-in-the-steel-industry/"
+  ],
+  "k16_d6": [
+    "TWI: Tempering versus annealing",
+    "https://www.twi-global.com/technical-knowledge/faqs/annealing-vs-tempering"
+  ],
+  "k16_d7": [
+    "OSHA: foundry molten metal and water hazard, 2023 investigation",
+    "https://www.osha.gov/news/newsreleases/chicago/20230814-0"
+  ],
+  "k16_d8": [
+    "TWI: post-weld heat treatment",
+    "https://www.twi-global.com/technical-knowledge/faqs/faq-what-is-meant-by-postweld-heat-treatment-stress-relief-heat-treatment"
+  ],
+  "k16_d9": [
+    "International Aluminium Institute: Primary Aluminium Smelting Energy Intensity",
+    "https://international-aluminium.org/statistics/primary-aluminium-smelting-energy-intensity/"
+  ],
+  "k16_d10": [
+    "USGS: Zinc",
+    "https://www.usgs.gov/centers/national-minerals-information-center/zinc-statistics-and-information"
+  ],
+  "k16_d11": [
+    "USGS: Lead",
+    "https://www.usgs.gov/centers/national-minerals-information-center/lead-statistics-and-information"
+  ],
+  "k16_d12": [
+    "AMPP: Protective coatings for corrosion control",
+    "https://www.ampp.org/technical-research/what-is-corrosion/protective-coatings-for-corrosion-control"
   ]
 };
 export const metalKnowledge = [
@@ -130,8 +178,79 @@ export const metalKnowledge = [
           "k16_bloom"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "矿石至金属的元素收支",
+          "Element balance from ore to metal"
+        ],
+        "text": [
+          "矿物解离和选矿主要富集目标组分，冶炼通过化学反应改变结合状态，精炼降低杂质，合金化调整组成及性能。假设100 kg矿石含铁40%，若全部回收铁元素上限40 kg；回收率80%时为32 kg铁元素，不等于含渣铁块或合金总质量。路线应根据矿物学、品位、能源、杂质与用途选择。",
+          "Liberation and beneficiation concentrate target constituents, smelting changes chemical bonding, refining removes impurities and alloying adjusts properties. For an assumed 100 kg ore at 40% Fe, the theoretical elemental-iron maximum is 40 kg; 80% recovery gives 32 kg Fe, not the mass of slag-bearing bloom or alloy. Select routes by mineralogy, grade, energy, impurities and end use."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k16_steel",
+          "k16_d1"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "输入",
+                    "Input"
+                  ],
+                  [
+                    "矿石质量×元素品位",
+                    "Ore mass × elemental grade"
+                  ]
+                ],
+                [
+                  [
+                    "产出",
+                    "Output"
+                  ],
+                  [
+                    "各产品质量×元素含量之和",
+                    "Sum of product mass × element fraction"
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k16-01-principle.svg",
+            "alt": [
+              "矿石至金属的元素收支",
+              "Element balance from ore to metal"
+            ],
+            "caption": [
+              "概念原理图，不含设备尺寸、操作参数或专业设计",
+              "Conceptual schematic, not equipment dimensions, operating parameters or engineering design"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K16-02",
@@ -215,8 +334,78 @@ export const metalKnowledge = [
           "k16_china"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "铜矿物与质量链",
+          "Copper minerals and quality chain"
+        ],
+        "text": [
+          "自然铜可通过机械成形获得器物；硫化铜矿的常见工业路径是采选、冶炼及电解精炼，氧化矿存在不同的湿法处理路线。两者不是简单按炉温互换，须评估矿物学、杂质、废水和尾渣。USGS将电解精炼铜阴极列为硫化矿工业生产链终点之一；电气用途仍须按具体标准验证导电率和杂质。",
+          "Native copper can be mechanically formed. Sulfide ores commonly follow mining, concentration, smelting and electrolytic refining; oxide ores may follow other hydrometallurgical routes. They are not interchangeable merely by temperature; evaluate mineralogy, impurities, effluent and residues. USGS describes refined copper cathode as a product of the sulfide route; electrical uses still require conductivity and impurity specifications."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k16_d1"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "自然铜",
+                    "Native copper"
+                  ],
+                  [
+                    "加工性能与材料纯度",
+                    "Workability and purity"
+                  ]
+                ],
+                [
+                  [
+                    "矿石路线",
+                    "Ore route"
+                  ],
+                  [
+                    "矿物学—回收—精炼—产品检验",
+                    "Mineralogy—recovery—refining—testing"
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k16-02-principle.svg",
+            "alt": [
+              "铜矿物与质量链",
+              "Copper minerals and quality chain"
+            ],
+            "caption": [
+              "概念原理图，不含设备尺寸、操作参数或专业设计",
+              "Conceptual schematic, not equipment dimensions, operating parameters or engineering design"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K16-03",
@@ -299,8 +488,64 @@ export const metalKnowledge = [
           "k16_bronze"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "青铜器与材料验收",
+          "Bronze artefacts and material acceptance"
+        ],
+        "text": [
+          "大都会博物馆西亚铁器时代铜锡合金器物说明青铜既可铸造也可锤打；商周青铜文化有分铸或范铸传统。青铜不是单一固定配方，锡、其他合金元素、铸造组织与缺陷共同影响性能。锡矿来源与供应链需另行追踪；铸件验收应核对化学组成、缩孔、气孔及用途要求。",
+          "The Met's Western Asian Iron Age vessel illustrates casting and hammering of copper–tin alloys; Shang and Zhou bronze traditions include piece-mould casting. Bronze is not one fixed recipe: tin, other elements, microstructure and defects affect performance. Trace tin supply separately; check composition, shrinkage cavities, porosity and application requirements."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k16_d2",
+          "k16_china",
+          "k16_bronze"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "锡源",
+                    "Tin supply"
+                  ],
+                  [
+                    "矿源、品位及供应链",
+                    "Source, grade and supply chain"
+                  ]
+                ],
+                [
+                  [
+                    "青铜铸件",
+                    "Bronze casting"
+                  ],
+                  [
+                    "成分、组织及缺陷",
+                    "Composition, microstructure, defects"
+                  ]
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K16-04",
@@ -386,8 +631,79 @@ export const metalKnowledge = [
           "k16_experiment"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "实验考古证据与块炼产品",
+          "Experimental evidence and bloom products"
+        ],
+        "text": [
+          "Stepanov等2022年论文报告2019及2020年进行4次专业竖炉冶炼实验，并通过显微、化学及硬度测试研究矿石、炉渣、铁块和锻后条材。实验采用电动鼓风，因此不能直接证明史前人工鼓风的劳动效率。研究所选矿石报告Fe₂O₃约70–80 wt%，不是铁元素品位；论文表3列物料和产率，当前未独立提取表中产出数值。块炼产品含渣，需后续锻实；高温、一氧化碳及熔渣要求专业场地。",
+          "Stepanov et al. (2022) report four professionally supervised shaft-furnace experiments in 2019 and 2020, examining ores, slags, blooms and forged bars with microscopy, chemistry and hardness tests. Electric air supply means the experiments do not directly establish prehistoric labour efficiency. Selected ores were reported at approximately 70–80 wt% Fe₂O₃, not elemental Fe grade; Table 3 contains mass/yield records not independently extracted here. Bloom includes slag and needs consolidation; high heat, CO and slag require professional facilities."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k16_d3",
+          "k16_bloom"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "证据",
+                    "Evidence"
+                  ],
+                  [
+                    "4次实验；分析矿石、炉渣、铁块、条材",
+                    "Four trials; ore, slag, bloom, bar analysis"
+                  ]
+                ],
+                [
+                  [
+                    "限制",
+                    "Limit"
+                  ],
+                  [
+                    "现代辅助设备；产率表尚待提取",
+                    "Modern auxiliaries; yield table pending"
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k16-04-principle.svg",
+            "alt": [
+              "实验考古证据与块炼产品",
+              "Experimental evidence and bloom products"
+            ],
+            "caption": [
+              "概念原理图，不含设备尺寸、操作参数或专业设计",
+              "Conceptual schematic, not equipment dimensions, operating parameters or engineering design"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K16-05",
@@ -472,8 +788,80 @@ export const metalKnowledge = [
           "k16_routes"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "高炉功能分区与工业边界",
+          "Blast furnace functional regions"
+        ],
+        "text": [
+          "高炉是逆流气固反应和熔融分离系统：固体炉料下行，气体上行，铁水与渣在下部收集并由专业系统排出。焦炭同时承担还原、供热与维持料柱透气等作用。worldsteel报告2024年BF-BOF整条路线能耗23.88 GJ/t粗钢、CO₂强度2.34 t/t粗钢；并非单座高炉的能耗或操作参数。",
+          "A blast furnace is a counter-current gas–solid reaction and molten-phase separation system: burden descends, gas rises and hot metal and slag collect below for controlled discharge. Coke serves reduction, heat and burden permeability. worldsteel reports 2024 BF-BOF route energy of 23.88 GJ/t crude steel and CO₂ intensity of 2.34 t/t; these are route-wide, not single-furnace operating parameters."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k16_steel",
+          "k16_d4",
+          "k16_d5"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "上部",
+                    "Upper region"
+                  ],
+                  [
+                    "炉料与气体交换、还原",
+                    "Burden/gas exchange and reduction"
+                  ]
+                ],
+                [
+                  [
+                    "下部",
+                    "Lower region"
+                  ],
+                  [
+                    "熔融分离及铁水炉渣收集",
+                    "Molten separation and collection"
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k16-05-principle.svg",
+            "alt": [
+              "高炉功能分区与工业边界",
+              "Blast furnace functional regions"
+            ],
+            "caption": [
+              "概念原理图，不含设备尺寸、操作参数或专业设计",
+              "Conceptual schematic, not equipment dimensions, operating parameters or engineering design"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K16-06",
@@ -560,8 +948,79 @@ export const metalKnowledge = [
           "k16_irena"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "三条现代钢铁路线及能源",
+          "Three modern steel routes and energy"
+        ],
+        "text": [
+          "高炉—转炉以矿石、还原剂和铁水精炼为主；废钢电炉依赖合格废钢及电力；直接还原铁—电炉以直接还原产品补充铁源。早期渗碳、脱碳调整碳含量的路线与现代规模工艺不可直接等同。钢种还取决于杂质控制、合金化、成形与热处理，不由炼钢炉型单独决定。",
+          "BF-BOF uses ore, reductant and hot-metal refining; scrap-EAF depends on suitable scrap and electricity; DRI-EAF uses directly reduced iron as an iron source. Early carburization/decarburization is not equivalent to modern industrial routes. Steel grade depends on impurity control, alloying, forming and heat treatment, not furnace type alone."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k16_steel",
+          "k16_d4"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "BF-BOF",
+                    "BF-BOF"
+                  ],
+                  [
+                    "矿石—铁水—粗钢",
+                    "Ore—hot metal—steel"
+                  ]
+                ],
+                [
+                  [
+                    "Scrap/DRI-EAF",
+                    "Scrap/DRI-EAF"
+                  ],
+                  [
+                    "废钢或DRI—电炉—粗钢",
+                    "Scrap or DRI—EAF—steel"
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k16-06-principle.svg",
+            "alt": [
+              "三条现代钢铁路线及能源",
+              "Three modern steel routes and energy"
+            ],
+            "caption": [
+              "概念原理图，不含设备尺寸、操作参数或专业设计",
+              "Conceptual schematic, not equipment dimensions, operating parameters or engineering design"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K16-07",
@@ -643,8 +1102,80 @@ export const metalKnowledge = [
           "k16_hard"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "热处理目的与组织检验",
+          "Heat-treatment goals and microstructure checks"
+        ],
+        "text": [
+          "退火常用于软化、改善加工性或消除应力，正火、淬火与回火对应不同组织演变；回火可降低淬硬钢的脆性。钢的碳含量、合金成分、截面、初始组织及冷却条件改变结果。温度—时间示意只表示加热、保温、冷却等阶段，实际制度由材料规范、设备和性能试验确定。硬度不能单独代表韧性。",
+          "Annealing commonly improves softness, workability or stress relief; normalizing, quenching and tempering produce different microstructural changes. Tempering can reduce brittleness of hardened steel. Carbon, alloy content, section size, initial structure and cooling affect results. The time–temperature schematic only shows stages; actual schedules require material specifications, equipment and tests. Hardness alone does not measure toughness."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k16_d6",
+          "k16_heat",
+          "k16_hard"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "组织",
+                    "Microstructure"
+                  ],
+                  [
+                    "金相、相组成及缺陷",
+                    "Metallography, phases and defects"
+                  ]
+                ],
+                [
+                  [
+                    "性能",
+                    "Properties"
+                  ],
+                  [
+                    "硬度、拉伸、冲击及适用标准",
+                    "Hardness, tensile, impact and standards"
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k16-07-principle.svg",
+            "alt": [
+              "热处理目的与组织检验",
+              "Heat-treatment goals and microstructure checks"
+            ],
+            "caption": [
+              "概念原理图，不含设备尺寸、操作参数或专业设计",
+              "Conceptual schematic, not equipment dimensions, operating parameters or engineering design"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K16-08",
@@ -728,8 +1259,79 @@ export const metalKnowledge = [
           "k16_routes"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "铸造锻造轧制与损失",
+          "Casting, forging, rolling and losses"
+        ],
+        "text": [
+          "铸造以模腔成形；锻造以压缩载荷塑性变形；轧制以辊隙改变截面。缩孔、偏析、裂纹、折叠和尺寸偏差须按工艺检查。假设坯料100 kg、合格件86 kg，质量收得率86%，未计返料再循环；不是实测行业平均。OSHA的事故调查证实熔融金属遇水存在蒸汽爆炸风险，专业防护不可省略。",
+          "Casting forms in a mould; forging shapes through compressive deformation; rolling changes cross-section through rolls. Inspect shrinkage, segregation, cracks, laps and dimensional errors by process. An assumed 100 kg blank and 86 kg accepted part give 86% mass yield before recycle, not an industry average. OSHA investigations demonstrate steam explosion risk from molten metal contacting water."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k16_bronze",
+          "k16_d7"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "铸造",
+                    "Casting"
+                  ],
+                  [
+                    "模具、凝固、缩孔与气孔",
+                    "Mould, solidification, shrinkage and porosity"
+                  ]
+                ],
+                [
+                  [
+                    "锻轧",
+                    "Forging/rolling"
+                  ],
+                  [
+                    "变形、裂纹、尺寸及收得率",
+                    "Deformation, cracks, dimensions, yield"
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k16-08-principle.svg",
+            "alt": [
+              "铸造锻造轧制与损失",
+              "Casting, forging, rolling and losses"
+            ],
+            "caption": [
+              "概念原理图，不含设备尺寸、操作参数或专业设计",
+              "Conceptual schematic, not equipment dimensions, operating parameters or engineering design"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K16-09",
@@ -813,8 +1415,63 @@ export const metalKnowledge = [
           "k16_routes"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "连接工艺及检验分层",
+          "Joining and inspection hierarchy"
+        ],
+        "text": [
+          "熔焊通过连接区熔合形成接头；钎焊利用低于母材熔点的填料形成连接；铆接及螺栓属机械连接。材料、荷载、腐蚀、热影响区及维护条件决定选择。焊接残余应力及热处理需专业评估；检验按用途选择外观、尺寸、无损或力学试验，不能用单一外观判断结构安全。切削和磨削另核对机床、夹具及防护。",
+          "Fusion welding joins by melting the joint region; brazing uses filler below the parent material's melting point; rivets and bolts are mechanical joints. Select by material, load, corrosion, heat-affected zone and maintenance. Welding stress and heat treatment require qualified review; choose visual, dimensional, nondestructive or mechanical tests by use, not appearance alone. Machining also requires appropriate machines, fixtures and guards."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k16_d8",
+          "k16_heat"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "连接",
+                    "Joining"
+                  ],
+                  [
+                    "材料、荷载、可拆性、热影响",
+                    "Material, loading, removability, heat effects"
+                  ]
+                ],
+                [
+                  [
+                    "加工",
+                    "Machining"
+                  ],
+                  [
+                    "尺寸、公差、表面与设备安全",
+                    "Dimensions, tolerance, surface and machine safety"
+                  ]
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K16-10",
@@ -899,8 +1556,81 @@ export const metalKnowledge = [
           "k16_steel"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "有色金属产业链与计量边界",
+          "Nonferrous chains and measurement boundaries"
+        ],
+        "text": [
+          "铝产业通常经铝土矿、氧化铝及电解铝等功能阶段；铅锌按矿物和精矿性质选择专业冶炼精炼，毒性、含尘废气和废水须控制。IAI区分铝电解交流耗电与直流过程效率，交流边界含整流及常规辅助设施而不含铸造和炭素厂电耗。当前未提取地区和年份数值，避免跨边界比较。",
+          "Aluminium commonly proceeds through bauxite, alumina and electrolytic aluminium stages; lead and zinc require specialist routes matched to mineral and concentrate properties, with toxic emissions and effluent controls. IAI distinguishes AC energy including rectification/normal smelter auxiliaries from DC process efficiency; AC excludes casting and carbon-plant electricity. Regional/year values have not yet been extracted, preventing cross-boundary comparisons."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k16_al",
+          "k16_d9",
+          "k16_d10",
+          "k16_d11"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "铝",
+                    "Aluminium"
+                  ],
+                  [
+                    "矿山—氧化铝—电解—产品",
+                    "Mine—alumina—electrolysis—product"
+                  ]
+                ],
+                [
+                  [
+                    "铅锌",
+                    "Lead/zinc"
+                  ],
+                  [
+                    "矿物、精炼、排放与职业暴露",
+                    "Mineralogy, refining, emissions and exposure"
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k16-10-principle.svg",
+            "alt": [
+              "有色金属产业链与计量边界",
+              "Nonferrous chains and measurement boundaries"
+            ],
+            "caption": [
+              "概念原理图，不含设备尺寸、操作参数或专业设计",
+              "Conceptual schematic, not equipment dimensions, operating parameters or engineering design"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K16-11",
@@ -982,8 +1712,62 @@ export const metalKnowledge = [
           "k16_hard"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "腐蚀机制及涂层检查",
+          "Corrosion mechanisms and coating checks"
+        ],
+        "text": [
+          "腐蚀涉及材料与环境的化学或电化学作用，异种金属接触、电解质及缝隙可能改变局部腐蚀。通过材料选择、隔离、防护涂层或专业阴极保护降低风险。AMPP强调防护涂层与基材保护；验收需检查表面处理、膜厚、附着、完整性及服役环境。当前无指定涂层体系的耐久实测数据。",
+          "Corrosion involves chemical/electrochemical interaction with environment; dissimilar-metal contact, electrolyte and crevices can alter local corrosion. Material selection, isolation, coatings or engineered cathodic protection reduce risk. AMPP describes protective coatings; inspect preparation, thickness, adhesion, integrity and service environment. No measured durability for a specified coating system is supplied here."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k16_d12"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "基材",
+                    "Substrate"
+                  ],
+                  [
+                    "材质、环境、污染及表面处理",
+                    "Material, environment, contamination, preparation"
+                  ]
+                ],
+                [
+                  [
+                    "防护",
+                    "Protection"
+                  ],
+                  [
+                    "涂层完整性、附着和维护",
+                    "Coating integrity, adhesion, maintenance"
+                  ]
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K16-12",
@@ -1068,7 +1852,99 @@ export const metalKnowledge = [
           "k16_energy"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "2024年钢铁路线实际数据",
+          "2024 steel-route reported data"
+        ],
+        "text": [
+          "worldsteel 2025可持续指标报告于2026年2月增补按工艺划分的2022–2024能耗与CO₂强度表。以下为2024年数据，单位统一按吨粗钢。DRI-EAF全球产量分母由worldsteel估算；CO₂强度不等同包含其他温室气体及上游矿业排放的扩展GHG指标。矿石实际品位及分路线元素回收率仍缺，不能据能耗反推。",
+          "The worldsteel Sustainability Indicators Report 2025 added 2022–2024 route-specific energy and CO₂ data in February 2026. The following 2024 figures use tonnes of crude steel. The DRI-EAF denominator is estimated by worldsteel; CO₂ intensity differs from expanded GHG indicators including other gases and upstream mining. Actual ore grades and route-specific elemental recovery remain missing."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k16_d4"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线",
+                "Route"
+              ],
+              [
+                "能耗 GJ/t粗钢",
+                "Energy GJ/t crude steel"
+              ],
+              [
+                "CO₂ t/t粗钢",
+                "CO₂ t/t crude steel"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "全球 / Global",
+                  "全球 / Global"
+                ],
+                [
+                  "20.95",
+                  "20.95"
+                ],
+                [
+                  "1.92",
+                  "1.92"
+                ]
+              ],
+              [
+                [
+                  "BF-BOF",
+                  "BF-BOF"
+                ],
+                [
+                  "23.88",
+                  "23.88"
+                ],
+                [
+                  "2.34",
+                  "2.34"
+                ]
+              ],
+              [
+                [
+                  "Scrap-EAF",
+                  "Scrap-EAF"
+                ],
+                [
+                  "9.84",
+                  "9.84"
+                ],
+                [
+                  "0.69",
+                  "0.69"
+                ]
+              ],
+              [
+                [
+                  "DRI-EAF",
+                  "DRI-EAF"
+                ],
+                [
+                  "23.30",
+                  "23.30"
+                ],
+                [
+                  "1.47",
+                  "1.47"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   }
 ];
