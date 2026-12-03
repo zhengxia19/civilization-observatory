@@ -135,6 +135,102 @@ export const stoneSources = {
   "st_parks": [
     "NPS · Geology: Get Involved",
     "https://www.nps.gov/subjects/geology/get-involved.htm"
+  ],
+  "k03d_igneous": [
+    "NPS · Igneous Rocks (photographs and textures)",
+    "https://www.nps.gov/subjects/geology/igneous.htm"
+  ],
+  "k03d_sed": [
+    "NPS · Sedimentary Rocks (photographs)",
+    "https://www.nps.gov/subjects/geology/sedimentary.htm"
+  ],
+  "k03d_meta": [
+    "NPS · Metamorphic Rocks (photographs)",
+    "https://home.nps.gov/subjects/geology/metamorphic.htm"
+  ],
+  "k03d_key": [
+    "MSA · Rock Identification Key",
+    "https://msaweb.org/rock-key/"
+  ],
+  "k03d_flint": [
+    "Ohio DNR · Flint, identification",
+    "https://ohiodnr.gov/discover-and-learn/rock-minerals-fossils/minerals/flint"
+  ],
+  "k03d_chert": [
+    "Ohio DNR · Chert, identification",
+    "https://ohiodnr.gov/discover-and-learn/rock-minerals-fossils/common-rocks/chert"
+  ],
+  "k03d_obs": [
+    "NPS · Obsidian: The MVP of Yellowstone's Stones",
+    "https://home.nps.gov/articles/archeology-obsidian-mvp-yellowstone-stones.htm"
+  ],
+  "k03d_wear": [
+    "UC Davis CEAD · Grinding experiments, Table 1 and Recording use-wear",
+    "https://cead.ucdavis.edu/groundstone-about.html"
+  ],
+  "k03d_tests": [
+    "Natural Stone Institute · Relevant ASTM Standards",
+    "https://www.naturalstoneinstitute.org/designprofessionals/astm/"
+  ],
+  "k03d_granite": [
+    "Natural Stone Institute · Granite, properties",
+    "https://www.naturalstoneinstitute.org/stoneprofessionals/varieties/granite/"
+  ],
+  "k03d_lime": [
+    "Natural Stone Institute · Travertine, Limestone, Dolomitic Limestone",
+    "https://www.naturalstoneinstitute.org/stoneprofessionals/varieties/limestone/"
+  ],
+  "k03d_example": [
+    "Natural Stone Institute · Stone of the Year, Virginia Black properties (supplier data)",
+    "https://www.naturalstoneinstitute.org/about/stone-of-the-year/"
+  ],
+  "k03d_ethiopia": [
+    "Geologic and Geotechnical Investigation of Basement Rocks and Mesozoic Sandstone for Dimension Stone Potential in Northwestern Ethiopia (2025), Table 3",
+    "https://link.springer.com/article/10.1007/s00603-025-04450-7"
+  ],
+  "k03d_limeus": [
+    "USGS · Limestone: A Crucial and Versatile Industrial Mineral Commodity",
+    "https://pubs.usgs.gov/fs/2008/3089/"
+  ],
+  "k03d_silica": [
+    "USGS · Silica Statistics and Information",
+    "https://www.usgs.gov/centers/national-minerals-information-center/silica-statistics-and-information"
+  ],
+  "k03d_bgs": [
+    "BGS · Irvine district, geological memoir, industrial minerals",
+    "https://webapps.bgs.ac.uk/memoirs/docs/B01872.html"
+  ],
+  "k03d_collect": [
+    "USGS · Collecting Rocks, field records",
+    "https://pubs.usgs.gov/gip/collect1/collectgip.html"
+  ],
+  "k03d_density": [
+    "EPA CLU-IN · Gravity Methods, rock density table",
+    "https://clu-in.org/characterization/technologies/default2.focus/sec/Geophysical_Methods/cat/Gravity_Methods/"
+  ],
+  "k03d_tools": [
+    "King's College London, Art of Making · Stoneworking Tools and Toolmarks",
+    "https://aofm-os.kdl.kcl.ac.uk/content/essays/2-stoneworking-tools-and-toolmarks-w-wootton-b-russell-p-rockwell/"
+  ],
+  "k03d_process": [
+    "King's College London, Art of Making · Stoneworking Techniques and Processes",
+    "https://aofm-os.kdl.kcl.ac.uk/content/essays/3-stoneworking-techniques-and-processes-w-wootton-b-russell-p-rockwell/"
+  ],
+  "k03d_quarry": [
+    "NPS · Quarrying and Grit: What it Takes",
+    "https://www.nps.gov/articles/quarrying-and-grit-what-it-takes.htm"
+  ],
+  "k03d_dust": [
+    "NIOSH · Safe Work Practices for Silica",
+    "https://www.cdc.gov/niosh/silica/work/index.html"
+  ],
+  "k03d_osha": [
+    "OSHA · 29 CFR 1910.1053, Respirable crystalline silica",
+    "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.1053"
+  ],
+  "k03d_lab": [
+    "Natural Stone Institute · Natural Stone Testing Services",
+    "https://www.naturalstoneinstitute.org/resources/natural-stone-testing-services/"
   ]
 };
 export const stoneKnowledge = [
@@ -181,7 +277,8 @@ export const stoneKnowledge = [
       "K03-03",
       "K03-04",
       "K03-05",
-      "K03-06"
+      "K03-06",
+      "K04-02"
     ],
     "sections": [
       {
@@ -293,7 +390,138 @@ export const stoneKnowledge = [
           "st_key"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "岩石图鉴与现场判别键",
+          "Specimen atlas and field decision key"
+        ],
+        "text": [
+          "先看已有新鲜面：可辨互嵌矿物晶粒且无明显层理，可考虑粗粒火成岩；胶结砂粒提示砂岩；定向片理或矿物条带提示变质作用。细粒深色岩、碳酸盐岩和硅质岩须补查矿物组成、地层及试验。NPS三大岩类页面含实际标本或露头照片，MSA检索键提供进一步图文鉴定。示意图只用于辨识结构，不将生成图当真实标本。",
+          "Inspect fresh existing surfaces: interlocking visible crystals without obvious bedding suggest coarse igneous rock; cemented grains suggest sandstone; preferred mineral orientation or banding suggests metamorphism. Fine dark, carbonate and siliceous rocks require mineral and geologic checks. NPS rock-type pages provide actual photographs; the MSA key offers further illustrated identification. The schematic is for textures, not a real specimen."
+        ],
+        "refs": [
+          "k03d_igneous",
+          "k03d_sed",
+          "k03d_meta",
+          "k03d_key"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/stone/texture-key.svg",
+            "alt": [
+              "常见岩石结构识别示意",
+              "Common rock texture clues"
+            ],
+            "caption": [
+              "常见岩石结构识别示意（示意图，不是实物照片）",
+              "Common rock texture clues (schematic, not a specimen photo)"
+            ],
+            "credit": [
+              "本站原创示意；实物资料见本节引用",
+              "Original schematic; specimen references linked below"
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "候选",
+                "Candidate"
+              ],
+              [
+                "可见结构",
+                "Visible texture"
+              ],
+              [
+                "复核",
+                "Confirm"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "花岗岩",
+                  "Granite"
+                ],
+                [
+                  "粗粒互嵌，石英长石等",
+                  "Coarse intergrowth, quartz/feldspar"
+                ],
+                [
+                  "矿物组合与产状",
+                  "Minerals and occurrence"
+                ]
+              ],
+              [
+                [
+                  "玄武岩",
+                  "Basalt"
+                ],
+                [
+                  "通常细粒，可有气孔",
+                  "Often fine, may be vesicular"
+                ],
+                [
+                  "不能凭黑色定名",
+                  "Color insufficient"
+                ]
+              ],
+              [
+                [
+                  "砂岩",
+                  "Sandstone"
+                ],
+                [
+                  "胶结砂粒",
+                  "Cemented sand grains"
+                ],
+                [
+                  "颗粒与胶结物",
+                  "Grains and cement"
+                ]
+              ],
+              [
+                [
+                  "板岩/片麻岩",
+                  "Slate/gneiss"
+                ],
+                [
+                  "劈理或矿物条带",
+                  "Cleavage or banding"
+                ],
+                [
+                  "区分沉积层理",
+                  "Distinguish bedding"
+                ]
+              ],
+              [
+                [
+                  "石灰岩/石英岩",
+                  "Limestone/quartzite"
+                ],
+                [
+                  "颜色可相近",
+                  "May share color"
+                ],
+                [
+                  "矿物硬度、岩相及碳酸盐分析",
+                  "Hardness, petrography and carbonate test"
+                ]
+              ]
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "岩石图鉴",
+      "岩石鉴定",
+      "rock identification",
+      "rock texture"
     ]
   },
   {
@@ -336,7 +564,8 @@ export const stoneKnowledge = [
       "K03-01",
       "K03-03",
       "K03-06",
-      "K03-08"
+      "K03-08",
+      "K07-02"
     ],
     "sections": [
       {
@@ -430,7 +659,93 @@ export const stoneKnowledge = [
           "st_obsidian"
         ],
         "type": "history"
+      },
+      {
+        "title": [
+          "打制原料实物参考与选材矩阵",
+          "Toolstone references and material matrix"
+        ],
+        "text": [
+          "俄亥俄州自然资源部门的燧石、硅质岩图文资料可用于查看微晶石英、蜡状光泽与贝壳状断裂。黄石NPS资料展示黑曜石出露及考古来源。采样时先查来源与既有断面、内部裂隙和夹杂；针对一般材料加工比较刮削持久性和崩损。考古物品及受保护产地仅供研究，不能采集。",
+          "Ohio DNR flint/chert descriptions and illustrations show microcrystalline quartz, waxy luster and curved fracture. Yellowstone NPS documentation illustrates obsidian sources and archaeological context. Screen origin, existing fracture surfaces, internal cracks and inclusions; compare edge retention and breakage in ordinary material processing. Protected sites and artifacts are for study, not collection."
+        ],
+        "refs": [
+          "k03d_flint",
+          "k03d_chert",
+          "k03d_obs"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "材料",
+                "Material"
+              ],
+              [
+                "辨认线索",
+                "Clues"
+              ],
+              [
+                "加工选择",
+                "Processing choice"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "燧石/硅质岩",
+                  "Flint/chert"
+                ],
+                [
+                  "细密，常见贝壳状断口",
+                  "Fine, often curved fracture"
+                ],
+                [
+                  "均质性优先，注意风化壳",
+                  "Favor homogeneous material; check rind"
+                ]
+              ],
+              [
+                [
+                  "黑曜石",
+                  "Obsidian"
+                ],
+                [
+                  "玻璃状，火山地质背景",
+                  "Glassy; volcanic context"
+                ],
+                [
+                  "精细加工候选；易崩损",
+                  "Fine-work candidate; brittle"
+                ]
+              ],
+              [
+                [
+                  "细粒石英岩",
+                  "Fine quartzite"
+                ],
+                [
+                  "紧密晶粒，硬度高",
+                  "Interlocked hard grains"
+                ],
+                [
+                  "试验材料均匀性，必要时磨制",
+                  "Test uniformity; grind if suitable"
+                ]
+              ]
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "燧石",
+      "黑曜石",
+      "chert",
+      "obsidian"
     ]
   },
   {
@@ -480,7 +795,9 @@ export const stoneKnowledge = [
       "K03-02",
       "K03-04",
       "K03-08",
-      "K03-09"
+      "K03-09",
+      "K18-08",
+      "K07-03"
     ],
     "sections": [
       {
@@ -586,7 +903,100 @@ export const stoneKnowledge = [
           "st_osha"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "实验磨耗记录与效率比较",
+          "Experimental wear records and efficiency comparison"
+        ],
+        "text": [
+          "UC Davis CEAD公开的磨石实验使用砂岩、玄武岩/安山岩等不同工具组合加工印第安稻草种子；在实验前、累计2小时20分钟及4小时40分钟后记录宏观图与20倍、40倍显微图。实际磨痕图可通过该实验页面查阅。不同形制与动作会形成不同磨耗，不能仅从一张照片估计产能。若比较生产效率，统一原料、含水率、目标粒度和时间，记录工件去除量、磨石损失及粉尘控制。",
+          "The UC Davis CEAD grinding experiment used sandstone and basalt/andesite tool sets with Indian ricegrass seeds. It documented surfaces before use and after cumulative 2 h 20 min and 4 h 40 min using macro photographs and 20×/40× microscopy. Actual wear images are linked. Different forms and motions create different wear; a photo alone does not quantify productivity. Compare efficiency using matched feed, moisture, target particle size and duration, recording output, tool wear and dust control."
+        ],
+        "refs": [
+          "k03d_wear",
+          "k03d_dust"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "磨料/磨面",
+                "Abrasive/surface"
+              ],
+              [
+                "选择原则",
+                "Selection"
+              ],
+              [
+                "指标",
+                "Measure"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "较粗粒",
+                  "Coarser grain"
+                ],
+                [
+                  "适合部分粗去除",
+                  "Some bulk removal"
+                ],
+                [
+                  "单位时间去除量、掉粒",
+                  "Removal rate, grain loss"
+                ]
+              ],
+              [
+                [
+                  "较细粒",
+                  "Finer grain"
+                ],
+                [
+                  "用于后续表面改善",
+                  "Later finishing"
+                ],
+                [
+                  "表面质量、加工时间",
+                  "Surface quality, time"
+                ]
+              ],
+              [
+                [
+                  "游离磨粒",
+                  "Loose abrasive"
+                ],
+                [
+                  "需与基面和工件匹配",
+                  "Match carrier and workpiece"
+                ],
+                [
+                  "磨粒消耗、磨损",
+                  "Abrasive consumption, wear"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "formula",
+            "value": "R = Δmwork/t;  W = Δmtool/Δmwork",
+            "caption": [
+              "假设10 min去除工件20 g、磨石损失2 g，则R=2 g/min、W=0.1；不是CEAD实验数据。",
+              "Hypothetical 20 g workpiece removal and 2 g tool loss over 10 min give R=2 g/min, W=0.1; not CEAD measurements."
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "磨石",
+      "磨耗实验",
+      "grinding wear",
+      "abrasive"
     ]
   },
   {
@@ -634,7 +1044,8 @@ export const stoneKnowledge = [
       "K03-05",
       "K03-06",
       "K03-07",
-      "K03-09"
+      "K03-09",
+      "K14-04"
     ],
     "sections": [
       {
@@ -745,7 +1156,101 @@ export const stoneKnowledge = [
           "st_astm"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "石材物理性能的实际证据",
+          "Published physical-property evidence"
+        ],
+        "text": [
+          "NSI商业花岗岩类别资料给出吸水率约0.05%–0.40%的范围，但不涵盖全部地质学花岗岩。NSI公布的Virginia Black供应商试验数据为吸水率0.16%、密度3042 kg/m³、抗压208 MPa、抗弯26.2 MPa，分别有相应ASTM试验编号；不可推广为岩类设计值。埃塞俄比亚西北部2025年岩石工程研究中S11–S13砂岩样本吸水率9.9%–10.5%，显示岩石批次差异巨大。碳酸盐岩对酸敏感，具体耐候性还需冻融、盐害及环境测试。",
+          "NSI reports 0.05–0.40% absorption for its commercial granite group, not every geologic granite. Its Virginia Black supplier-reported data include 0.16% absorption, 3,042 kg/m³ density, 208 MPa compressive strength and 26.2 MPa flexural strength under respective ASTM methods; these are not rock-class design values. A 2025 northwestern Ethiopia study reports 9.9–10.5% absorption for sandstone samples S11–S13, illustrating batch variation. Carbonate rocks are acid-sensitive; weathering additionally requires freeze-thaw, salt and exposure evaluation."
+        ],
+        "refs": [
+          "k03d_granite",
+          "k03d_example",
+          "k03d_ethiopia",
+          "k03d_lime",
+          "k03d_tests"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "数据对象",
+                "Dataset"
+              ],
+              [
+                "指标",
+                "Property"
+              ],
+              [
+                "证据边界",
+                "Scope"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "NSI商业花岗岩组",
+                  "NSI commercial granite group"
+                ],
+                "0.05–0.40% absorption",
+                [
+                  "行业类别资料",
+                  "Industry category data"
+                ]
+              ],
+              [
+                [
+                  "Virginia Black",
+                  "Virginia Black"
+                ],
+                "0.16%; 3042 kg/m³; 208 MPa; 26.2 MPa",
+                [
+                  "单一商业品种供应商报告",
+                  "Supplier report, one variety"
+                ]
+              ],
+              [
+                [
+                  "埃塞俄比亚砂岩 S11–S13",
+                  "Ethiopian sandstone S11–S13"
+                ],
+                "9.9–10.5% absorption",
+                [
+                  "特定研究样本",
+                  "Specific study samples"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "按场景选择与检验",
+          "Selection and testing by exposure"
+        ],
+        "text": [
+          "基础或承重石件先查地质缺陷和结构计算；室外铺面关注磨耗、防滑、冻融及盐害；立面板关注弯曲、连接和耐候；精细雕刻考虑均质性与加工性。每批以实际样本确认，不能只按岩名或以上案例验收。",
+          "Foundations and load-bearing stone require defect assessment and structural design; exterior paving needs abrasion, slip and weathering assessment; cladding requires bending, attachment and weathering checks; carving emphasizes workability and uniformity. Confirm each batch; do not accept it by name or illustrative datasets."
+        ],
+        "refs": [
+          "k03d_tests",
+          "k03d_lab",
+          "k03d_lime"
+        ],
+        "type": "knowledge"
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "建筑石材选型",
+      "吸水率",
+      "dimension stone testing"
     ]
   },
   {
@@ -797,7 +1302,9 @@ export const stoneKnowledge = [
       "K03-04",
       "K03-06",
       "K03-07",
-      "K03-09"
+      "K03-09",
+      "K09-07",
+      "K15-03"
     ],
     "sections": [
       {
@@ -893,7 +1400,107 @@ export const stoneKnowledge = [
           "st_safety"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "工业用途与原料分析项目",
+          "Industrial use and feedstock assays"
+        ],
+        "text": [
+          "USGS将工业石灰岩描述为以碳酸钙为主的岩石；工业硅砂具有玻璃等用途。BGS Irvine地区地质志记载Seven-acres采石场洗选砂用于铸造及带色玻璃，报道铁含量约0.25%（按该原文口径，不换算Fe₂O₃）。透明、低铁及光学玻璃的要求不同，不能把此数值当通用规格。石灰原料需核对碳酸盐、镁及不溶物，水泥还需原料配合分析。",
+          "USGS describes industrial limestone as predominantly calcium carbonate; industrial silica sand serves glassmaking and other uses. BGS's Irvine memoir records washed sand from Seven-acres quarry used for moulding and coloured glass, reporting about 0.25% iron (as reported, not converted to Fe₂O₃). Clear, low-iron and optical glasses have distinct specifications; this number is not a universal limit. Lime feed requires carbonate, magnesium and insolubles checks; cement also requires raw-mix analysis."
+        ],
+        "refs": [
+          "k03d_limeus",
+          "k03d_silica",
+          "k03d_bgs"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "用途",
+                "Use"
+              ],
+              [
+                "关键检测",
+                "Key assay"
+              ],
+              [
+                "决定因素",
+                "Decision"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "石灰",
+                  "Lime"
+                ],
+                [
+                  "CaCO₃/MgCO₃、不溶物、粒度",
+                  "Carbonates, insolubles, size"
+                ],
+                [
+                  "产品级别与窑型",
+                  "Product grade and kiln"
+                ]
+              ],
+              [
+                [
+                  "水泥",
+                  "Cement"
+                ],
+                [
+                  "Ca、Si、Al、Fe等氧化物",
+                  "Ca/Si/Al/Fe oxides"
+                ],
+                [
+                  "熟料配料和工艺",
+                  "Clinker mix and process"
+                ]
+              ],
+              [
+                [
+                  "玻璃",
+                  "Glass"
+                ],
+                [
+                  "SiO₂、铁、粒度、杂质",
+                  "Silica, iron, size, impurities"
+                ],
+                [
+                  "玻璃颜色及用途",
+                  "Glass color and use"
+                ]
+              ],
+              [
+                [
+                  "助熔",
+                  "Flux"
+                ],
+                [
+                  "组成及杂质",
+                  "Composition and impurities"
+                ],
+                [
+                  "实际炉渣体系",
+                  "Actual slag chemistry"
+                ]
+              ]
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "工业硅砂",
+      "石灰原料",
+      "glass sand",
+      "limestone feedstock"
     ]
   },
   {
@@ -941,7 +1548,9 @@ export const stoneKnowledge = [
       "K03-03",
       "K03-04",
       "K03-07",
-      "K03-09"
+      "K03-09",
+      "K01-05",
+      "K21-01"
     ],
     "sections": [
       {
@@ -1034,7 +1643,54 @@ export const stoneKnowledge = [
           "st_collect"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "实地记录及搬运计算",
+          "Field record and transport calculation"
+        ],
+        "text": [
+          "USGS采集指南要求标记标本地点、地层和采集日期。对河滩、坡积和露头分别记录来源置信度及现场风险；自然搬运物不能确定原始矿源。先量体积并估算质量，重块运输由合适装置承担。EPA CLU-IN花岗岩155个样本密度范围2516–2809 kg/m³可用于示例估算而非鉴定。假设同体积0.024 m³，质量范围约60.4–67.4 kg；应按实际称量及设备额定载荷决策，不给出通用人工负重上限。",
+          "USGS collecting guidance records locality, formation and date. Distinguish river gravel, slope debris and in-place outcrop, with origin confidence and hazard notes; transported material cannot establish its parent outcrop. Estimate mass before moving stone and use appropriate equipment for heavy loads. EPA CLU-IN's 155 granite samples span 2,516–2,809 kg/m³, suitable for illustrative estimates, not identification. At 0.024 m³ the range is 60.4–67.4 kg; actual weighing and rated equipment govern handling, not a universal human load limit."
+        ],
+        "refs": [
+          "k03d_collect",
+          "k03d_density"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/stone/collection-context.svg",
+            "alt": [
+              "原位露头、坡积物与河流砾石",
+              "Outcrop, slope deposits and river gravel"
+            ],
+            "caption": [
+              "原位露头、坡积物与河流砾石（示意图，不是实物照片）",
+              "Outcrop, slope deposits and river gravel (schematic, not a specimen photo)"
+            ],
+            "credit": [
+              "本站原创示意；实物资料见本节引用",
+              "Original schematic; specimen references linked below"
+            ]
+          },
+          {
+            "type": "formula",
+            "value": "m = ρV = 2516…2809 × 0.024 ≈ 60.4…67.4 kg",
+            "caption": [
+              "估算示例；不规则块体须实测体积。",
+              "Illustration; measure irregular block volume."
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "河滩石",
+      "露头",
+      "rock collection"
     ]
   },
   {
@@ -1086,7 +1742,8 @@ export const stoneKnowledge = [
       "K03-04",
       "K03-06",
       "K03-08",
-      "K03-09"
+      "K03-09",
+      "K19-06"
     ],
     "sections": [
       {
@@ -1180,7 +1837,110 @@ export const stoneKnowledge = [
           "st_tests"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "采石路线与工序证据",
+          "Quarry route and process evidence"
+        ],
+        "text": [
+          "King's College London石作研究的工具痕迹与工艺章节展示历史采石中的凿击、楔裂和锯切证据；NPS Pipestone资料显示软质石层开采也受覆盖岩石与破损制约。低技术路线先利用可安全取得的天然分离块；现代规格石材路线依赖测量、机械切割及专业吊装。概念图只表示岩体分离面，不提供楔孔、载荷、爆破或边坡施工设计。",
+          "King's College London's stoneworking studies document historical pick marks, wedging and sawing; NPS Pipestone records illustrate constraints from overburden and breakage even in soft stone. Low-tech routes prioritize safely obtainable natural blocks; modern dimension-stone quarrying requires measurement, mechanical cutting and engineered lifting. The diagram illustrates separation planes only, not wedge holes, loads, blasting or slope design."
+        ],
+        "refs": [
+          "k03d_tools",
+          "k03d_process",
+          "k03d_quarry",
+          "k03d_dust"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/stone/quarry-methods.svg",
+            "alt": [
+              "天然分离面与机械切割概念",
+              "Natural separation and mechanical cutting"
+            ],
+            "caption": [
+              "天然分离面与机械切割概念（示意图，不是实物照片）",
+              "Natural separation and mechanical cutting (schematic, not a specimen photo)"
+            ],
+            "credit": [
+              "本站原创示意；实物资料见本节引用",
+              "Original schematic; specimen references linked below"
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线",
+                "Route"
+              ],
+              [
+                "依赖",
+                "Prerequisites"
+              ],
+              [
+                "质量约束",
+                "Quality constraint"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "天然分离",
+                  "Natural separation"
+                ],
+                [
+                  "已分离且稳定的坯料",
+                  "Stable available blocks"
+                ],
+                [
+                  "裂隙、尺寸",
+                  "Cracks, size"
+                ]
+              ],
+              [
+                [
+                  "历史凿/楔分离",
+                  "Historical chiseling/wedging"
+                ],
+                [
+                  "工具、材料适配、专业风险评估",
+                  "Tools, compatibility, risk assessment"
+                ],
+                [
+                  "分离面及完整率",
+                  "Split plane, integrity"
+                ]
+              ],
+              [
+                [
+                  "机械切割",
+                  "Machine cutting"
+                ],
+                [
+                  "动力、耗材、冷却、吊装",
+                  "Power, consumables, cooling, lifting"
+                ],
+                [
+                  "切缝、隐裂、块度",
+                  "Kerf, hidden fractures, block size"
+                ]
+              ]
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "采石场",
+      "分离面",
+      "quarrying",
+      "stone separation"
     ]
   },
   {
@@ -1231,7 +1991,9 @@ export const stoneKnowledge = [
       "K03-03",
       "K03-04",
       "K03-07",
-      "K03-09"
+      "K03-09",
+      "K18-02",
+      "K07-09"
     ],
     "sections": [
       {
@@ -1340,7 +2102,134 @@ export const stoneKnowledge = [
           "st_osha"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "加工工序与工具痕迹",
+          "Processing stages and toolmarks"
+        ],
+        "text": [
+          "KCL Art of Making记录大理石雕刻中尖凿粗整、齿凿成面、平凿细整、磨具修饰的一种典型顺序；不能将其直接套用于全部石种或精密零件。锯切依赖工件固定、适配刀具/磨料、冷却及控制切缝；孔加工需检查边距和隐裂。NIOSH建议湿法等工程控尘；美国OSHA一般工业可吸入结晶硅8小时TWA限值为50 μg/m³（美国职业规则，非无风险界限）。",
+          "KCL Art of Making documents one marble-carving sequence from point roughing through tooth/flat chisels to smoothing; it is not universal for every rock or precision part. Sawing depends on workholding, compatible tooling/abrasives, cooling and kerf control; drilling requires attention to margins and hidden fractures. NIOSH recommends wet engineering controls; US OSHA's general-industry respirable crystalline silica PEL is 50 μg/m³ as an 8-hour TWA (US occupational rule, not a zero-risk threshold)."
+        ],
+        "refs": [
+          "k03d_process",
+          "k03d_tools",
+          "k03d_dust",
+          "k03d_osha"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/stone/processing-stages.svg",
+            "alt": [
+              "石料加工表面阶段示意",
+              "Stone processing surface stages"
+            ],
+            "caption": [
+              "石料加工表面阶段示意（示意图，不是实物照片）",
+              "Stone processing surface stages (schematic, not a specimen photo)"
+            ],
+            "credit": [
+              "本站原创示意；实物资料见本节引用",
+              "Original schematic; specimen references linked below"
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "工序",
+                "Step"
+              ],
+              [
+                "工具类别",
+                "Tool class"
+              ],
+              [
+                "验收",
+                "Check"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "粗整",
+                  "Roughing"
+                ],
+                [
+                  "敲琢、凿、锯",
+                  "Pecking, chisel, saw"
+                ],
+                [
+                  "保留后续余量",
+                  "Finish allowance"
+                ]
+              ],
+              [
+                [
+                  "研磨",
+                  "Grinding"
+                ],
+                [
+                  "适配磨料与磨具",
+                  "Compatible abrasive"
+                ],
+                [
+                  "平面、前序磨痕",
+                  "Flatness, earlier marks"
+                ]
+              ],
+              [
+                [
+                  "精整",
+                  "Finishing"
+                ],
+                [
+                  "细磨、抛光或防滑面处理",
+                  "Fine grind, polish or texture"
+                ],
+                [
+                  "尺寸、表面与缺陷",
+                  "Dimensions, finish, defects"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "排料与切缝演算",
+          "Layout and kerf calculation"
+        ],
+        "text": [
+          "假设可用毛坯厚度150 mm，目标切出厚30 mm的板，锯缝3 mm，按每块计一次切缝且不另计端部、磨削和缺陷，最多4块，余18 mm。实际须先留加工余量，并用具体工具测试切缝。",
+          "Hypothetical 150 mm usable stock, 30 mm sheets and 3 mm kerf per sheet, excluding end trim, grinding and defects: at most four sheets, 18 mm remainder. Actual cutting requires finish allowances and measured tool kerf."
+        ],
+        "refs": [
+          "k03d_tools",
+          "k03d_process"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "n = floor(150/(30+3)) = 4;  remainder = 18 mm",
+            "caption": [
+              "几何演算，不是特定锯机参数。",
+              "Geometric example, not a specific saw specification."
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "石材加工余量",
+      "kerf",
+      "stone grinding"
     ]
   },
   {
@@ -1390,7 +2279,9 @@ export const stoneKnowledge = [
       "K03-04",
       "K03-05",
       "K03-07",
-      "K03-08"
+      "K03-08",
+      "K18-08",
+      "K25-12"
     ],
     "sections": [
       {
@@ -1510,7 +2401,114 @@ export const stoneKnowledge = [
           "st_astm"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "质量检验与成材率记录表",
+          "Quality tests and material yield record"
+        ],
+        "text": [
+          "NSI列出的适用测试包括ASTM C97吸水/体积比重、C170规格石材抗压、C880抗弯；根据用途另选耐候与磨耗试验。入料、合格产品、可利用副产物和不可利用废料统一按干质量或明确体积口径统计，粉尘与泥浆另行记录。假设干料10 t、合格块料4 t、可用骨料4.5 t、废料1.5 t，则主产品得率40%，有用材料得率85%；骨料须独立满足相应质量规范。",
+          "NSI lists ASTM C97 absorption/bulk specific gravity, C170 dimension-stone compression and C880 flexure; choose additional weathering and abrasion tests by use. Record input, accepted product, useful by-products and waste on a consistent dry-mass or defined-volume basis; track dust and slurry separately. Hypothetical 10 t dry input, 4 t blocks, 4.5 t usable aggregate and 1.5 t waste yield 40% main product and 85% useful material; aggregate requires independent qualification."
+        ],
+        "refs": [
+          "k03d_tests",
+          "k03d_lab"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "项目",
+                "Item"
+              ],
+              [
+                "记录字段",
+                "Record"
+              ],
+              [
+                "判断",
+                "Decision"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "规格",
+                  "Dimensions"
+                ],
+                [
+                  "批号、尺寸、方向、裂隙",
+                  "Batch, dimensions, orientation, cracks"
+                ],
+                [
+                  "按订单与用途",
+                  "Order/use requirements"
+                ]
+              ],
+              [
+                [
+                  "吸水/密度",
+                  "Absorption/density"
+                ],
+                [
+                  "标准、试件、干湿状态",
+                  "Standard, specimen, moisture state"
+                ],
+                [
+                  "对应材料与环境",
+                  "Material/exposure criteria"
+                ]
+              ],
+              [
+                [
+                  "力学",
+                  "Mechanical"
+                ],
+                [
+                  "试验方向、抗压/弯曲",
+                  "Orientation, compression/flexure"
+                ],
+                [
+                  "工程设计要求",
+                  "Engineering design"
+                ]
+              ],
+              [
+                [
+                  "物料",
+                  "Material balance"
+                ],
+                [
+                  "输入、块料、骨料、废料",
+                  "Input, blocks, aggregate, waste"
+                ],
+                [
+                  "统一口径、核算闭合",
+                  "Consistent units, balanced total"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "formula",
+            "value": "Ymain = 4/10 = 40%; Yuse = (4+4.5)/10 = 85%",
+            "caption": [
+              "算例为假设干质量，不是行业平均产率。",
+              "Hypothetical dry-mass example, not industry-average yield."
+            ]
+          }
+        ]
       }
+    ],
+    "reviewed": "2026-12-03",
+    "aliases": [
+      "成材率",
+      "石材质量检测",
+      "stone yield",
+      "ASTM tests"
     ]
   }
 ];
