@@ -63,6 +63,46 @@ export const animalSources = {
   "k11_d9": [
     "Leather Working Group terminology",
     "https://www.leatherworkinggroup.com/learn-more/features/74-essential-leather-industry-terms/"
+  ],
+  "k11_d10": [
+    "Daly et al., 2021, ancient goat genomes, Smithsonian research record",
+    "https://profiles.si.edu/display/sro_160071"
+  ],
+  "k11_d11": [
+    "MacHugh et al., Taming the Past: Ancient DNA and the Study of Animal Domestication",
+    "https://doi.org/10.1146/annurev-animal-022516-022747"
+  ],
+  "k11_d12": [
+    "Canadian Conservation Institute: caring for leather, skin and fur, figures 6–8",
+    "https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections/caring-leather-skin-fur.html"
+  ],
+  "k11_d13": [
+    "Experimental observations on leather, skin and parchment for radiocarbon dating (2023)",
+    "https://doi.org/10.1017/RDC.2023.88"
+  ],
+  "k11_d14": [
+    "Vegetable Tannins Used in the Manufacture of Historic Leathers (2018), table 1",
+    "https://www.mdpi.com/1420-3049/23/5/1081"
+  ],
+  "k11_d15": [
+    "Kew POWO: Acacia mearnsii",
+    "https://powo.science.kew.org/taxon/470860-1"
+  ],
+  "k11_d16": [
+    "Kew POWO: Castanea sativa",
+    "https://powo.science.kew.org/taxon/295349-1"
+  ],
+  "k11_d17": [
+    "Kew POWO: Quercus suber",
+    "https://powo.science.kew.org/taxon/296785-1"
+  ],
+  "k11_d18": [
+    "British Museum: carved bone spindle-whorl, RRM168568",
+    "https://islamicworld.britishmuseum.org/collection/RRM168568/"
+  ],
+  "k11_d19": [
+    "Society for Historical Archaeology: conservation of bone and antler",
+    "https://sha.org/conservation-treatments/"
   ]
 };
 export const animalKnowledge = [
@@ -195,6 +235,21 @@ export const animalKnowledge = [
               ]
             ]
           }
+        ]
+      },
+      {
+        "title": [
+          "早期畜群管理证据",
+          "Early herd management evidence"
+        ],
+        "text": [
+          "Daly等2021年研究综合Ganj Dareh古基因组、年龄性别结构等资料，支持伊朗扎格罗斯约公元前8200年已经管理家山羊，形态变化约晚千年。这是特定地点的证据，不是所有家畜的唯一驯化日期。动物体型、屠宰年龄与古DNA需交叉使用。",
+          "Daly et al. (2021) combine Ganj Dareh ancient genomes and demographic profiles to support goat management in the Zagros by about 8200 cal BC, with morphological changes about a millennium later. This is site-specific, not a universal domestication date. Compare morphology, age/sex profiles and ancient DNA."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k11_d10",
+          "k11_d11"
         ]
       }
     ],
@@ -1071,6 +1126,21 @@ export const animalKnowledge = [
             ]
           }
         ]
+      },
+      {
+        "title": [
+          "传统半鞣皮与实验研究",
+          "Traditional semi-tanned skins and experimental research"
+        ],
+        "text": [
+          "加拿大文物保护研究所图7、8记录半鞣皮制鞋及烟处理皮件。脂乳液与机械操作主要维持柔软性，不等于完全化学鞣制；烟与胶原相互作用可改善耐水性，但半鞣皮仍有水敏感风险。Radiocarbon 2023研究比较皮革处理及外源碳对测年的影响，不能将其结果当作耐水等级认证。",
+          "CCI figures 7–8 document semi-tanned footwear and smoked skins. Fat emulsions and working primarily maintain flexibility, rather than necessarily producing full chemical tannage; smoke interaction with collagen can improve water resistance, but semi-tanned skins remain water-sensitive. The 2023 Radiocarbon study examines treatment and exogenous carbon in dating, not certified waterproof ratings."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k11_d12",
+          "k11_d13"
+        ]
       }
     ],
     "reviewed": "2026-12-03"
@@ -1202,6 +1272,23 @@ export const animalKnowledge = [
               ]
             ]
           }
+        ]
+      },
+      {
+        "title": [
+          "鞣质植物分类与识别依据",
+          "Tannin plants and identification references"
+        ],
+        "text": [
+          "历史皮革鞣质研究表1区分黑荆树 Acacia mearnsii 的树皮缩合鞣质、欧洲栗 Castanea sativa 木材的水解型鞣质及栓皮栎 Quercus suber 内树皮的混合鞣质。Kew物种页提供学名、分布与参考图像入口；物种识别和鞣质分析必须分别验证。植物图像保留原站链接，不复制未授权图像。",
+          "Table 1 of the historic leather tannin study distinguishes condensed tannins in Acacia mearnsii bark, hydrolysable tannins in Castanea sativa wood, and mixed tannins in Quercus suber inner bark. Kew species pages provide names, distribution and reference imagery. Verify taxonomy and tannin concentration independently. Link original images rather than copying unlicensed photographs."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k11_d14",
+          "k11_d15",
+          "k11_d16",
+          "k11_d17"
         ]
       }
     ],
@@ -1668,6 +1755,22 @@ export const animalKnowledge = [
               ]
             ]
           }
+        ]
+      },
+      {
+        "title": [
+          "器物与纤维材料实证",
+          "Artifact and fibre-material evidence"
+        ],
+        "text": [
+          "大英博物馆伊斯兰艺术馆RRM168568为车削、穿孔骨质纺轮，证明骨料可用于纺纱工具；历史考古学会资料将鹿角与骨的矿物—胶原组成及加工用途区分。加拿大文保研究所图6记录20世纪初白令海海兽肠膜衣与筋线，说明筋线实际缝接用途。馆藏用途不提供承载强度，材料性能需检验。",
+          "British Museum object RRM168568 is a turned and perforated bone spindle-whorl, demonstrating bone use in textile tools. SHA conservation guidance compares mineral/collagen bone and antler materials. CCI figure 6 records an early-20th-century Bering Sea gut-skin parka sewn with sinew. Artifact use does not establish load ratings; test material properties."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k11_d18",
+          "k11_d19",
+          "k11_d12"
         ]
       }
     ],
