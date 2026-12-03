@@ -31,6 +31,62 @@ export const buildingSources = {
   "k14_air": [
     "DOE Air/vapor barriers",
     "https://bsesc.energy.gov/energy-basics/building-enclosure-air-barriers-vs-vapor-barriers-continuous-sealed-wrb-walls"
+  ],
+  "k14_d1": [
+    "FHWA subsurface investigation",
+    "https://www.fhwa.dot.gov/engineering/geotech/subsurface/"
+  ],
+  "k14_d2": [
+    "Building Science Corporation: groundwater control",
+    "https://buildingscience.com/documents/information-sheets/groundwater-control"
+  ],
+  "k14_d3": [
+    "NPS Tumacácori: earthen architecture",
+    "https://www.nps.gov/articles/000/earthen-architecture-faqs.htm"
+  ],
+  "k14_d4": [
+    "AWC 2024 Wood Frame Construction Manual",
+    "https://awc.org/resources/2024-wfcm/"
+  ],
+  "k14_d5": [
+    "NPS Waterfall Bridge masonry arch",
+    "https://www.nps.gov/places/waterfall-bridge.htm"
+  ],
+  "k14_d6": [
+    "NPS compatible historic mortar",
+    "https://www.nps.gov/articles/000/sharing-the-mysteries-of-mortar.htm"
+  ],
+  "k14_d7": [
+    "CMHA: Sampling and Testing Concrete Masonry Units",
+    "https://www.cmha.org/resource/tek-18-02c/"
+  ],
+  "k14_d8": [
+    "CMHA: minimum required masonry compressive strength",
+    "https://www.cmha.org/resource/cmu-faq-004/"
+  ],
+  "k14_d9": [
+    "ACA: Cement and Concrete FAQ",
+    "https://www.cement.org/cement-concrete/cement-concrete-faq/"
+  ],
+  "k14_d10": [
+    "AISC RCSC Standard",
+    "https://www.aisc.org/aisc/publications/current-standards/rcsc-standard/"
+  ],
+  "k14_d11": [
+    "DOE High-R Attics",
+    "https://bsesc.energy.gov/energy-basics/high-r-attics"
+  ],
+  "k14_d12": [
+    "FHWA roadside drainage",
+    "https://www.fhwa.dot.gov/clas/ctip/roadside_design_and_restoration/ch_3_2.aspx"
+  ],
+  "k14_d13": [
+    "ASCE 7-22",
+    "https://www.asce.org/publications-and-news/codes-and-standards/asce-sei-7-22"
+  ],
+  "k14_d14": [
+    "FHWA National Bridge Inspection Standards Q&A",
+    "https://www.fhwa.dot.gov/bridge/nbis2022/qanda/08.cfm"
   ]
 };
 export const buildingKnowledge = [
@@ -111,8 +167,79 @@ export const buildingKnowledge = [
           "k14_base"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "地基与地下水剖面",
+          "Foundation and groundwater section"
+        ],
+        "text": [
+          "先查历史用地、洪水、坡体、地下水及既有管线，再通过勘探、取样和试验确定地层与承载条件。浅基础依赖近地面合格土层；软弱或沉降敏感场地可能需要改良或深基础。地表坡向建筑外、排水管及毛细隔断的作用不同，不能以排水代替承载验算。",
+          "Investigate prior land use, floods, slopes, groundwater and utilities before sampling and testing subsurface conditions. Shallow foundations depend on suitable near-surface strata; weak or settlement-sensitive sites may need improvement or deep foundations. Surface grading, drains and capillary breaks have different functions and do not substitute for bearing checks."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k14_d1",
+          "k14_d2"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "浅基础",
+                    "Shallow"
+                  ],
+                  [
+                    "近地表合格土；验算承载及沉降",
+                    "Suitable near-surface soil; bearing and settlement checks"
+                  ]
+                ],
+                [
+                  [
+                    "深基础",
+                    "Deep"
+                  ],
+                  [
+                    "桩端或侧摩阻传力；须专项勘察",
+                    "End bearing or shaft resistance; specialist investigation"
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k14-01-section.svg",
+            "alt": [
+              "地基与地下水剖面",
+              "Foundation and groundwater section"
+            ],
+            "caption": [
+              "原创原理示意，非施工图",
+              "Original conceptual schematic, not a construction drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K14-02",
@@ -190,8 +317,79 @@ export const buildingKnowledge = [
           "k14_earth"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "土墙耐水维护",
+          "Earth wall moisture management"
+        ],
+        "text": [
+          "土坯由模具成形后干燥，夯土在模板内分层压实；土料筛分、试块干缩和强度检验应先于正式施工。墙脚抬高、屋檐和相容表层可降低雨蚀。Tumacácori遗址的土质建筑维护展示雨水侵蚀与持续修补的重要性，不能将历史建筑形式直接当成现代承重规范。",
+          "Adobe is moulded and dried; rammed earth is compacted in layers within formwork. Screen soils and test shrinkage and strength before construction. Raised bases, eaves and compatible finishes limit erosion. Tumacácori illustrates the importance of rain erosion and recurring maintenance, not a modern structural design standard."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k14_earth",
+          "k14_d3"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "土坯",
+                    "Adobe"
+                  ],
+                  [
+                    "模制、干燥、砌筑；查裂纹",
+                    "Mould, dry, lay; inspect cracks"
+                  ]
+                ],
+                [
+                  [
+                    "夯土",
+                    "Rammed earth"
+                  ],
+                  [
+                    "分层压实；查密度、接缝、试样",
+                    "Layered compaction; density, joints and specimens"
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k14-02-section.svg",
+            "alt": [
+              "土墙耐水维护",
+              "Earth wall moisture management"
+            ],
+            "caption": [
+              "原创原理示意，非施工图",
+              "Original conceptual schematic, not a construction drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K14-03",
@@ -270,8 +468,79 @@ export const buildingKnowledge = [
           "k14_wall"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "木框架传力及防火",
+          "Timber load path and fire boundary"
+        ],
+        "text": [
+          "屋面荷载经椽架或桁架传给墙柱、梁和基础；横向荷载通过支撑或受力面板和连接件连续传递。2024 WFCM提供特定适用条件内的木框架设计体系；跨度、风雪地震、节点、耐火构造及当地法规须由合格人员核对，不从示意图选构件。",
+          "Roof loads travel through rafters or trusses into beams, posts or walls and foundations. Lateral loads require bracing or structural sheathing and continuous connections. The 2024 WFCM provides a system within defined limits; spans, wind/snow/seismic actions, joints, fire assemblies and local code require qualified review."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k14_d4",
+          "k14_d13"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "竖向",
+                    "Vertical"
+                  ],
+                  [
+                    "屋架—梁柱—基础",
+                    "Roof frame—beam/post—foundation"
+                  ]
+                ],
+                [
+                  [
+                    "水平",
+                    "Lateral"
+                  ],
+                  [
+                    "受力面板或支撑—锚固",
+                    "Sheathing or bracing—anchors"
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k14-03-section.svg",
+            "alt": [
+              "木框架传力及防火",
+              "Timber load path and fire boundary"
+            ],
+            "caption": [
+              "原创原理示意，非施工图",
+              "Original conceptual schematic, not a construction drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K14-04",
@@ -353,8 +622,79 @@ export const buildingKnowledge = [
           "k14_masonry"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "石拱与砂浆相容性",
+          "Stone arches and compatible mortar"
+        ],
+        "text": [
+          "石拱的楔形拱石形成压缩传力路径，拱脚和桥台抵抗水平推力；施工阶段与成桥受力不同。NPS记录的Waterfall Bridge为花岗岩砌面与钢筋混凝土组合，不能误认为纯干砌拱。维修砂浆须适应原石材的孔隙、变形与湿迁移，过硬或不透水材料可能促使原石材损坏。",
+          "Wedge-shaped voussoirs form a compression path; springings and abutments resist horizontal thrust. Construction and service loads differ. NPS describes Waterfall Bridge as granite masonry over reinforced concrete, not a dry-stone arch. Repair mortar must suit existing stone porosity, deformation and moisture movement; overly rigid or impermeable repairs can damage masonry."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k14_d5",
+          "k14_d6"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "干砌",
+                    "Dry masonry"
+                  ],
+                  [
+                    "接触、摩擦、几何咬合",
+                    "Contact, friction, interlocking"
+                  ]
+                ],
+                [
+                  [
+                    "砂浆砌筑",
+                    "Mortared masonry"
+                  ],
+                  [
+                    "相容性、接缝及排水",
+                    "Compatibility, joints and drainage"
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k14-04-section.svg",
+            "alt": [
+              "石拱与砂浆相容性",
+              "Stone arches and compatible mortar"
+            ],
+            "caption": [
+              "原创原理示意，非施工图",
+              "Original conceptual schematic, not a construction drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K14-05",
@@ -437,8 +777,79 @@ export const buildingKnowledge = [
           "k14_historic"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "砌块生产与抽检",
+          "Masonry unit production and sampling"
+        ],
+        "text": [
+          "烧结砖通常经历选料、成形、干燥与烧成；混凝土砌块经拌合、模压和养护。进场按产品标准核对尺寸、缺损、强度和吸水；CMHA说明混凝土砌块的ASTM C140试验与产品规范配套，不能直接套用于土坯或黏土砖。CMHA所述特定ASTM C90砌块配S或M型砂浆的组合强度示例为13.8 MPa，不是单块通用指标。",
+          "Fired bricks typically pass through raw-material selection, shaping, drying and firing; concrete units are mixed, moulded and cured. Check dimensions, damage, strength and absorption under the relevant product standard. CMHA relates ASTM C140 tests to concrete units, not adobe or clay bricks. Its specific C90 unit and Type S/M mortar assembly example gives 13.8 MPa, not a universal unit strength."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k14_d7",
+          "k14_d8"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "烧结砖",
+                    "Fired brick"
+                  ],
+                  [
+                    "成形—干燥—烧成；检验对应标准",
+                    "Form—dry—fire; relevant testing"
+                  ]
+                ],
+                [
+                  [
+                    "混凝土砌块",
+                    "Concrete block"
+                  ],
+                  [
+                    "模压—养护；尺寸、吸水、抗压",
+                    "Mould—cure; dimensions, absorption, compression"
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k14-05-section.svg",
+            "alt": [
+              "砌块生产与抽检",
+              "Masonry unit production and sampling"
+            ],
+            "caption": [
+              "原创原理示意，非施工图",
+              "Original conceptual schematic, not a construction drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K14-06",
@@ -521,8 +932,64 @@ export const buildingKnowledge = [
           "k14_masonry"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "胶凝机制与材料性能",
+          "Binder mechanisms and properties"
+        ],
+        "text": [
+          "气硬性石灰以碳化为主；水硬性石灰及水泥类体系以水化等反应获得硬化。砂浆不是单纯追求最高抗压强度，历史软砖或多孔石材需匹配变形、透湿及盐害条件。CMHA的13.8 MPa示例为特定砌块—砂浆组合性能，不能当作石灰砂浆试验值；具体配比与性能由试件和适用规范确定。",
+          "Air lime hardens mainly by carbonation; hydraulic lime and cementitious systems harden through hydration and related reactions. Mortar is not selected solely for maximum compression strength: historic porous masonry needs compatible movement, vapour transport and salt exposure. CMHA's 13.8 MPa is a specified unit–mortar assembly example, not measured lime mortar strength; verify mix performance by testing."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k14_d6",
+          "k14_d8",
+          "k14_d9"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "气硬石灰",
+                    "Air lime"
+                  ],
+                  [
+                    "碳化；适合性取决于湿环境与基层",
+                    "Carbonation; suitability depends on moisture and substrate"
+                  ]
+                ],
+                [
+                  [
+                    "水硬胶凝料",
+                    "Hydraulic binder"
+                  ],
+                  [
+                    "水化；检验强度、耐久与相容",
+                    "Hydration; verify strength, durability, compatibility"
+                  ]
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K14-07",
@@ -605,8 +1072,64 @@ export const buildingKnowledge = [
           "k14_concrete"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "水泥—混凝土质量链",
+          "Cement–concrete quality chain"
+        ],
+        "text": [
+          "石灰质和硅铝质原料经均化、预热、窑内形成熟料，冷却后与适用组分粉磨。混凝土再由胶凝料、骨料、水及可选外加剂拌制。成型后须保持适宜水分和温度促进水化，试件与现场养护条件应明确区分；以规定龄期、取样和试验方法评估强度，不用单一水胶比推定安全。",
+          "Calcareous and siliceous/aluminous feedstocks are blended, preheated and converted to clinker in a kiln, cooled and ground with suitable constituents. Concrete is then mixed from binder, aggregates, water and optional admixtures. Moisture and temperature support hydration after placement. Distinguish specimen and field curing; assess strength under specified age, sampling and test methods, not water–binder ratio alone."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k14_cement",
+          "k14_concrete",
+          "k14_d9"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "水泥厂",
+                    "Cement plant"
+                  ],
+                  [
+                    "原料—预热—熟料—粉磨",
+                    "Feed—preheat—clinker—grind"
+                  ]
+                ],
+                [
+                  [
+                    "工地",
+                    "Site"
+                  ],
+                  [
+                    "拌合—运输—成型—养护—检验",
+                    "Mix—transport—place—cure—test"
+                  ]
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K14-08",
@@ -689,8 +1212,80 @@ export const buildingKnowledge = [
           "k14_wall"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "钢构连接与钢筋混凝土",
+          "Steel connections and reinforced concrete"
+        ],
+        "text": [
+          "钢结构节点按传递轴力、剪力和弯矩的要求设计；螺栓连接与焊接均须检验材料、安装及质量。钢筋混凝土中钢筋与混凝土依粘结共同受力，保护层、锚固与裂缝控制影响耐久。RCSC标准规定结构钢螺栓连接的设计、安装与检查；不将概念图作为节点施工图。",
+          "Steel joints are designed for required axial, shear and moment transfer; bolts and welds need material, installation and quality checks. Reinforced concrete relies on bond between steel and concrete, with cover, anchorage and crack control affecting durability. RCSC addresses design, installation and inspection of structural bolted joints; the schematic is not a connection detail."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k14_d10",
+          "k14_concrete",
+          "k14_d13"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "钢框架",
+                    "Steel frame"
+                  ],
+                  [
+                    "节点、稳定、腐蚀、防火",
+                    "Connections, stability, corrosion, fire"
+                  ]
+                ],
+                [
+                  [
+                    "钢筋混凝土",
+                    "Reinforced concrete"
+                  ],
+                  [
+                    "保护层、锚固、养护、裂缝",
+                    "Cover, anchorage, curing, cracking"
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k14-08-section.svg",
+            "alt": [
+              "钢构连接与钢筋混凝土",
+              "Steel connections and reinforced concrete"
+            ],
+            "caption": [
+              "原创原理示意，非施工图",
+              "Original conceptual schematic, not a construction drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K14-09",
@@ -772,8 +1367,79 @@ export const buildingKnowledge = [
           "k14_historic"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "围护层次及热阻",
+          "Envelope layers and thermal resistance"
+        ],
+        "text": [
+          "屋面外层排雨，排水层处理入渗，连续气密层限制空气携湿，保温层降低传热；水汽控制取决于气候与材料组合。均质材料热阻R=d/λ，例如厚0.10 m、假设导热系数0.040 W/(m·K)，R=2.5 m²K/W。该值为演算，并非具体材料检验；热桥及湿态性能会改变整屋面表现。",
+          "Roof covering sheds rain, drainage layers handle infiltration, continuous air barriers limit air-carried moisture and insulation reduces heat flow; vapour control depends on climate and assembly. For a homogeneous layer R=d/λ: with assumed 0.10 m and 0.040 W/(m·K), R=2.5 m²K/W. This is an illustrative calculation, not measured product performance; thermal bridges and moisture affect assembly results."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k14_air",
+          "k14_d11"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "气密与防雨",
+                    "Air and rain control"
+                  ],
+                  [
+                    "连续性、搭接、穿孔及排水",
+                    "Continuity, laps, penetrations and drainage"
+                  ]
+                ],
+                [
+                  [
+                    "保温",
+                    "Insulation"
+                  ],
+                  [
+                    "导热系数、厚度、热桥与湿态",
+                    "Conductivity, thickness, bridges and moisture"
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k14-09-section.svg",
+            "alt": [
+              "围护层次及热阻",
+              "Envelope layers and thermal resistance"
+            ],
+            "caption": [
+              "原创原理示意，非施工图",
+              "Original conceptual schematic, not a construction drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K14-10",
@@ -857,8 +1523,80 @@ export const buildingKnowledge = [
           "k14_wall"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "道路桥梁与水工系统",
+          "Road, bridge and water infrastructure"
+        ],
+        "text": [
+          "道路由面层、基层及路基等承载并需横坡和侧沟排水；桥梁由桥面、上部结构、支座（适用时）及下部结构传力。水工设施还须评估流量、冲刷、漫溢和上下游影响。施工需测量、土方、压实、吊装及材料检验设备，配置由工程量与地形确定。",
+          "Roads carry loads through surface, base and subgrade and require crossfall and drainage. Bridges transfer loads through deck, superstructure, bearings where used and substructure. Waterworks require flow, scour, overtopping and upstream/downstream assessment. Survey, earthmoving, compaction, lifting and test equipment depend on quantities and terrain."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k14_d12",
+          "k14_d14",
+          "k14_base"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "道路",
+                    "Road"
+                  ],
+                  [
+                    "排水、压实、平整度",
+                    "Drainage, compaction, smoothness"
+                  ]
+                ],
+                [
+                  [
+                    "桥梁水工",
+                    "Bridge/waterworks"
+                  ],
+                  [
+                    "基础、冲刷、接缝、检查通道",
+                    "Foundations, scour, joints, inspection access"
+                  ]
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k14-10-section.svg",
+            "alt": [
+              "道路桥梁与水工系统",
+              "Road, bridge and water infrastructure"
+            ],
+            "caption": [
+              "原创原理示意，非施工图",
+              "Original conceptual schematic, not a construction drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original illustration based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K14-11",
@@ -940,7 +1678,63 @@ export const buildingKnowledge = [
           "k14_concrete"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "工程测量与验收记录",
+          "Survey and acceptance records"
+        ],
+        "text": [
+          "测量由稳定控制点建立坐标与高程基准，经闭合或独立复测核对偏差；材料进场记录批号、尺寸和试验报告，隐蔽工程在覆盖前检查。ASCE 7-22提供美国建筑及其他结构荷载标准示例；项目采用所在地规范、批准图纸、专业验算及验收标准，不以美国标准直接替代。",
+          "Establish position and level from stable control points; verify deviations with closure or independent checks. Record material batches, dimensions and test reports; inspect concealed work before covering. ASCE 7-22 is an example of US structural load standards; actual work follows local codes, approved drawings, qualified calculations and acceptance criteria."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k14_d1",
+          "k14_d13",
+          "k14_d14"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "对象",
+                "Object"
+              ],
+              [
+                "条件与核查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  [
+                    "测量",
+                    "Survey"
+                  ],
+                  [
+                    "控制点、复测、偏差记录",
+                    "Control, repeat check, deviation record"
+                  ]
+                ],
+                [
+                  [
+                    "验收",
+                    "Acceptance"
+                  ],
+                  [
+                    "试验、隐蔽记录、签认、维护",
+                    "Tests, concealed work records, sign-off, maintenance"
+                  ]
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   }
 ];
