@@ -32,7 +32,19 @@ const $=id=>document.getElementById(id), L=(zh,en)=>language==='zh'?zh:en, pair=
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function button(e,sub=false){return '<button class="knowledge-link" data-knowledge="'+esc(e.id)+'"><span>'+esc(pair(e.title))+'</span>'+(sub?'<small>'+esc(e.id)+'</small>':'')+'<b aria-hidden="true">↗</b></button>';}
 export function knowledgeLinks(kind,id){const list=knowledge.filter(e=>e[kind]?.includes(id));return list.length?'<section class="detail-section knowledge-links"><h3>'+L('详细知识与技术路线','Knowledge & technical routes')+' · '+list.length+'</h3><p class="note">'+L('查看原理、不同方法、适用条件、计算示例及来源；与仿真假设分开维护。','Explore principles, methods, conditions, calculations and references, separate from simulation assumptions.')+'</p>'+list.map(e=>button(e,true)).join('')+'</section>':'';}
-export function searchKnowledge(query){const q=String(query).trim().toLowerCase();if(!q)return '';return knowledge.map(e=>{const id=e.id.toLowerCase(),titles=e.title.map(t=>t.toLowerCase()),keys=e.keywords.toLowerCase(),sections=e.sections.flatMap(s=>s.title).join(' ').toLowerCase(),body=e.sections.flatMap(s=>s.text).join(' ').toLowerCase();return {e,score:id===q?100:titles.includes(q)?90:titles.some(t=>t.includes(q))?70:keys.includes(q)?50:sections.includes(q)?30:body.includes(q)?10:0};}).filter(x=>x.score>0).sort((a,b)=>b.score-a.score).slice(0,8).map(x=>button(x.e,true)).join('');}
+const normalized=value=>String(value??'').normalize('NFKC').toLowerCase().trim();
+export function findKnowledge(query='',domain=''){
+ const q=normalized(query), tokens=q.split(/\s+/).filter(Boolean);
+ return knowledge.filter(e=>!domain||e.id.startsWith(domain+'-')).map(e=>{
+  const id=normalized(e.id),titles=e.title.map(normalized),keys=normalized(e.keywords),sections=normalized(e.sections.flatMap(s=>s.title).join(' ')),body=normalized([...e.sections.flatMap(s=>s.text),...e.flow.flat()].join(' '));
+  const fields=[id,...titles,keys,sections,body];
+  if(tokens.some(t=>!fields.some(f=>f.includes(t))))return null;
+  const score=!q?0:id===q?100:titles.includes(q)?90:titles.some(t=>t.includes(q))?70:keys.includes(q)?50:sections.includes(q)?30:10;
+  return {e,score};
+ }).filter(Boolean).sort((a,b)=>b.score-a.score||a.e.id.localeCompare(b.e.id)).map(x=>x.e);
+}
+export function wikiHref(id=''){const p=new URLSearchParams({lang:language});if(id)p.set('article',id);return 'wiki.html?'+p;}
+export function searchKnowledge(query){return normalized(query)?findKnowledge(query).slice(0,8).map(e=>button(e,true)).join(''):'';}
 const typeName=type=>({route:L('可选路线','Route'),calculation:L('演算示例（假设输入）','Worked example (assumed inputs)'),history:L('历史实例','Historical example'),knowledge:L('技术知识','Technical knowledge')}[type]||'');
 function sourceLinks(keys){return keys.map(k=>{const [name,url]=references[k];return '<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(name)+' ↗</a>';}).join('');}
 export function knowledgeArticle(id){const e=byId[id];if(!e)return null;const routes=e.sections.filter(s=>s.type==='route');
@@ -42,7 +54,7 @@ export function knowledgeArticle(id){const e=byId[id];if(!e)return null;const ro
  const refs=[...new Set(e.sections.flatMap(s=>s.refs))];
  return {title:e.id+' · '+pair(e.title),html:'<div class="knowledge-article"><p class="note">'+L('知识条目 · 原创综合说明；计算例仅为明确标注的假设演算。流程图为自绘示意，不代表通用工程图。','Authored knowledge synthesis; calculation inputs are illustrative. Flow diagrams are original schematics, not universal engineering drawings.')+'</p><h3>'+L('过程概览','Process overview')+'</h3>'+flow+'<h3>'+L('可选技术路线（跳转）','Available routes (jump to section)')+'</h3>'+routeList+sections+'<section class="knowledge-section"><h3>'+L('关联知识','Related knowledge')+'</h3>'+e.related.map(k=>button(byId[k],true)).join('')+'</section><section class="knowledge-section"><h3>'+L('参考资料索引','Reference index')+' · '+refs.length+'</h3><div class="knowledge-refs">'+sourceLinks(refs)+'</div><p class="note">'+L('参考链接用于主动查阅，不在运行时加载。资料检索日期：2026-12-02。','References open on request, never loaded at runtime. Consulted 2026-12-02.')+'</p></section></div>'};}
 export function setupKnowledge(){
- document.addEventListener('click',e=>{const b=e.target.closest('[data-knowledge]');if(b){const a=knowledgeArticle(b.dataset.knowledge);if(!a)return;const d=$('modal');$('modalTitle').textContent=a.title;$('modalContent').innerHTML=a.html;$('searchResults').hidden=true;if(!d.open)d.showModal();d.scrollTop=0;$('modalContent').scrollTop=0;return;}
+ document.addEventListener('click',e=>{const b=e.target.closest('[data-knowledge]');if(b){if(!byId[b.dataset.knowledge])return;location.assign(wikiHref(b.dataset.knowledge));return;}
  const link=e.target.closest('[data-knowledge-jump]');if(link){e.preventDefault();$(link.dataset.knowledgeJump)?.scrollIntoView({block:'start'});}
  });
 }
