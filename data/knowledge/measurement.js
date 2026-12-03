@@ -123,6 +123,18 @@ export const measurementSources = {
   "k18_stat": [
     "NIST statistical control of measurement",
     "https://itl.nist.gov/div898/handbook/mpc/section2/mpc21.htm"
+  ],
+  "me_d18_const": [
+    "BIPM · SI defining constants",
+    "https://www.bipm.org/en/measurement-units/si-defining-constants"
+  ],
+  "me_d18_chart": [
+    "NIST · Shewhart control chart for a measurement process",
+    "https://itl.nist.gov/div898/handbook/mpc/section2/mpc221.htm"
+  ],
+  "me_d18_srm": [
+    "NIST · Certification report for Rockwell C SRMs 2810a, 2811a and 2812a (2026)",
+    "https://www.nist.gov/publications/certification-report-srm-2810a-2811a-and-2812a-rockwell-c-scale-hardness-low-medium-and"
   ]
 };
 export const measurementKnowledge = [
@@ -276,8 +288,86 @@ export const measurementKnowledge = [
           "me_stats"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "SI 基准及跨时代换算",
+          "SI references and historical conversion"
+        ],
+        "text": [
+          "自2019年5月20日起 SI 以七个固定常数定义。BIPM 定义光速 c=299792458 m/s、铯133跃迁频率 ΔνCs=9192631770 Hz、普朗克常数 h=6.62607015×10⁻³⁴ J·s，均为精确定义值而非现场测量值。历史地方尺、斗、斤需查时代地域与制度，不能套用现代同名单位。",
+          "Since 20 May 2019 the SI is defined by seven fixed constants. BIPM specifies c=299792458 m/s, ΔνCs=9192631770 Hz and h=6.62607015×10⁻³⁴ J·s exactly; these are definitions, not field measurements. Historical local units require period, region and system-specific references."
+        ],
+        "refs": [
+          "me_d18_const",
+          "me_si",
+          "me_conv"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "量",
+                "Quantity"
+              ],
+              [
+                "SI单位",
+                "SI unit"
+              ],
+              [
+                "换算实例",
+                "Conversion example"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "长度",
+                  "Length"
+                ],
+                "m",
+                "1 mm=0.001 m"
+              ],
+              [
+                [
+                  "面积",
+                  "Area"
+                ],
+                "m²",
+                "1 ha=10000 m²"
+              ],
+              [
+                [
+                  "体积",
+                  "Volume"
+                ],
+                "m³",
+                "1 L=0.001 m³"
+              ],
+              [
+                [
+                  "功率/能量",
+                  "Power/energy"
+                ],
+                "W / J",
+                "1 kWh=3.6 MJ"
+              ],
+              [
+                [
+                  "温度",
+                  "Temperature"
+                ],
+                "K",
+                "T(K)=t(°C)+273.15"
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K18-02",
@@ -432,8 +522,52 @@ export const measurementKnowledge = [
           "me_stats"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "低设备测绘与误差传播",
+          "Low-infrastructure surveying and error propagation"
+        ],
+        "text": [
+          "FAO 简易测量资料列出绳水平仪、A字架与水管水平仪。对两点高差采用同一液面基准，避免气泡、管端错读和不稳定支撑；往返复测检查闭合。假设水平距离20.0±0.1 m、高差0.80±0.02 m（独立标准不确定度），坡度4.0%，线性近似标准不确定度约0.102个百分点。输入假设不代表器具精度。",
+          "FAO describes line levels, A-frames and water-tube levels. Use a common liquid-level datum, avoid bubbles, reading errors and unstable supports, and check by return measurements. Illustrative independent standard uncertainties of 20.0±0.1 m horizontal distance and 0.80±0.02 m rise give 4.0% slope with about 0.102 percentage-point standard uncertainty. Assumed inputs are not instrument specifications."
+        ],
+        "refs": [
+          "me_survey",
+          "me_level",
+          "me_unc",
+          "me_guide"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "S = 100h/L\nu(S) ≈ S × √[(u(h)/h)² + (u(L)/L)²]",
+            "caption": [
+              "独立、小不确定度、h非零时适用；百分比的误差用百分点。",
+              "Independent small uncertainties and nonzero rise; slope uncertainty in percentage points."
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k18-02-survey-level.svg",
+            "alt": [
+              "测量原理示意",
+              "Measurement principle schematic"
+            ],
+            "caption": [
+              "原创概念图；不代表器具精度、尺寸或认证。",
+              "Original concept diagram; not instrument accuracy, dimensions or certification."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K18-03",
@@ -590,8 +724,51 @@ export const measurementKnowledge = [
           "me_unc"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "天平去皮、容积与密度交叉核验",
+          "Tare, volume and density cross-check"
+        ],
+        "text": [
+          "等臂天平比较重力矩，需检查空载平衡、支点摩擦与臂长一致性。以已知质量参考物比对而非用未校准容器代替砝码。量器读数须说明温度与弯月面；排水法要求试件适合浸水且无明显吸水、溶解、气泡或溢失。假设净重0.240 kg，排水0.100 L，则密度2400 kg/m³；若净重或排水有偏差，结果也随之变化。",
+          "An equal-arm balance compares moments; check zero, pivot friction and arm equality. Use documented mass references rather than uncalibrated containers as weights. Volume readings require temperature and meniscus conventions; displacement requires a compatible specimen without significant absorption, dissolution, bubbles or spillage. Assumed net mass 0.240 kg and displaced volume 0.100 L imply 2400 kg/m³."
+        ],
+        "refs": [
+          "me_mass",
+          "me_density",
+          "me_cal"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "mnet = mgross − mtare\nρ = mnet / V",
+            "caption": [
+              "V采用m³时密度为kg/m³。",
+              "Density is kg/m³ when V is in m³."
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k18-03-balance.svg",
+            "alt": [
+              "测量原理示意",
+              "Measurement principle schematic"
+            ],
+            "caption": [
+              "原创概念图；不代表器具精度、尺寸或认证。",
+              "Original concept diagram; not instrument accuracy, dimensions or certification."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K18-04",
@@ -740,8 +917,105 @@ export const measurementKnowledge = [
           "me_stats"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "太阳时、钟表与历法基准",
+          "Solar time, clocks and calendar references"
+        ],
+        "text": [
+          "USNO 将均时差定义为视太阳时减平太阳时；日晷读数还受经度、时区及当地制度影响。机械钟通过周期运动累计计时，误差需用参考钟比较；现代秒基于铯133定义频率。假设某钟24 h快18 s，日相对误差为18/86400≈0.0208%，该结果仅描述测试期间，不保证长期漂移恒定。",
+          "USNO defines equation of time as apparent minus mean solar time; sundial readings also depend on longitude, time zone and local rules. Mechanical clocks accumulate periodic motion and require comparison against a reference. The modern second is defined by caesium-133. A hypothetical clock gaining 18 s in 24 h has relative daily error 18/86400≈0.0208%, not a guarantee of constant long-term drift."
+        ],
+        "refs": [
+          "me_eqtime",
+          "me_sundial",
+          "me_second",
+          "me_d18_const"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "工具",
+                "Instrument"
+              ],
+              [
+                "基准",
+                "Reference"
+              ],
+              [
+                "误差来源",
+                "Error source"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "日晷",
+                  "Sundial"
+                ],
+                [
+                  "太阳方向",
+                  "Solar direction"
+                ],
+                [
+                  "经度、均时差",
+                  "Longitude, equation of time"
+                ]
+              ],
+              [
+                [
+                  "水钟/机械钟",
+                  "Water/mechanical clock"
+                ],
+                [
+                  "流动或周期运动",
+                  "Flow or periodic motion"
+                ],
+                [
+                  "环境、摩擦、累计漂移",
+                  "Environment, friction, accumulated drift"
+                ]
+              ],
+              [
+                [
+                  "现代参考时钟",
+                  "Modern reference clock"
+                ],
+                [
+                  "可溯源时间频率",
+                  "Traceable time/frequency"
+                ],
+                [
+                  "同步、频率偏差",
+                  "Synchronization, frequency offset"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k18-04-time-reference.svg",
+            "alt": [
+              "测量原理示意",
+              "Measurement principle schematic"
+            ],
+            "caption": [
+              "原创概念图；不代表器具精度、尺寸或认证。",
+              "Original concept diagram; not instrument accuracy, dimensions or certification."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K18-05",
@@ -913,8 +1187,103 @@ export const measurementKnowledge = [
           "me_temp"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "测温、流量与压力的仪器匹配",
+          "Temperature, flow and pressure instrument selection"
+        ],
+        "text": [
+          "热电偶/电阻温度计与被测对象接触，辐射测温依赖发射率、校准和视场；流量可在安全小出水口以容积计时，河道采用断面面积与平均流速积分。USGS 指出水位—流量关系需在不同水位实测建立。压力液柱近似仅适用于静态且密度已知条件，高温高压专业仪器按量程、材料和认证选用。",
+          "Contact thermometry requires thermal contact; radiation measurement needs emissivity, calibration and field of view. Safe small outlets can use timed volume, while stream discharge integrates cross-sectional area and mean velocity. USGS stage-discharge relations require measurements over varying stages. Static liquid-column pressure assumes known density; high-temperature/pressure instruments require professional range and material selection."
+        ],
+        "refs": [
+          "me_temp",
+          "me_ir",
+          "me_flow",
+          "me_mid"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "量",
+                "Quantity"
+              ],
+              [
+                "仪器",
+                "Instrument"
+              ],
+              [
+                "关键条件",
+                "Key condition"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "温度",
+                  "Temperature"
+                ],
+                [
+                  "接触/辐射温度计",
+                  "Contact/radiation thermometer"
+                ],
+                [
+                  "热平衡或发射率",
+                  "Equilibrium or emissivity"
+                ]
+              ],
+              [
+                [
+                  "小流量",
+                  "Small flow"
+                ],
+                [
+                  "量器、计时",
+                  "Volume and timer"
+                ],
+                [
+                  "重复、稳定出流",
+                  "Repeat, stable flow"
+                ]
+              ],
+              [
+                [
+                  "河流量",
+                  "Stream discharge"
+                ],
+                [
+                  "断面、流速仪",
+                  "Cross-section, current meter"
+                ],
+                [
+                  "专业测量和关系曲线",
+                  "Professional survey and rating"
+                ]
+              ],
+              [
+                [
+                  "压力",
+                  "Pressure"
+                ],
+                [
+                  "液柱/压力仪表",
+                  "Manometer/pressure gauge"
+                ],
+                [
+                  "静态、量程及校准",
+                  "Static state, range, calibration"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K18-07",
@@ -1088,8 +1457,36 @@ export const measurementKnowledge = [
           "me_guide"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "对照、抽样及可复核统计",
+          "Controls, sampling and reproducible statistics"
+        ],
+        "text": [
+          "NIST/SEMATECH 统计手册强调测量过程表征。假设重复独立测得10.1、9.9、10.0、10.2、9.8 mm，均值10.0 mm，样本标准差0.158 mm，均值的A类标准不确定度0.071 mm；另有独立校准标准不确定度0.05 mm，则合成约0.087 mm。随机重复不能消除共同偏差。抽样应记录总体、随机或分层方法、缺失及排除依据。",
+          "NIST/SEMATECH emphasizes characterization of measurement processes. Five hypothetical independent readings 10.1, 9.9, 10.0, 10.2, 9.8 mm give mean 10.0 mm, sample SD 0.158 mm and type-A standard uncertainty of mean 0.071 mm; with independent calibration standard uncertainty 0.05 mm, combined uncertainty is about 0.087 mm. Repetition cannot remove common bias. Document population, random/stratified selection, missing observations and exclusions."
+        ],
+        "refs": [
+          "me_stats",
+          "me_doe",
+          "me_unc",
+          "me_guide"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "s = √[Σ(xi − x̄)²/(n−1)]\nuA = s/√n\nuc = √(uA² + ucal²)",
+            "caption": [
+              "示例假设独立，不含其余不确定度来源；不等于完整不确定度预算。",
+              "Illustrative independence assumption; other sources excluded, not a full uncertainty budget."
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K18-06",
@@ -1172,8 +1569,113 @@ export const measurementKnowledge = [
           "k18_cal"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "力、转矩、电学及光学测量链",
+          "Force, torque, electrical and optical measurement chain"
+        ],
+        "text": [
+          "力传感器需已知加载方向和溯源力标准；转矩取垂直力臂分量。低压教学电路中电压表并联、电流表按仪器说明串联，电阻测量须在安全断电状态；不得把低压演示扩展到市电。光学测量需分辨照度、光通量及光谱，校准器件响应与几何条件。每种仪器记录量程、分辨率、校准日期、环境、零点和测量不确定度。",
+          "Force transducers need defined load direction and traceable reference; torque uses the perpendicular lever arm. In safe low-voltage teaching circuits, voltmeters are parallel and ammeters series per instrument instructions; resistance is measured de-energized. Do not extend demonstrations to mains. Distinguish illuminance, luminous flux and spectra with calibrated response and geometry. Record range, resolution, calibration, conditions, zero and uncertainty."
+        ],
+        "refs": [
+          "k18_force",
+          "k18_cal",
+          "me_vim",
+          "me_ir"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "τ = F × r⊥\nP = U × I",
+            "caption": [
+              "τ为N·m；P=UI适用于直流稳态或相应瞬时量，交流平均功率另需功率因数等。",
+              "Torque in N·m; P=UI for steady DC or instantaneous quantities; AC average power requires appropriate factors."
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "被测量",
+                "Measurand"
+              ],
+              [
+                "工具",
+                "Instrument"
+              ],
+              [
+                "验证",
+                "Verification"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "力/转矩",
+                  "Force/torque"
+                ],
+                [
+                  "测力计、转矩仪",
+                  "Force gauge, torque instrument"
+                ],
+                [
+                  "方向、载荷、校准",
+                  "Direction, load, calibration"
+                ]
+              ],
+              [
+                [
+                  "电压/电流/电阻",
+                  "Voltage/current/resistance"
+                ],
+                [
+                  "适用万用表",
+                  "Suitable multimeter"
+                ],
+                [
+                  "接法、量程、隔离",
+                  "Connection, range, isolation"
+                ]
+              ],
+              [
+                [
+                  "照度/光谱",
+                  "Illuminance/spectrum"
+                ],
+                [
+                  "照度计/光谱仪",
+                  "Lux meter/spectrometer"
+                ],
+                [
+                  "响应、几何、校准",
+                  "Response, geometry, calibration"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k18-06-measurement-chain.svg",
+            "alt": [
+              "测量原理示意",
+              "Measurement principle schematic"
+            ],
+            "caption": [
+              "原创概念图；不代表器具精度、尺寸或认证。",
+              "Original concept diagram; not instrument accuracy, dimensions or certification."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K18-08",
@@ -1257,8 +1759,102 @@ export const measurementKnowledge = [
           "k18_cal"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "试验方法、参考物与判读",
+          "Test methods, references and interpretation"
+        ],
+        "text": [
+          "材料检验应明确材料状态、试件几何、温湿度、加载或检测方法与标准版本。NIST 2026 Rockwell C 标准参考物报告列出低、中、高名义硬度约25、45、63 HRC 的三个参考物，用于校准/验证测试仪，名义值不等于每块证书值。莫氏划痕等级、Rockwell、Vickers 等不可随意互换；强度也不能由硬度单独推出。木材含水、矿石品位和纸张定量采用各自规定方法。",
+          "Specify material state, geometry, conditioning, loading/detection and standard version. NIST's 2026 Rockwell C reference-material report describes nominal low, medium and high ranges 25, 45 and 63 HRC for instrument calibration/verification; nominal values are not individual certificate values. Mohs, Rockwell and Vickers are not freely interchangeable; hardness alone does not determine strength. Wood moisture, ore grade and paper grammage require their own methods."
+        ],
+        "refs": [
+          "k18_hard",
+          "me_d18_srm",
+          "me_vim"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "检验",
+                "Test"
+              ],
+              [
+                "结果口径",
+                "Result basis"
+              ],
+              [
+                "不可替代",
+                "Not interchangeable with"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "硬度",
+                  "Hardness"
+                ],
+                [
+                  "注明标尺及载荷",
+                  "Scale and load"
+                ],
+                [
+                  "韧性/强度",
+                  "Toughness/strength"
+                ]
+              ],
+              [
+                [
+                  "拉压强度",
+                  "Tensile/compressive strength"
+                ],
+                [
+                  "应力、试件及加载",
+                  "Stress, specimen, loading"
+                ],
+                [
+                  "硬度读数",
+                  "Hardness alone"
+                ]
+              ],
+              [
+                [
+                  "含水率",
+                  "Moisture"
+                ],
+                [
+                  "湿基/干基、方法",
+                  "Wet/dry basis and method"
+                ],
+                [
+                  "外观",
+                  "Appearance"
+                ]
+              ],
+              [
+                [
+                  "纯度/品位",
+                  "Purity/grade"
+                ],
+                [
+                  "组分、质量基准及方法",
+                  "Analyte, mass basis and method"
+                ],
+                [
+                  "颜色或单项筛查",
+                  "Colour or single screen"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K18-09",
@@ -1341,7 +1937,51 @@ export const measurementKnowledge = [
           "k18_cal"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "公差、控制限与测量决策",
+          "Tolerance, control limits and measurement decisions"
+        ],
+        "text": [
+          "产品公差来自设计及功能要求，过程控制限来自稳定历史过程统计，两者不是同一边界。NIST Shewhart 检查标准控制图用历史平均及变化监视测量系统。假设稳定历史检查标准均值20.00 mm、标准差0.02 mm，示意3σ上下界19.94/20.06 mm；单点超限需调查，不能据此宣告产品一定不合格。若产品规格20.00±0.10 mm、测得20.09 mm且扩展不确定度0.03 mm，区间跨越上限，应依据预先约定的判定规则处理，不自动判合格。",
+          "Product tolerances follow design/function, while control limits derive from stable historical statistics. NIST's Shewhart check-standard chart monitors measurement-process change. Illustrative mean 20.00 mm and SD 0.02 mm give three-sigma limits 19.94/20.06 mm; investigate excursions, not automatic product failure. A product specification 20.00±0.10 mm with reading 20.09 mm and expanded uncertainty 0.03 mm crosses the upper limit; apply an agreed decision rule, not automatic acceptance."
+        ],
+        "refs": [
+          "me_d18_chart",
+          "k18_stat",
+          "me_cal",
+          "me_unc"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "LCL = μ − 3σ\nUCL = μ + 3σ",
+            "caption": [
+              "示意个体测量控制限，需适用统计假设和独立稳定历史数据；不是产品公差。",
+              "Illustrative individual-measurement limits, requiring appropriate assumptions and stable independent historical data; not product tolerances."
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k18-09-control-chart.svg",
+            "alt": [
+              "测量原理示意",
+              "Measurement principle schematic"
+            ],
+            "caption": [
+              "原创概念图；不代表器具精度、尺寸或认证。",
+              "Original concept diagram; not instrument accuracy, dimensions or certification."
+            ],
+            "credit": [
+              "文明观测站",
+              "Civilization Observatory"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   }
 ];
