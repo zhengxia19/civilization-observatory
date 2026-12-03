@@ -23,6 +23,74 @@ export const geoSources = {
   "k01_geodata": [
     "USGS geospatial data sources",
     "https://www.usgs.gov/educational-resources/usgs-geospatial-data-sources"
+  ],
+  "k01d_topo": [
+    "USGS · Topographic Mapping",
+    "https://www.usgs.gov/educational-resources/topographic-mapping"
+  ],
+  "k01d_norm": [
+    "NOAA NCEI · U.S. Climate Normals",
+    "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+  ],
+  "k01d_phx": [
+    "Climate Norms · Phoenix Airport, NOAA ACIS 1991–2020 station normals",
+    "https://climatenorms.com/phoenix-climate/"
+  ],
+  "k01d_basin": [
+    "USGS · Watersheds and Drainage Basins",
+    "https://www.usgs.gov/water-science-school/science/watersheds-and-drainage-basins"
+  ],
+  "k01d_flow": [
+    "USGS · How Streamflow is Measured",
+    "https://www.usgs.gov/water-science-school/science/how-streamflow-measured"
+  ],
+  "k01d_conditions": [
+    "USGS · Historical Maps of Monthly and Annual Streamflow Conditions",
+    "https://water.usgs.gov/nwc/"
+  ],
+  "k01d_profile": [
+    "USDA NRCS · A Soil Profile",
+    "https://www.nrcs.usda.gov/resources/education-and-teaching-materials/a-soil-profile"
+  ],
+  "k01d_texture": [
+    "USDA NRCS · Soil Texture Calculator",
+    "https://www.nrcs.usda.gov/resources/education-and-teaching-materials/soil-texture-calculator"
+  ],
+  "k01d_survey": [
+    "USDA NRCS · Getting Started With Web Soil Survey",
+    "https://www.nrcs.usda.gov/conservation-basics/soil/getting-started-with-web-soil-survey"
+  ],
+  "k01d_geol": [
+    "USGS · 3D geologic map of the San Andreas Fault Zone",
+    "https://www.usgs.gov/data/digital-data-a-three-dimensional-geologic-map-san-andreas-fault-zone-between-gold-hill-and-0"
+  ],
+  "k01d_ecoreg": [
+    "EPA · Level III and IV Ecoregions of the Continental United States",
+    "https://www.epa.gov/eco-research/level-iii-and-iv-ecoregions-continental-united-states"
+  ],
+  "k01d_cover": [
+    "ESA · 2021 WorldCover product",
+    "https://eo4society.esa.int/2022/11/11/2021-worldcover-product/"
+  ],
+  "k01d_srtm": [
+    "USGS · SRTM 1 Arc-Second Global",
+    "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-digital-elevation-shuttle-radar-topography-mission-srtm-1"
+  ],
+  "k01d_hydro": [
+    "HydroSHEDS · HydroBASINS",
+    "https://www.hydrosheds.org/products/hydrobasins"
+  ],
+  "k01d_flood": [
+    "FEMA · Annual chance flood terminology",
+    "https://emilms.fema.gov/is_0273/groups/16.html"
+  ],
+  "k01d_slide": [
+    "USGS · U.S. Landslide Inventory and Susceptibility Map",
+    "https://www.usgs.gov/tools/us-landslide-inventory-and-susceptibility-map"
+  ],
+  "k01d_fra": [
+    "FAO · Global Forest Resources Assessment 2025",
+    "https://www.fao.org/interactive/2025/forest-resources-assessment/en/"
   ]
 };
 export const geoKnowledge = [
@@ -103,8 +171,115 @@ export const geoKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "地形剖面与选址比较",
+          "Terrain profiles and site comparison"
+        ],
+        "text": [
+          "在等高线图先确认等高距、比例尺和高程基准，再沿候选道路或河谷画高程剖面。假设1:25,000图上相距4 mm、相邻等高线高差10 m，水平距离100 m、平均坡度10%；局部坡度可能更陡。河阶地须独立核对洪水范围、边坡稳定与地下水，不因高于河面就认定安全。",
+          "Check contour interval, scale and vertical datum before constructing a road or valley profile. On a hypothetical 1:25,000 map, 4 mm equals 100 m; a 10 m rise gives a mean 10% gradient, while local slopes may be steeper. Check inundation, slope stability and groundwater independently; a terrace above the river is not necessarily safe."
+        ],
+        "refs": [
+          "k01d_topo",
+          "k01d_flood"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/geography/valley-profile.svg",
+            "alt": [
+              "河谷阶地与洪泛区",
+              "Terraces and floodplain"
+            ],
+            "caption": [
+              "河谷阶地与洪泛区（示意）",
+              "Terraces and floodplain (schematic)"
+            ],
+            "credit": [
+              "项目原创",
+              "Original project illustration"
+            ]
+          },
+          {
+            "type": "formula",
+            "value": "s = 10/(0.004 × 25,000) × 100% = 10%",
+            "caption": [
+              "假设地图读数",
+              "Illustrative map readings"
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "地貌",
+                "Landform"
+              ],
+              [
+                "潜在优势",
+                "Potential advantage"
+              ],
+              [
+                "否决条件待查",
+                "Screen-out checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "洪泛平原",
+                  "Floodplain"
+                ],
+                [
+                  "平坦、取水近",
+                  "Flat, near water"
+                ],
+                [
+                  "洪水、地下水位",
+                  "Flooding, water table"
+                ]
+              ],
+              [
+                [
+                  "阶地",
+                  "Terrace"
+                ],
+                [
+                  "较平、可能较高",
+                  "Flat and potentially elevated"
+                ],
+                [
+                  "古洪水痕迹、边缘稳定",
+                  "Flood evidence, edge stability"
+                ]
+              ],
+              [
+                [
+                  "坡地",
+                  "Slope"
+                ],
+                [
+                  "排水可能较好",
+                  "Potentially good drainage"
+                ],
+                [
+                  "滑坡、道路坡度、土层",
+                  "Landslide, road gradient, soil"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "aliases": [
+      "等高距",
+      "floodplain"
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K01-02",
@@ -183,8 +358,109 @@ export const geoKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "实际逐月水热数据示例",
+          "Observed monthly climate-normal example"
+        ],
+        "text": [
+          "以Phoenix Airport站（23183）NOAA ACIS 1991–2020常年值的第三方转录为例。列出月均最高气温与降水量，单位转换后四舍五入；不能当成逐日预报或整个城市的平均值。六月降水约0.5 mm，而七八月降水回升且热量负荷仍高。灌溉设计还需有效降雨和作物蒸散。",
+          "Example: Phoenix Airport station 23183, NOAA ACIS 1991–2020 normals as transcribed by Climate Norms. Monthly normal daily highs and precipitation are converted and rounded; they are neither forecasts nor metropolitan averages. June precipitation is about 0.5 mm, with increased summer rain in July–August while heat remains high. Irrigation requires effective rain and crop evapotranspiration."
+        ],
+        "refs": [
+          "k01d_norm",
+          "k01d_phx"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "月份",
+                "Month"
+              ],
+              [
+                "月均最高气温 °C",
+                "Mean daily high °C"
+              ],
+              [
+                "降水 mm",
+                "Precipitation mm"
+              ]
+            ],
+            "rows": [
+              [
+                "1",
+                "19.8",
+                "22.1"
+              ],
+              [
+                "2",
+                "21.6",
+                "22.1"
+              ],
+              [
+                "3",
+                "25.6",
+                "21.1"
+              ],
+              [
+                "4",
+                "29.7",
+                "5.6"
+              ],
+              [
+                "5",
+                "34.7",
+                "3.3"
+              ],
+              [
+                "6",
+                "40.1",
+                "0.5"
+              ],
+              [
+                "7",
+                "41.4",
+                "23.1"
+              ],
+              [
+                "8",
+                "40.6",
+                "23.6"
+              ],
+              [
+                "9",
+                "38.0",
+                "14.5"
+              ],
+              [
+                "10",
+                "31.8",
+                "14.2"
+              ],
+              [
+                "11",
+                "24.7",
+                "14.5"
+              ],
+              [
+                "12",
+                "19.0",
+                "18.8"
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "aliases": [
+      "气候常年值",
+      "climate normals"
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K01-03",
@@ -263,8 +539,55 @@ export const geoKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "测流、洪枯期和补给判读",
+          "Discharge, seasonal flows and recharge"
+        ],
+        "text": [
+          "USGS测流采用横断面积与平均流速；真实河道通常分多个子断面分别计算。假设两个子断面各0.8、1.2 m²，均速0.3、0.5 m/s，合计0.84 m³/s。洪峰、基流与补给量不同；USGS历史水情图提供月度和年度流量条件，地下水补给仍须独立观测或水量平衡。避免进入洪水或不安全河道测量。",
+          "USGS discharge measurement uses cross-sectional area and mean velocity, often summed over subsections. Hypothetical subsections 0.8 and 1.2 m² at 0.3 and 0.5 m/s yield 0.84 m³/s. Peak flow, baseflow and recharge are distinct. USGS historical maps provide monthly and annual streamflow conditions; recharge requires independent evidence or water accounting. Do not enter hazardous channels."
+        ],
+        "refs": [
+          "k01d_basin",
+          "k01d_flow",
+          "k01d_conditions"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/geography/watershed.svg",
+            "alt": [
+              "地表分水岭与汇流",
+              "Watershed divide and drainage"
+            ],
+            "caption": [
+              "地表分水岭与汇流（示意）",
+              "Watershed divide and drainage (schematic)"
+            ],
+            "credit": [
+              "项目原创",
+              "Original project illustration"
+            ]
+          },
+          {
+            "type": "formula",
+            "value": "Q = Σ Aᵢvᵢ = 0.8×0.3 + 1.2×0.5 = 0.84 m³/s",
+            "caption": [
+              "分段断面假设算例",
+              "Illustrative subsection calculation"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "aliases": [
+      "流量测定",
+      "catchment"
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K01-04",
@@ -341,8 +664,92 @@ export const geoKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "土壤剖面、质地及用途",
+          "Soil profile, texture and land use"
+        ],
+        "text": [
+          "USDA NRCS按层记录颜色、结构、质地和厚度；典型图不代表每个土壤都有相同层次。按砂、粉砂和黏粒比例使用NRCS质地计算器。例如假设40%砂、40%粉砂、20%黏粒，属于壤土；排水、肥力与工程承载仍需独立测定。Web Soil Survey可用于美国地区土壤图及用途初筛。",
+          "USDA NRCS records horizon color, structure, texture and thickness. The illustration does not imply identical horizons in every soil. Use sand/silt/clay proportions with the NRCS texture calculator: hypothetical 40/40/20% is loam, but drainage, fertility and engineering bearing capacity require independent tests. Web Soil Survey supports US soil mapping and preliminary land-use screening."
+        ],
+        "refs": [
+          "k01d_profile",
+          "k01d_texture",
+          "k01d_survey"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/geography/soil-profile.svg",
+            "alt": [
+              "典型土壤剖面",
+              "Illustrative soil profile"
+            ],
+            "caption": [
+              "典型土壤剖面（示意）",
+              "Illustrative soil profile (schematic)"
+            ],
+            "credit": [
+              "项目原创",
+              "Original project illustration"
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "用途",
+                "Use"
+              ],
+              [
+                "必要数据",
+                "Required evidence"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "耕作",
+                  "Cultivation"
+                ],
+                [
+                  "质地、有机质、pH、盐分、根层排水",
+                  "Texture, organics, pH, salinity, root-zone drainage"
+                ]
+              ],
+              [
+                [
+                  "建筑",
+                  "Building"
+                ],
+                [
+                  "专业岩土勘察、地下水、沉降",
+                  "Geotechnical survey, groundwater, settlement"
+                ]
+              ],
+              [
+                [
+                  "保育",
+                  "Conservation"
+                ],
+                [
+                  "湿地、水蚀、覆盖、生态功能",
+                  "Wetlands, erosion, cover, ecology"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "aliases": [
+      "土壤质地",
+      "soil horizons"
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K01-05",
@@ -424,8 +831,45 @@ export const geoKnowledge = [
           "k01_geodata"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "从地质图到剖面及反例",
+          "Geologic map to section and counterexample"
+        ],
+        "text": [
+          "USGS圣安德烈亚斯断层带三维地质图实例由地质填图、物探和井资料构成八条剖面，说明地表接触线不足以确定深部构造。断层可使岩层错移，也可能充填、阻水或导水；存在断层不证明矿化。示意图不对应实际矿床，疑似矿化须结合岩相与代表性化验。",
+          "The USGS San Andreas fault-zone 3D map uses eight sections based on mapping, geophysics and borehole logs, illustrating why surface contacts alone cannot establish deep structure. Faults offset strata and may be barriers or conduits; their existence is not proof of mineralization. The schematic is not a real deposit; verify candidates through mineralogy and representative assays."
+        ],
+        "refs": [
+          "k01d_geol"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/geography/geologic-section.svg",
+            "alt": [
+              "岩层与断层概念剖面",
+              "Strata and fault concept"
+            ],
+            "caption": [
+              "岩层与断层概念剖面（示意）",
+              "Strata and fault concept (schematic)"
+            ],
+            "credit": [
+              "项目原创",
+              "Original project illustration"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "aliases": [
+      "地质剖面",
+      "fault"
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K01-06",
@@ -502,8 +946,105 @@ export const geoKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "生态分区与土地覆盖不能互换",
+          "Ecoregions versus land cover"
+        ],
+        "text": [
+          "EPA发布美国大陆Level III/IV生态区图，ESA WorldCover 2021提供10 m土地覆盖、11类。生态区表达综合环境相似性，土地覆盖表示特定时期的地表类别，均不能确定可食种类或可持续采收量。林地应查实际树种及更新，草地查季节地上生物量，湿地查水位与保护要求，荒漠查资源季节性；边界与混合像元须地面核对。",
+          "EPA publishes Level III/IV ecoregions for the conterminous US; ESA WorldCover 2021 maps 11 land-cover classes at 10 m. Ecoregions represent combined environmental similarity, land cover represents surface classes for a period. Neither establishes edible species or sustainable harvest. Check tree species/regeneration, seasonal grass biomass, wetland water levels/protection and desert resource seasonality in the field, especially boundaries and mixed pixels."
+        ],
+        "refs": [
+          "k01d_ecoreg",
+          "k01d_cover"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "生态/覆盖",
+                "Environment/cover"
+              ],
+              [
+                "代表资源",
+                "Typical resources"
+              ],
+              [
+                "季节与验证",
+                "Season and verification"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "林地",
+                  "Woodland"
+                ],
+                [
+                  "木材、种子、非木产品",
+                  "Timber, seeds, nonwood products"
+                ],
+                [
+                  "树种、更新、采收许可",
+                  "Species, regeneration, permission"
+                ]
+              ],
+              [
+                [
+                  "草地",
+                  "Grassland"
+                ],
+                [
+                  "草本、纤维、牧草",
+                  "Herbs, fiber, forage"
+                ],
+                [
+                  "生长季与地面生物量",
+                  "Season and ground biomass"
+                ]
+              ],
+              [
+                [
+                  "湿地",
+                  "Wetland"
+                ],
+                [
+                  "水生植被、水文功能",
+                  "Aquatic vegetation, hydrologic function"
+                ],
+                [
+                  "水位、生态保护",
+                  "Water level, protection"
+                ]
+              ],
+              [
+                [
+                  "荒漠",
+                  "Desert"
+                ],
+                [
+                  "稀疏植被",
+                  "Sparse vegetation"
+                ],
+                [
+                  "降水脉冲与恢复",
+                  "Rain pulses and recovery"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "aliases": [
+      "生态区",
+      "WorldCover"
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K01-07",
@@ -591,8 +1132,88 @@ export const geoKnowledge = [
           "k01_clim"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "公开地图数据的尺度与叠加",
+          "Public mapping datasets and overlay"
+        ],
+        "text": [
+          "先统一坐标参考、垂直基准、时间口径和空间范围，再叠加高程、流域、气候、覆盖和矿点。分辨率不等于定位精度；30 m栅格不能用于厘米级地界判断。SRTM覆盖约60°N至56°S；15角秒的HydroBASINS源网格也不保证每个小沟谷存在独立多边形。WorldClim数据基准期和WorldCover影像年份不同。未将这些外部数据下载进仓库。",
+          "Align CRS, vertical datum, dates and spatial extent before overlaying elevation, drainage, climate, cover and mineral occurrences. Resolution is not positional accuracy; a 30 m raster cannot define centimeter-scale parcel boundaries. SRTM covers roughly 60°N to 56°S; HydroBASINS source grids at 15 arc seconds do not delineate every small gully. WorldClim baseline and WorldCover imagery dates differ. External datasets are linked, not imported."
+        ],
+        "refs": [
+          "k01d_srtm",
+          "k01d_hydro",
+          "k01d_cover"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "数据",
+                "Dataset"
+              ],
+              [
+                "时间/分辨率",
+                "Time/resolution"
+              ],
+              [
+                "用途",
+                "Use"
+              ]
+            ],
+            "rows": [
+              [
+                "SRTM 1 arc-second",
+                [
+                  "2000任务，约30 m",
+                  "2000 mission, ~30 m"
+                ],
+                [
+                  "区域地形",
+                  "Regional terrain"
+                ]
+              ],
+              [
+                "HydroBASINS",
+                [
+                  "15角秒源网格",
+                  "15 arc-sec source grid"
+                ],
+                [
+                  "流域层级",
+                  "Basin hierarchy"
+                ]
+              ],
+              [
+                "WorldClim 2.1",
+                "1970–2000",
+                [
+                  "气候常年值",
+                  "Climate normals"
+                ]
+              ],
+              [
+                "ESA WorldCover 2021 v200",
+                "2021; 10 m",
+                [
+                  "土地覆盖",
+                  "Land cover"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "aliases": [
+      "地图分辨率",
+      "GIS"
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K01-08",
@@ -676,8 +1297,38 @@ export const geoKnowledge = [
           "k01_map"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "灾害概率、地图及选址",
+          "Hazard probability, maps and siting"
+        ],
+        "text": [
+          "FEMA基准洪水定义为任一年达到或超过的概率1%，不是每100年仅发生一次。假设每年风险独立且不变，30年内至少一次概率约26.0%。USGS美国滑坡易发性图分辨率90 m，是区域筛查而非房屋风险评估。候选地点需排除已识别危险范围并核实撤离路线、预警渠道、地基和供水冗余；洪水、干旱及地震分别采用主管机构的当期地图及预警，不设通用阈值。",
+          "FEMA's base flood has 1% annual exceedance probability, not exactly one event per century. Assuming independent and constant annual risk, the 30-year probability of at least one event is about 26.0%. USGS's US landslide susceptibility map at 90 m is a regional screen, not a property risk assessment. Exclude identified hazards and check evacuation, warnings, foundation and water redundancy; consult competent authorities' current maps and alerts for flood, drought and earthquake rather than universal thresholds."
+        ],
+        "refs": [
+          "k01d_flood",
+          "k01d_slide"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "P = 1 − (1 − 0.01)³⁰ ≈ 26.0%",
+            "caption": [
+              "独立、稳定概率假设",
+              "Independent stationary annual probability assumption"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "aliases": [
+      "洪水概率",
+      "landslide susceptibility"
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K01-09",
@@ -758,7 +1409,36 @@ export const geoKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "资源更新、消耗与可持续性",
+          "Renewal, consumption and sustainability"
+        ],
+        "text": [
+          "FAO FRA 2025报告全球森林净面积损失由1990–2000年年均1070万ha下降至2015–2025年年均412万ha。净面积变化不是木材生长量，也不能由此推断局部可采量。假设某地每年木材净增100 m³，须保留40 m³用于生态与不确定性缓冲，需求80 m³，则可供60 m³、缺20 m³。监测同位置森林覆盖、更新、采收与火灾等损失，重新评估而非固定承载人口。",
+          "FAO FRA 2025 reports global net forest-area loss fell from 10.7 million ha/year in 1990–2000 to 4.12 million ha/year in 2015–2025. Net area change is not timber increment and does not establish local harvest. Hypothetically, 100 m³ annual net increment with 40 m³ reserved for ecology/uncertainty leaves 60 m³ against 80 m³ demand, a deficit of 20. Monitor cover, regeneration, harvest and disturbances at consistent sites rather than fixing a population limit."
+        ],
+        "refs": [
+          "k01d_fra"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "Q_available = 100 − 40 = 60 m³/y; deficit = 80 − 60 = 20 m³/y",
+            "caption": [
+              "假设木材收支，不代表FAO实测",
+              "Hypothetical timber balance, not FAO measurements"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "aliases": [
+      "承载力",
+      "forest renewal"
+    ],
+    "reviewed": "2026-12-03"
   }
 ];
