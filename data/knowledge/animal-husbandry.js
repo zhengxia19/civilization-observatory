@@ -27,6 +27,42 @@ export const animalSources = {
   "k11_food": [
     "WHO Five keys to safer food",
     "https://www.who.int/activities/promoting-safe-food-handling/five-key-to-safer-food/"
+  ],
+  "k11_d1": [
+    "FAO domestic animal diversity database",
+    "https://www.fao.org/dad-is/"
+  ],
+  "k11_d2": [
+    "FAO small-scale dairy farming, feeding",
+    "https://www.fao.org/4/t1265e/t1275e01.htm"
+  ],
+  "k11_d3": [
+    "FAO feeding cattle and buffalo used for work",
+    "https://www.fao.org/4/W2650T/w2650t05.htm"
+  ],
+  "k11_d4": [
+    "CDC raw milk safety",
+    "https://www.cdc.gov/food-safety/foods/raw-milk.html"
+  ],
+  "k11_d5": [
+    "FAO small-ruminant hides and skins preservation",
+    "https://www.fao.org/4/X6552E/X6552E10.htm"
+  ],
+  "k11_d6": [
+    "Leather Working Group: modern leather production",
+    "https://www.leatherworkinggroup.com/learn-more/features/get-to-know-how-modern-leather-is-made/"
+  ],
+  "k11_d7": [
+    "FAO traditional vegetable tanning case",
+    "https://www.fao.org/4/a0917e/a0917e02.htm"
+  ],
+  "k11_d8": [
+    "Leather Working Group manufacturing standard",
+    "https://www.leatherworkinggroup.com/certification/leather-manufacturer-standard/"
+  ],
+  "k11_d9": [
+    "Leather Working Group terminology",
+    "https://www.leatherworkinggroup.com/learn-more/features/74-essential-leather-industry-terms/"
   ]
 };
 export const animalKnowledge = [
@@ -108,8 +144,61 @@ export const animalKnowledge = [
           "k11_farm"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "品种资源与选择矩阵",
+          "Breed resources and choice matrix"
+        ],
+        "text": [
+          "FAO DAD-IS 按国家与品种记录家畜资源，可用于检索适应性和品种保护资料，不是所有品种在当地都适养的证明。牛、羊、山羊、猪和鸡的产出及饲料体系不同，选择时先验证饲料供给、疫病、供水及兽医条件。驯化遗址和年代证据仍需具体考古资料。",
+          "FAO DAD-IS records animal genetic resources by country and breed; it supports breed research, not proof of local suitability. Cattle, sheep, goats, pigs and chickens require different feeding and product systems. Check feed, disease, water and veterinary support first. Site-specific domestication dates still require archaeological evidence."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k11_d1",
+          "k11_d2"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "反刍动物",
+                  "Ruminants"
+                ],
+                [
+                  "粗饲料、反刍管理",
+                  "Forage and rumen management"
+                ]
+              ],
+              [
+                [
+                  "猪鸡",
+                  "Pigs/poultry"
+                ],
+                [
+                  "专用日粮与生物安全",
+                  "Species-specific diets and biosecurity"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K11-02",
@@ -189,8 +278,76 @@ export const animalKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "饲料干物质与圈舍",
+          "Feed dry matter and housing"
+        ],
+        "text": [
+          "FAO 奶牛饲养手册区分饲料水分与干物质，采食量还受消化率、天气及供水影响。假设鲜草含干物质20%，10 kg鲜草仅含2 kg干物质。圈舍设置清洁水点、饲喂区、干燥休息区、排污与隔离区；繁殖周期按具体品种和兽医记录，不采用统一周期。",
+          "FAO distinguishes feed water and dry matter; intake depends on digestibility, weather and water. Illustratively, 10 kg grass at 20% DM supplies 2 kg DM. Provide separate clean water, feeding, dry resting, waste and isolation areas; use breed-specific veterinary reproduction records."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k11_d2"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "放牧",
+                  "Grazing"
+                ],
+                [
+                  "季节草量、围栏、饮水",
+                  "Seasonal forage, fencing, water"
+                ]
+              ],
+              [
+                [
+                  "舍饲",
+                  "Housing"
+                ],
+                [
+                  "日粮、通风、粪污处理",
+                  "Rations, ventilation, manure handling"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k11-02-process.svg",
+            "alt": [
+              "饲料干物质与圈舍",
+              "Feed dry matter and housing"
+            ],
+            "caption": [
+              "工序或功能关系概念图，非施工尺寸图",
+              "Conceptual process or functional diagram; not a construction drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K11-03",
@@ -270,8 +427,76 @@ export const animalKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "牵引系统与功率",
+          "Traction system and power"
+        ],
+        "text": [
+          "畜力通过适配挽具把动物牵引力传给农具，压力分散与牵引线位置影响舒适及效率。功率P=Fv；仅作为力学演算，假设200 N、0.8 m/s为160 W，不是推荐动物负荷。FAO指出农忙时役畜可能遇到旱季饲料短缺，须核算工作与维持所需营养。",
+          "Harness transfers draft force to an implement; load distribution and line of pull affect comfort and efficiency. P=Fv; illustrative 200 N at 0.8 m/s gives 160 W, not a prescribed animal load. FAO highlights feed scarcity near the working season; budget maintenance and work nutrition."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k11_d3"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "牵引",
+                  "Draft"
+                ],
+                [
+                  "合适挽具、农具、路况",
+                  "Compatible harness, implement, ground"
+                ]
+              ],
+              [
+                [
+                  "驮运",
+                  "Pack"
+                ],
+                [
+                  "重心、健康与适配装备",
+                  "Balance, health, fitted equipment"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k11-03-process.svg",
+            "alt": [
+              "牵引系统与功率",
+              "Traction system and power"
+            ],
+            "caption": [
+              "工序或功能关系概念图，非施工尺寸图",
+              "Conceptual process or functional diagram; not a construction drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K11-04",
@@ -351,8 +576,61 @@ export const animalKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "产品链与冷却",
+          "Product chain and cooling"
+        ],
+        "text": [
+          "乳、肉、脂的食品流与皮骨等工业副产品须在合规加工中隔离。原奶冷却只减缓部分微生物生长，不代替巴氏杀菌；CDC指出巴氏杀菌显著降低生乳病原风险。质量放行依卫生、时间温度记录、检验和适用规范。",
+          "Separate edible milk, meat and fat from industrial hide/bone streams in regulated facilities. Cooling raw milk slows some microbial growth but does not replace pasteurization; CDC identifies pasteurization as crucial for safety. Release requires hygiene, time-temperature records, testing and applicable standards."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k11_d4",
+          "k11_d5"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "乳",
+                  "Milk"
+                ],
+                [
+                  "收集→冷却→验证杀菌",
+                  "Collect → cool → validated pasteurization"
+                ]
+              ],
+              [
+                [
+                  "肉脂",
+                  "Meat/fat"
+                ],
+                [
+                  "检验→分割→冷链",
+                  "Inspection → cutting → cold chain"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K11-05",
@@ -431,8 +709,76 @@ export const animalKnowledge = [
           "k11_skin"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "保存路线及缺陷",
+          "Curing routes and defects"
+        ],
+        "text": [
+          "FAO小反刍动物手册比较架上通风干燥与地面干燥，指出后者易褶皱、开裂及霉腐；盐藏与干燥属于临时保存，不是鞣制。记录皮种、有效面积、厚度、刀伤与保存时间，污染或病死来源拒收。实际盐耗及保存期取决于设施和经验证工艺。",
+          "FAO's small-ruminant manual compares suspended air curing with ground drying, which can produce folds, cracks and deterioration. Salting/drying are temporary preservation, not tanning. Record species, usable area, thickness, cuts and curing time; reject unsafe origins. Salt use and holding times are process-specific."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k11_d5"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "通风架",
+                  "Air-curing frame"
+                ],
+                [
+                  "四周通风、均匀干燥",
+                  "Air circulation on both faces"
+                ]
+              ],
+              [
+                [
+                  "盐藏",
+                  "Salting"
+                ],
+                [
+                  "排液、盐污染控制",
+                  "Drainage and salt pollution control"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k11-05-process.svg",
+            "alt": [
+              "保存路线及缺陷",
+              "Curing routes and defects"
+            ],
+            "caption": [
+              "工序或功能关系概念图，非施工尺寸图",
+              "Conceptual process or functional diagram; not a construction drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K11-06",
@@ -513,8 +859,87 @@ export const animalKnowledge = [
           "k11_tan"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "制革前处理流程",
+          "Beamhouse sequence"
+        ],
+        "text": [
+          "现代制革的预处理先恢复含水与清洁，再去除不需要的组织、调节纤维结构，以利后续鞣剂进入。保毛与去毛路线分流；脱毛、去灰、软化不能互相替代。转鼓、去肉机、分流废水与职业防护属于专业设施，不以家庭试验替代。",
+          "Modern beamhouse operations restore moisture and clean the material, remove unwanted tissue and prepare the fibre structure for tanning. Hair-on and hair-off routes diverge; unhairing, deliming and bating are distinct. Drums, fleshing machines, segregated effluent and worker protection require professional facilities."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k11_d6",
+          "k11_d8"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "浸水",
+                  "Soaking"
+                ],
+                [
+                  "恢复含水、去盐",
+                  "Rehydrate, remove salt"
+                ]
+              ],
+              [
+                [
+                  "去肉",
+                  "Fleshing"
+                ],
+                [
+                  "去除多余组织",
+                  "Remove excess tissue"
+                ]
+              ],
+              [
+                [
+                  "软化",
+                  "Bating"
+                ],
+                [
+                  "为鞣制准备纤维",
+                  "Prepare fibres for tanning"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k11-06-process.svg",
+            "alt": [
+              "制革前处理流程",
+              "Beamhouse sequence"
+            ],
+            "caption": [
+              "工序或功能关系概念图，非施工尺寸图",
+              "Conceptual process or functional diagram; not a construction drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K11-07",
@@ -594,8 +1019,61 @@ export const animalKnowledge = [
           "k11_tan"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "传统软皮路线的验证边界",
+          "Validation of traditional soft leather"
+        ],
+        "text": [
+          "机械揉软改变纤维束活动度，脂类与烟处理可能影响湿干循环表现。使用同源、已安全处理试片，在相同湿度下比较弯折、干后柔软度和尺寸变化；耐水需独立测试。尚未取得可定位考古实验数据，传统路线的效果不作定量断言。",
+          "Mechanical working changes fibre mobility; oils and smoke may affect wet-dry behaviour. Compare safely processed matched samples under equal conditioning for flexing, softness and dimensions; water resistance requires separate testing. No located archaeological experiment data yet; do not quantify historical performance."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k11_tan",
+          "k11_history"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "机械软化",
+                  "Mechanical working"
+                ],
+                [
+                  "手感与弯折",
+                  "Hand and flex"
+                ]
+              ],
+              [
+                [
+                  "脂/烟处理",
+                  "Oil/smoke treatment"
+                ],
+                [
+                  "湿干循环另验",
+                  "Verify wet-dry cycling"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K11-08",
@@ -673,8 +1151,61 @@ export const animalKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "鞣质来源与渗透检查",
+          "Tannin sources and penetration"
+        ],
+        "text": [
+          "植物鞣使用树皮、木材或果实中的有效鞣质；FAO历史报道展示传统盐藏及植物鞣的时间劳动成本，但单一工场不能代表通用周期。厚度、提取物组成和扩散决定工艺；用专业截面渗透检查及成品性能验证。单宁原料实际图鉴仍待补。",
+          "Vegetable tanning uses effective tannins from bark, wood or fruit. An FAO historical report illustrates the labor and time of a traditional tannery, not a universal duration. Thickness, extract chemistry and diffusion matter; professional cross-section and product tests verify performance. Actual botanical specimen plates remain pending."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k11_d7",
+          "k11_d6"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "栎/栗/金合欢",
+                  "Oak/chestnut/acacia"
+                ],
+                [
+                  "物种和有效鞣质分析",
+                  "Species and effective tannin assay"
+                ]
+              ],
+              [
+                [
+                  "厚皮/薄皮",
+                  "Thick/thin hides"
+                ],
+                [
+                  "渗透距离与用途",
+                  "Penetration distance and use"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K11-09",
@@ -753,8 +1284,88 @@ export const animalKnowledge = [
           "k11_tan"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "鞣制路线与环境条件",
+          "Tanning routes and environmental conditions"
+        ],
+        "text": [
+          "植物鞣、铝盐处理、铬鞣与其他无铬体系使胶原稳定化的方式不同，实际湿态性能取决于配方与后整理。工业铬鞣需专业反应设备、药剂管理、废水分类和成品检测；无铬不表示无污染。依据LWG制造标准管理追溯、化学品及排放，不提供危险浴液参数。",
+          "Vegetable, alum, chrome and other chrome-free systems differ in collagen stabilization and wet performance depends on process and finishing. Chrome tanning requires professional equipment, chemical control, effluent separation and testing; chrome-free does not mean pollution-free. LWG standards address traceability, chemicals and emissions."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k11_d6",
+          "k11_d8",
+          "k11_d9"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "植物",
+                  "Vegetable"
+                ],
+                [
+                  "鞣质原料；有机负荷",
+                  "Tannins; organic load"
+                ]
+              ],
+              [
+                [
+                  "铝盐",
+                  "Alum"
+                ],
+                [
+                  "水稳定性依体系",
+                  "Water stability process-specific"
+                ]
+              ],
+              [
+                [
+                  "工业铬鞣",
+                  "Industrial chrome"
+                ],
+                [
+                  "铬控制与专业废水",
+                  "Chromium control and professional treatment"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k11-09-process.svg",
+            "alt": [
+              "鞣制路线与环境条件",
+              "Tanning routes and environmental conditions"
+            ],
+            "caption": [
+              "工序或功能关系概念图，非施工尺寸图",
+              "Conceptual process or functional diagram; not a construction drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K11-10",
@@ -834,8 +1445,87 @@ export const animalKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "后整理与用途验收",
+          "Finishing and use qualification"
+        ],
+        "text": [
+          "干燥、机械软化、表面处理和裁切应根据皮革用途组织；记录多点厚度、有效面积、接缝质量及规定的拉伸、撕裂或弯折检验。鞋面要求柔顺和耐弯折，传动带需额定强度、接头和尺寸稳定性，风箱需气密和循环耐久。不得用同一手感判定所有用途。",
+          "Organize drying, mechanical softening, finishing and cutting by application. Record thickness, usable area, seam quality and specified tensile, tear or flex testing. Footwear needs flex, belts rated strength and dimensional stability, bellows airtightness and cycling durability; hand-feel is not a universal criterion."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k11_d6",
+          "k11_d9"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "鞋面",
+                  "Footwear"
+                ],
+                [
+                  "厚度、弯折、接缝",
+                  "Thickness, flex, seam"
+                ]
+              ],
+              [
+                [
+                  "风箱",
+                  "Bellows"
+                ],
+                [
+                  "气密、循环",
+                  "Leak and cycle performance"
+                ]
+              ],
+              [
+                [
+                  "带材",
+                  "Belts"
+                ],
+                [
+                  "额定强度、接头",
+                  "Rated strength and joints"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k11-10-process.svg",
+            "alt": [
+              "后整理与用途验收",
+              "Finishing and use qualification"
+            ],
+            "caption": [
+              "工序或功能关系概念图，非施工尺寸图",
+              "Conceptual process or functional diagram; not a construction drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K11-11",
@@ -917,7 +1607,70 @@ export const animalKnowledge = [
           "k11_skin"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "骨角筋的材料边界",
+          "Bone, horn and tendon distinctions"
+        ],
+        "text": [
+          "骨含矿物与胶原复合结构，角主要为角蛋白，筋以定向胶原纤维为主，不能使用同样的热湿处理或强度数据。清洁、合法、可追溯的副产品按用途分级；骨角工具与木石替代比较硬度、韧性和加工性，胶原黏结材料参见K07。具体考古器物和材料试验尚待补。",
+          "Bone combines mineral and collagen, horn is largely keratin, and tendon has oriented collagen fibres; their thermal and mechanical data are not interchangeable. Grade clean legal traceable byproducts by purpose; compare tool alternatives for hardness, toughness and workability, and see K07 for collagen adhesives. Specific artifact and material tests remain pending."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k11_skin",
+          "k11_tan"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "骨",
+                  "Bone"
+                ],
+                [
+                  "刚性、裂纹检查",
+                  "Rigidity, crack check"
+                ]
+              ],
+              [
+                [
+                  "角",
+                  "Horn"
+                ],
+                [
+                  "角蛋白、方向与湿热",
+                  "Keratin, orientation and moisture/heat"
+                ]
+              ],
+              [
+                [
+                  "筋",
+                  "Tendon"
+                ],
+                [
+                  "纤维方向、来源卫生",
+                  "Fibre orientation and source hygiene"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   }
 ];

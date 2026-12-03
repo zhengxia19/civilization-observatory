@@ -39,6 +39,50 @@ export const agricultureSources = {
   "k10_texture": [
     "NCAT Soil Health Indicators and Tests",
     "https://www.ncat.org/publication/soil-health-indicators-and-tests/"
+  ],
+  "k10_d1": [
+    "FAO irrigation water requirements, ch. 4",
+    "https://www.fao.org/4/s2022e/s2022e08.htm"
+  ],
+  "k10_d2": [
+    "FAO agronomic factors",
+    "https://www.fao.org/4/x5648e/x5648e0e.htm"
+  ],
+  "k10_d3": [
+    "Rice domestication in China, archaeological review (2023)",
+    "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2023.1180376/full"
+  ],
+  "k10_d4": [
+    "University of Minnesota Extension: starting seeds indoors",
+    "https://extension.umn.edu/garden-and-home/yard-and-garden/starting-seeds-indoors"
+  ],
+  "k10_d5": [
+    "University of Minnesota Extension: soil health",
+    "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden"
+  ],
+  "k10_d6": [
+    "University of Minnesota Extension: crop rotations",
+    "https://extension.umn.edu/agriculture/crop-production/small-grains/small-grain-crop-rotations"
+  ],
+  "k10_d7": [
+    "USDA NRCS nutrient management",
+    "https://www.nrcs.usda.gov/getting-assistance/other-topics/nutrient-management"
+  ],
+  "k10_d8": [
+    "FAO IPM monitoring and thresholds",
+    "https://www.fao.org/agriculture/crops/thematic-sitemap/theme/spi/scpi-home/managing-ecosystems/integrated-pest-management/ipm-how/es/"
+  ],
+  "k10_d9": [
+    "IRRI head rice yield test, sample moisture",
+    "https://isl.irri.org/services/rice-plant-grain-and-soil-physico-chemical-analyses/hry"
+  ],
+  "k10_d10": [
+    "Iowa State Extension: machinery field capacity",
+    "https://www.extension.iastate.edu/AGDM/crops/html/a3-24.html"
+  ],
+  "k10_d11": [
+    "FAO water quality and salinity",
+    "https://www.fao.org/4/T0234e/T0234E03.htm"
   ]
 };
 export const agricultureKnowledge = [
@@ -121,8 +165,81 @@ export const agricultureKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "适生性与驯化证据",
+          "Suitability and domestication evidence"
+        ],
+        "text": [
+          "先以当地无霜期、有效积温、日长、根区排水及水量筛选品种，再测试小区。中国早期稻作研究以植硅体、遗存及落粒性变化解释驯化过程；发现稻遗存不单独证明已经驯化。土地需求须用可食干重、种子留存及年际低产率核算。",
+          "Screen varieties for local frost-free season, heat accumulation, photoperiod, drainage and water, then trial plots. Archaeological rice remains, phytoliths and shattering traits inform domestication; presence alone does not prove domestication. Estimate land from edible dry yield, retained seed and low-yield years."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k10_d2",
+          "k10_d3"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "冷凉季小麦、大麦",
+                  "Cool-season wheat/barley"
+                ],
+                [
+                  "避高温成熟期；土壤排水",
+                  "Avoid hot maturation; drainage"
+                ]
+              ],
+              [
+                [
+                  "暖季粟、高粱",
+                  "Warm-season millet/sorghum"
+                ],
+                [
+                  "品种适应热量与旱情",
+                  "Variety-specific heat and drought adaptation"
+                ]
+              ],
+              [
+                [
+                  "稻",
+                  "Rice"
+                ],
+                [
+                  "水热、田面调控，旱稻另选",
+                  "Heat/water and field control; upland alternatives"
+                ]
+              ],
+              [
+                [
+                  "薯类",
+                  "Tubers"
+                ],
+                [
+                  "疏松土壤、健康种薯",
+                  "Loose soil, healthy planting stock"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K10-02",
@@ -200,8 +317,61 @@ export const agricultureKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "种子批次检验",
+          "Seed lot verification"
+        ],
+        "text": [
+          "同一批次随机取多个重复样本，分别计数正常苗、异常苗和未发芽种子；按品种资料设定温度、基质及天数。干藏种子防返潮，发芽率不足先查老化、休眠及温度，而非盲目加倍播种。块茎及插条应单独记录病害和繁殖倍率。",
+          "Test replicate random samples for normal, abnormal and ungerminated seedlings under crop-specific medium, temperature and time. Keep dry-storable seed free of rewetting; investigate age, dormancy and temperature before increasing rates. Record pathogen status and multiplication separately for tubers and cuttings."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k10_seed",
+          "k10_d4"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "种子",
+                  "Seeds"
+                ],
+                [
+                  "正常苗比例、纯度、批号",
+                  "Normal seedlings, purity, lot"
+                ]
+              ],
+              [
+                [
+                  "插条/种薯",
+                  "Cuttings/tubers"
+                ],
+                [
+                  "母本健康与成活",
+                  "Mother plant health and survival"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K10-03",
@@ -283,8 +453,71 @@ export const agricultureKnowledge = [
           "k10_soil"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "地块诊断顺序",
+          "Field diagnosis sequence"
+        ],
+        "text": [
+          "分管理区采集代表土样，检测质地、pH、电导率、有机质和养分；另以入渗观察、根系和排水记录诊断板结。质地基本稳定，结构可随耕作变化；湿土重耕会增加压实风险。保护残茬、等高耕作或覆盖用于降低裸土侵蚀。",
+          "Sample management zones for texture, pH, conductivity, organic matter and nutrients; check infiltration, roots and drainage for compaction. Texture is relatively stable, structure changes with management. Heavy tillage of wet soil raises compaction risk; residue, contour farming or cover reduce exposed-soil erosion."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k10_d5",
+          "k10_soil"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "砂质土",
+                  "Sandy"
+                ],
+                [
+                  "易渗漏，分次供水",
+                  "Rapid drainage; split irrigation"
+                ]
+              ],
+              [
+                [
+                  "黏质土",
+                  "Clayey"
+                ],
+                [
+                  "排水与作业时机优先",
+                  "Drainage and work timing"
+                ]
+              ],
+              [
+                [
+                  "覆盖/减耕",
+                  "Cover/reduced till"
+                ],
+                [
+                  "减少裸土；配合草害监测",
+                  "Less exposure; monitor weeds"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K10-04",
@@ -362,8 +595,70 @@ export const agricultureKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "农事历与轮作对照",
+          "Calendar and rotation comparison"
+        ],
+        "text": [
+          "按当地霜期和适宜播期安排整地、播种、间苗、管理、收获和贮藏；轮作按植物科属、病原宿主与根系类型选择。例如冷季禾谷与适合当地的豆科轮作可分散农时与病害压力。比较同等面积、投入和含水基准的多年产量，不把假设轮作收益当实测。",
+          "Schedule preparation, planting, thinning, management, harvest and storage around local frost and planting dates. Select rotation by plant family, pathogen host and roots; a cool-season cereal and locally adapted legume can spread work and disease pressure. Compare multiyear yields on equal area, inputs and moisture basis."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k10_d6"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "单作",
+                  "Monoculture"
+                ],
+                [
+                  "工序集中；专性病害风险",
+                  "Concentrated work; host-specific disease"
+                ]
+              ],
+              [
+                [
+                  "轮作",
+                  "Rotation"
+                ],
+                [
+                  "农时分散；需多种种源",
+                  "Staggered work; multiple seed sources"
+                ]
+              ],
+              [
+                [
+                  "间作",
+                  "Intercropping"
+                ],
+                [
+                  "冠层利用与竞争并存",
+                  "Canopy use and competition"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K10-05",
@@ -444,8 +739,87 @@ export const agricultureKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "根区水量与排水设计",
+          "Root-zone budget and drainage"
+        ],
+        "text": [
+          "FAO 用作物蒸散减有效降雨估算灌溉净需求，水层1 mm覆盖1 ha为10 m³。实际还需计土壤储水变化、灌溉损失和盐分淋洗。重力沟渠需可控坡降；滴灌需水源、过滤、调压及末端冲洗。地下水位过高可引起盐分向上累积，不能只增供水。",
+          "FAO estimates net irrigation from crop evapotranspiration less effective rainfall; 1 mm over 1 ha is 10 m³. Account for storage change, losses and leaching. Gravity channels require controlled grade; drip requires filtration, pressure control and flushing. A shallow water table can drive salt accumulation."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k10_d1",
+          "k10_d11"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "沟渠",
+                  "Channel"
+                ],
+                [
+                  "重力、田面坡降、排水",
+                  "Gravity, grade, drainage"
+                ]
+              ],
+              [
+                [
+                  "滴灌",
+                  "Drip"
+                ],
+                [
+                  "过滤、压力、堵塞检查",
+                  "Filter, pressure, clogging check"
+                ]
+              ],
+              [
+                [
+                  "喷灌",
+                  "Sprinkler"
+                ],
+                [
+                  "泵与喷头；风影响均匀性",
+                  "Pump/nozzles; wind affects uniformity"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k10-05-process.svg",
+            "alt": [
+              "根区水量与排水设计",
+              "Root-zone budget and drainage"
+            ],
+            "caption": [
+              "工序或功能关系概念图，非施工尺寸图",
+              "Conceptual process or functional diagram; not a construction drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K10-06",
@@ -526,8 +900,70 @@ export const agricultureKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "养分预算与污染约束",
+          "Nutrient budget and pollution constraints"
+        ],
+        "text": [
+          "USDA NRCS 以合适肥源、量、时机和位置管理养分。土壤测试与预期产量决定预算；粪肥按化验养分浓度和可利用比例计入，避免与矿物肥重复计算。区分元素P、K与肥料标签的P₂O₅、K₂O。堆肥成熟度、病原及重金属需要按用途验证。",
+          "USDA NRCS manages nutrient source, rate, timing and placement. Base budgets on soil tests and realistic yields; credit analyzed manure nutrients and availability without double-counting mineral fertilizer. Distinguish elemental P and K from label P₂O₅ and K₂O. Verify compost maturity, pathogens and contaminants for its intended use."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k10_d7"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "堆肥/粪肥",
+                  "Compost/manure"
+                ],
+                [
+                  "养分可变；检测及卫生",
+                  "Variable nutrients; tests and hygiene"
+                ]
+              ],
+              [
+                [
+                  "绿肥",
+                  "Green manure"
+                ],
+                [
+                  "覆盖与归还生物量",
+                  "Cover and biomass return"
+                ]
+              ],
+              [
+                [
+                  "矿物肥",
+                  "Mineral fertilizer"
+                ],
+                [
+                  "成分可计量；防流失",
+                  "Measurable nutrient content; prevent losses"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K10-07",
@@ -608,8 +1044,70 @@ export const agricultureKnowledge = [
           "k10_ipm"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "田间监测与防治阈值",
+          "Scouting and decision thresholds"
+        ],
+        "text": [
+          "沿固定采样路线记录病株数、受害部位、虫体或病斑图像和生育阶段。缺素、干旱和病原症状可能相似，必要时送检。FAO IPM以预防、监测和适用经济阈值作为选择防治的依据；阈值按作物、害虫和当地经济条件变化，不能设为通用虫数。",
+          "Use consistent scouting routes; record affected plants, organs, pest/lesion images and growth stage. Deficiency, drought and infection can resemble one another; obtain diagnosis when needed. FAO IPM uses prevention, monitoring and applicable economic thresholds; no universal insect count applies."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k10_d8"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "咀嚼伤",
+                  "Chewing injury"
+                ],
+                [
+                  "查虫体、取食迹象",
+                  "Check organism and feeding signs"
+                ]
+              ],
+              [
+                [
+                  "斑点/萎蔫",
+                  "Spots/wilt"
+                ],
+                [
+                  "查分布、根系、病原检验",
+                  "Distribution, roots, diagnosis"
+                ]
+              ],
+              [
+                [
+                  "杂草",
+                  "Weeds"
+                ],
+                [
+                  "鉴别种类及竞争阶段",
+                  "Species and competition stage"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K10-08",
@@ -689,8 +1187,77 @@ export const agricultureKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "收获损失与稻米指标",
+          "Harvest loss and rice metric"
+        ],
+        "text": [
+          "分开记录割前落粒、割后漏收、脱粒未脱净、风选损失及储存损失，统一含水基准。IRRI整精米率实验室测定要求样品含水率12%–14%，这是该试验适宜范围，并非所有粮食的长期贮藏标准。先验证干燥均匀与发芽或加工质量。",
+          "Record preharvest shattering, uncollected crop, unthreshed grain, cleaning and storage losses separately on a common moisture basis. IRRI's head-rice-yield test specifies 12–14% sample moisture; this is a test range, not a universal storage limit. Verify uniform drying and seed or milling quality."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k10_d9",
+          "k10_mech"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "手割+脱粒",
+                  "Manual cut + thresh"
+                ],
+                [
+                  "劳动多，可小批分选",
+                  "Labor intensive; small batches"
+                ]
+              ],
+              [
+                [
+                  "联合收获",
+                  "Combine"
+                ],
+                [
+                  "割台、脱粒、清选；需维护",
+                  "Header, threshing, cleaning; maintenance"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k10-08-process.svg",
+            "alt": [
+              "收获损失与稻米指标",
+              "Harvest loss and rice metric"
+            ],
+            "caption": [
+              "工序或功能关系概念图，非施工尺寸图",
+              "Conceptual process or functional diagram; not a construction drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K10-09",
@@ -773,8 +1340,86 @@ export const agricultureKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "设施与有效作业率",
+          "Facilities and effective field capacity"
+        ],
+        "text": [
+          "田间理论作业率=幅宽m×速度km/h÷10，乘田间效率得到有效ha/h。假设2 m幅宽、5 km/h、70%效率，得0.7 ha/h；5 ha需约7.14有效小时。温室另需覆盖层、骨架、通风及水源，机械路线需能源、护罩与检修能力。",
+          "Theoretical field capacity equals width in m times speed in km/h divided by 10; multiply by field efficiency. An illustrative 2 m, 5 km/h, 70% gives 0.7 ha/h; 5 ha requires about 7.14 effective hours. Greenhouses need structure, cover, ventilation and water; machines require power, guards and servicing."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k10_d10"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "人力/畜力",
+                  "Human/animal"
+                ],
+                [
+                  "小地块适配，劳动或饲养",
+                  "Small fields; labor or feed"
+                ]
+              ],
+              [
+                [
+                  "机械",
+                  "Machines"
+                ],
+                [
+                  "作业幅宽、油料和备件",
+                  "Width, fuel and parts"
+                ]
+              ],
+              [
+                [
+                  "温室",
+                  "Greenhouse"
+                ],
+                [
+                  "结构、光热水与通风",
+                  "Structure, light, heat, water, ventilation"
+                ]
+              ]
+            ]
+          },
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/k10-09-process.svg",
+            "alt": [
+              "设施与有效作业率",
+              "Facilities and effective field capacity"
+            ],
+            "caption": [
+              "工序或功能关系概念图，非施工尺寸图",
+              "Conceptual process or functional diagram; not a construction drawing"
+            ],
+            "credit": [
+              "项目原创，依据本节资料",
+              "Original project illustration, based on section references"
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K10-10",
@@ -857,7 +1502,61 @@ export const agricultureKnowledge = [
         ],
         "refs": [],
         "type": "calculation"
+      },
+      {
+        "title": [
+          "约束联合核算",
+          "Joint constraint accounting"
+        ],
+        "text": [
+          "分别核算可收获面积、农时有效作业能力、季节用水、肥料、仓容与可食产量。假设5 ha×2 t/ha=10 t，扣种子0.5 t、损失1 t得8.5 t；如需水净深200 mm则为10000 m³。所有值均为算例，实际地区气候、土壤与多年实测产量尚未入库。",
+          "Budget harvestable area, seasonal field capacity, water, nutrients, storage and edible output separately. Illustrative 5 ha × 2 t/ha = 10 t, minus 0.5 t seed and 1 t loss gives 8.5 t; 200 mm net water equals 10,000 m³. These are examples; local climate, soil and multiyear measured yields are not yet stored."
+        ],
+        "type": "knowledge",
+        "refs": [
+          "k10_d1",
+          "k10_d2",
+          "k10_d10"
+        ],
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线/对象",
+                "Route/object"
+              ],
+              [
+                "条件与检查",
+                "Conditions/checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "正常年",
+                  "Normal year"
+                ],
+                [
+                  "按当地实测中位产量",
+                  "Use local measured median"
+                ]
+              ],
+              [
+                [
+                  "低产年",
+                  "Low-yield year"
+                ],
+                [
+                  "校核食物储备和水源",
+                  "Check reserves and water"
+                ]
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "reviewed": "2026-12-03"
   }
 ];
