@@ -195,6 +195,134 @@ export const waterSources = {
   "k0201_usgs_surface": [
     "USGS · Freshwater (Lakes and Rivers) and the Water Cycle",
     "https://www.usgs.gov/water-science-school/science/freshwater-lakes-and-rivers-and-water-cycle"
+  ],
+  "k02d_spring": [
+    "USGS · Springs and the Water Cycle",
+    "https://www.usgs.gov/water-science-school/science/springs-and-water-cycle"
+  ],
+  "k02d_occurs": [
+    "USGS · How Ground Water Occurs",
+    "https://pubs.usgs.gov/gip/gw/how_c.html"
+  ],
+  "k02d_flow": [
+    "USGS · How Streamflow is Measured",
+    "https://www.usgs.gov/water-science-school/science/how-streamflow-measured"
+  ],
+  "k02d_locate": [
+    "USGS · How Do Hydrologists Locate Groundwater?",
+    "https://www.usgs.gov/water-science-school/science/how-do-hydrologists-locate-groundwater"
+  ],
+  "k02d_geo": [
+    "USGS · Borehole Geophysics",
+    "https://www.usgs.gov/centers/new-york-water-science-center/science/borehole-geophysics"
+  ],
+  "k02d_test": [
+    "USGS · Upper Klamath Basin groundwater hydrology, aquifer tests",
+    "https://pubs.usgs.gov/sir/2007/5050/section3.html"
+  ],
+  "k02d_wells": [
+    "EPA · Learn About Private Water Wells",
+    "https://www.epa.gov/privatewells/learn-about-private-water-wells"
+  ],
+  "k02d_uswell": [
+    "USGS · Groundwater Wells",
+    "https://www.usgs.gov/water-science-school/science/groundwater-wells"
+  ],
+  "k02d_drill": [
+    "USGS · Guidelines and Standard Procedures for Studies of Ground-Water Quality, WRIR 96-4233, well installation",
+    "https://pubs.usgs.gov/wri/wri964233/index.html"
+  ],
+  "k02d_rain": [
+    "CDC · Collecting Rainwater and Your Health",
+    "https://www.cdc.gov/drinking-water/about/collecting-rainwater-and-your-health-an-overview.html"
+  ],
+  "k02d_doerain": [
+    "DOE FEMP · Rainwater Harvesting Systems Technology Review, storage sizing",
+    "https://www.energy.gov/cmei/femp/rainwater-harvesting-systems-technology-review"
+  ],
+  "k02d_lift": [
+    "FAO · Water lifting devices, chapter 3",
+    "https://www.fao.org/4/ah810e/AH810E05.htm"
+  ],
+  "k02d_pump": [
+    "FAO · Water lifting devices, pump selection and Table 8",
+    "https://www.fao.org/4/ah810e/AH810E07.htm"
+  ],
+  "k02d_piston": [
+    "FAO · Water lifting devices, positive displacement devices",
+    "https://www.fao.org/4/ah810e/AH810E06.htm"
+  ],
+  "k02d_protect": [
+    "EPA · Protect Your Home's Water, testing frequency and risk factors",
+    "https://www.epa.gov/privatewells/protect-your-homes-water"
+  ],
+  "k02d_lab": [
+    "EPA · Certified laboratories for drinking water",
+    "https://www.epa.gov/dwlabcert/contact-information-certification-programs-and-certified-laboratories-drinking-water"
+  ],
+  "k02d_mcl": [
+    "EPA · National Primary Drinking Water Regulations, contaminant table",
+    "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+  ],
+  "k02d_who": [
+    "WHO · Guidelines for drinking-water quality, fourth edition with three addenda (2026)",
+    "https://www.who.int/publications/i/item/9789240121225"
+  ],
+  "k02d_filters": [
+    "CDC · About Choosing Home Water Filters",
+    "https://www.cdc.gov/drinking-water/prevention/about-choosing-home-water-filters.html"
+  ],
+  "k02d_treat": [
+    "CDC · How to Make Water Safe in an Emergency",
+    "https://www.cdc.gov/water-emergency/about/"
+  ],
+  "k02d_house": [
+    "CDC · Household Water Treatment",
+    "https://www.cdc.gov/global-water-sanitation-hygiene/about/about-household-water-treatment.html"
+  ],
+  "k02d_epa": [
+    "EPA · Overview of Drinking Water Treatment Technologies",
+    "https://www.epa.gov/sdwa/overview-drinking-water-treatment-technologies"
+  ],
+  "k02d_storage": [
+    "CDC · Safe Water Storage",
+    "https://www.cdc.gov/global-water-sanitation-hygiene/about/about-safe-water-storage.html"
+  ],
+  "k02d_reserve": [
+    "CDC · How to Create an Emergency Water Supply",
+    "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html"
+  ],
+  "k02d_desal": [
+    "DOE · Desalination Basics",
+    "https://www.energy.gov/cmei/ito/desalination-basics"
+  ],
+  "k02d_energy": [
+    "Applied Energy (2019) · A comprehensive review of energy consumption of seawater reverse osmosis desalination plants",
+    "https://www.sciencedirect.com/science/article/pii/S030626191931339X"
+  ],
+  "k02d_carlsbad": [
+    "San Diego Regional Water Quality Control Board · Carlsbad Desalination Plant",
+    "https://water.waterboards.ca.gov/sandiego/water_issues/programs/regulatory/carlsbad_desalination.html"
+  ],
+  "k02d_reuse": [
+    "EPA · Basic Information about Water Reuse",
+    "https://www.epa.gov/waterreuse/basic-information-about-water-reuse"
+  ],
+  "k02d_secondary": [
+    "EPA · Secondary Treatment Standards",
+    "https://www.epa.gov/npdes/secondary-treatment-standards"
+  ],
+  "k02d_micro": [
+    "EPA · Risk-Based Microbial Treatment Targets for Water Reuse",
+    "https://www.epa.gov/waterreuse/risk-based-microbial-treatment-targets-water-reuse"
+  ],
+  "k02d_potable": [
+    "EPA · Potable Water Reuse and Drinking Water",
+    "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+  ],
+  "k02d_industrial": [
+    "EPA · Industrial Wastewater Treatment Technology Database",
+    "https://watersgeo.epa.gov/iwtt/treatment-technologies"
   ]
 };
 export const waterKnowledge = [
@@ -858,7 +986,10 @@ export const waterKnowledge = [
       "K02-01",
       "K02-03",
       "K02-07",
-      "K02-08"
+      "K02-08",
+      "K01-01",
+      "K01-03",
+      "K02-09"
     ],
     "sections": [
       {
@@ -949,8 +1080,134 @@ export const waterKnowledge = [
           "treat"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "地形识别与泉型",
+          "Terrain recognition and spring types"
+        ],
+        "text": [
+          "在地形图上先确定分水岭、汇水沟、谷底及坡脚，再检查含水层与低渗层交界、裂隙、洼地。下降泉可出现在地表切入潜水面处；接触泉与地层渗透性差异有关；承压泉可沿裂隙向上出露。示意图只说明地质线索，不能凭地貌保证有泉。",
+          "Identify divides, drainage channels, valley floors and slope toes; examine permeability contacts, fractures and depressions. A depression spring can occur where the land intersects the water table; contact springs reflect permeability contrasts; artesian springs may discharge upward along fractures. The schematic shows clues, not guaranteed sources."
+        ],
+        "refs": [
+          "k02d_spring",
+          "k02d_occurs"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/water/spring-landscape.svg",
+            "alt": [
+              "河谷与两类泉的识别线索",
+              "Valley and spring clues"
+            ],
+            "caption": [
+              "河谷与两类泉的识别线索（概念示意，非比例工程图）",
+              "Valley and spring clues (conceptual, not to scale)"
+            ],
+            "credit": [
+              "本站原创示意，依据本节来源",
+              "Original schematic based on section references"
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "候选点",
+                "Candidate"
+              ],
+              [
+                "判读线索",
+                "Clue"
+              ],
+              [
+                "核验",
+                "Verification"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "谷底与坡脚",
+                  "Valley/toe"
+                ],
+                [
+                  "低洼、河流基流或持续渗出",
+                  "Low terrain, baseflow or persistent seepage"
+                ],
+                [
+                  "旱季复测、上游污染调查",
+                  "Dry-season repeat and upstream survey"
+                ]
+              ],
+              [
+                [
+                  "地层接触与裂隙",
+                  "Contact/fracture"
+                ],
+                [
+                  "沿地层边界出露或点状泉口",
+                  "Seepage along contact or point discharge"
+                ],
+                [
+                  "地层记录、稳定流量",
+                  "Geologic record and sustained discharge"
+                ]
+              ],
+              [
+                [
+                  "雨后暂时湿地",
+                  "Temporary wet spot"
+                ],
+                [
+                  "近期降水后积水",
+                  "Ponding after rainfall"
+                ],
+                [
+                  "无雨期复查，排除短时径流",
+                  "Revisit after dry weather"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "现场调查与流量记录",
+          "Field survey and discharge log"
+        ],
+        "text": [
+          "从安全位置记录坐标、日期、前期降水、泉口或河段照片、洪痕、上游污染和水位。对可安全接近的小泉，用同一容器重复计时，记录原始体积和时间；河道流量由专业人员采用分段断面法，不能以表面漂浮物速度直接替代断面平均速度。分别在丰、枯水期复核；一次测得的流量不是可持续取水许可。",
+          "From safe locations log coordinates, date, antecedent rainfall, spring or stream photographs, flood marks, upstream pollution and stage. At safely accessible small outlets, repeat timed-volume measurements with the same vessel; professionals use sectional velocity-area gauging for rivers rather than substituting surface-float speed for mean sectional velocity. Repeat in wet and dry seasons; a measurement does not grant a sustainable abstraction allowance."
+        ],
+        "refs": [
+          "k02d_flow",
+          "k02d_spring"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "Q = V/t;  Qriver = Σ(Ai × vi)",
+            "caption": [
+              "假设三次6 L装满时间为30、32、28 s，平均流量约0.201 L/s；若恒定，相当于约17.33 m³/日通过量。",
+              "Illustrative: 6 L in 30, 32 and 28 s yields mean ≈0.201 L/s, or ≈17.33 m³/day if constant; not allowable abstraction."
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "aliases": [
+      "泉口",
+      "河谷寻水",
+      "spring survey",
+      "stream gauging"
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K02-03",
@@ -992,7 +1249,9 @@ export const waterKnowledge = [
       "K02-02",
       "K02-05",
       "K02-06",
-      "K02-08"
+      "K02-08",
+      "K01-05",
+      "K02-07"
     ],
     "sections": [
       {
@@ -1081,8 +1340,203 @@ export const waterKnowledge = [
           "protect"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "从地层到勘查方法",
+          "From geology to exploration method"
+        ],
+        "text": [
+          "先查已有井的深度、水位、出水与水质记录，再以地质图、露头和地形建立含水层假说。砂砾层常有较好的孔隙连通性，致密岩石可能依靠裂隙供水；承压层不一定自流。电阻率等物探读数同时受盐分、孔隙和黏土影响，必须通过井柱状图、试抽和水样验证。",
+          "Start with existing well depths, levels, yields and quality records; use geology, outcrops and topography to form an aquifer hypothesis. Sand and gravel may have connected pores, dense rock may rely on fractures; confined water does not necessarily flow at the surface. Resistivity is affected by salinity, porosity and clay, so confirm with well logs, pumping and samples."
+        ],
+        "refs": [
+          "k02d_locate",
+          "k02d_occurs",
+          "k02d_geo"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/water/aquifer-section.svg",
+            "alt": [
+              "潜水层与承压含水层",
+              "Unconfined and confined aquifers"
+            ],
+            "caption": [
+              "潜水层与承压含水层（概念示意，非比例工程图）",
+              "Unconfined and confined aquifers (conceptual, not to scale)"
+            ],
+            "credit": [
+              "本站原创示意，依据本节来源",
+              "Original schematic based on section references"
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "方法",
+                "Method"
+              ],
+              [
+                "能回答",
+                "Answers"
+              ],
+              [
+                "不能单独确定",
+                "Cannot establish alone"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "地形、已有井",
+                  "Terrain and existing wells"
+                ],
+                [
+                  "候选位置、历史水位",
+                  "Candidate sites, historic levels"
+                ],
+                [
+                  "新井长期出水",
+                  "Long-term new-well yield"
+                ]
+              ],
+              [
+                [
+                  "电法/井中物探",
+                  "Electrical/borehole logs"
+                ],
+                [
+                  "地层或电性异常",
+                  "Layers/electrical anomalies"
+                ],
+                [
+                  "淡水与黏土的唯一解释",
+                  "Unique freshwater versus clay interpretation"
+                ]
+              ],
+              [
+                [
+                  "试孔及试抽",
+                  "Test bore and pump test"
+                ],
+                [
+                  "实际岩层、水位响应",
+                  "Actual lithology and drawdown"
+                ],
+                [
+                  "未来所有气候情景",
+                  "All future climate scenarios"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "试抽记录与判读",
+          "Pumping-test log and interpretation"
+        ],
+        "text": [
+          "以下数据为教学假设：静水位埋深4 m、恒定抽水0.6 L/s，抽水后10、30、60 min的埋深为5.2、6.1、7.0 m；停泵后30 min恢复至4.6 m。降深继续增大说明尚不能认定稳定，需专业延长测试并评估邻井与补给。比出水量受试验时刻和抽水量影响，不可作为永恒常数。",
+          "Illustrative data: static depth 4 m; pump at 0.6 L/s; depths at 10, 30 and 60 min are 5.2, 6.1 and 7.0 m; depth 30 min after stopping is 4.6 m. Continuing drawdown does not establish equilibrium; professionals should evaluate extended testing, nearby wells and recharge. Specific capacity depends on test time and rate."
+        ],
+        "refs": [
+          "k02d_test",
+          "k02d_uswell"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "抽水阶段",
+                "Stage"
+              ],
+              [
+                "时间 min",
+                "Time min"
+              ],
+              [
+                "水位埋深 m",
+                "Depth m"
+              ],
+              [
+                "降深 m",
+                "Drawdown m"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "静态",
+                  "Static"
+                ],
+                "0",
+                "4.0",
+                "0"
+              ],
+              [
+                [
+                  "抽水",
+                  "Pumping"
+                ],
+                "10",
+                "5.2",
+                "1.2"
+              ],
+              [
+                [
+                  "抽水",
+                  "Pumping"
+                ],
+                "30",
+                "6.1",
+                "2.1"
+              ],
+              [
+                [
+                  "抽水",
+                  "Pumping"
+                ],
+                "60",
+                "7.0",
+                "3.0"
+              ],
+              [
+                [
+                  "停泵恢复",
+                  "Recovery"
+                ],
+                "30",
+                "4.6",
+                "0.6"
+              ]
+            ]
+          },
+          {
+            "type": "formula",
+            "value": "s = hd − hs;  SC = Q/s = 0.6/3 = 0.2 L/(s·m)",
+            "caption": [
+              "埋深向下为正；试抽记录与水质、邻井响应一起保存。",
+              "Depth positive downward; retain pumping records with quality and neighboring-well response."
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "aliases": [
+      "含水层",
+      "抽水试验",
+      "aquifer test",
+      "specific capacity"
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K02-04",
@@ -1125,7 +1579,8 @@ export const waterKnowledge = [
       "K02-01",
       "K02-08",
       "K02-09",
-      "K02-10"
+      "K02-10",
+      "K14-09"
     ],
     "sections": [
       {
@@ -1211,8 +1666,175 @@ export const waterKnowledge = [
           "storage"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "设施与材料选择",
+          "Components and materials"
+        ],
+        "text": [
+          "典型屋面系统的污染控制从承雨面开始：拦截杂物、初期弃流、封闭储罐、防虫溢流及可清洁取水口。按用途选择接触材料，非饮用系统与饮用系统隔离。聚乙烯罐轻便但需防日晒损伤；混凝土池容量可大但需防渗及专业结构设计；陶罐适合小量，需确认釉料安全。不得将已盛装有毒物质的容器用于饮水。",
+          "Roof systems control contamination from the catchment onward: debris screening, first flush, covered storage, insect-protected overflow and cleanable outlet. Match contact materials to use and isolate nonpotable systems. Polyethylene tanks are light but require UV protection appropriate to material; concrete can scale but requires waterproofing and structural design; ceramic jars suit small volumes if food-contact surfaces are safe. Never repurpose toxic-chemical containers for drinking water."
+        ],
+        "refs": [
+          "k02d_rain",
+          "k02d_doerain",
+          "k02d_storage"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/water/rain-catchment.svg",
+            "alt": [
+              "屋面集水与储罐剖面",
+              "Roof catchment and cistern"
+            ],
+            "caption": [
+              "屋面集水与储罐剖面（概念示意，非比例工程图）",
+              "Roof catchment and cistern (conceptual, not to scale)"
+            ],
+            "credit": [
+              "本站原创示意，依据本节来源",
+              "Original schematic based on section references"
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "储存路线",
+                "Storage"
+              ],
+              [
+                "优势",
+                "Advantages"
+              ],
+              [
+                "限制",
+                "Constraints"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "陶罐",
+                  "Ceramic jar"
+                ],
+                [
+                  "低技术、小批量",
+                  "Low-tech, small batch"
+                ],
+                [
+                  "破损、渗漏、釉料",
+                  "Breakage, seepage, glaze"
+                ]
+              ],
+              [
+                [
+                  "合格塑料罐",
+                  "Suitable plastic"
+                ],
+                [
+                  "轻、易标准化",
+                  "Light, standardized"
+                ],
+                [
+                  "日晒、老化、清洁",
+                  "UV, aging, cleaning"
+                ]
+              ],
+              [
+                [
+                  "混凝土池",
+                  "Concrete cistern"
+                ],
+                [
+                  "较大容量",
+                  "Larger capacity"
+                ],
+                [
+                  "结构、防渗、维修",
+                  "Structure, waterproofing, maintenance"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "逐月收支与缺水计算",
+          "Monthly water balance and shortage"
+        ],
+        "text": [
+          "假设屋面80 m²，综合收集系数0.8（包含通常损失，不另扣同一损失），三个月降水100、20、0 mm，需求每月4 m³、罐容量6 m³、初始库存0。按月汇总，第一月入6.4、用4、余2.4；第二月入1.28、缺0.32、余0；第三月缺4。月汇总会掩盖月内溢流或短缺，工程应用需逐日降雨和需求序列。",
+          "Assume an 80 m² roof, collection coefficient 0.8 (ordinary collection losses included once), monthly rain 100, 20 and 0 mm, demand 4 m³/month, capacity 6 m³ and empty initial storage. Month one collects 6.4, delivers 4, retains 2.4; month two collects 1.28, shortage 0.32, ends empty; month three shortage 4. Monthly aggregation hides intramonth overflow or shortages; engineering needs daily sequences."
+        ],
+        "refs": [
+          "k02d_doerain"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "I = P × A × C / 1000\nS′ = min(Ctank, max(0, S + I − D))",
+            "caption": [
+              "I、S、D、Ctank 为m³；P为mm，A为m²；此式为期内合并收支。",
+              "I, S, D and Ctank in m³; P in mm and A in m²; aggregated within-period balance."
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "月份",
+                "Month"
+              ],
+              [
+                "入流 m³",
+                "Inflow"
+              ],
+              [
+                "期末 m³",
+                "Closing"
+              ],
+              [
+                "缺水 m³",
+                "Shortage"
+              ]
+            ],
+            "rows": [
+              [
+                "1",
+                "6.40",
+                "2.40",
+                "0"
+              ],
+              [
+                "2",
+                "1.28",
+                "0",
+                "0.32"
+              ],
+              [
+                "3",
+                "0",
+                "0",
+                "4"
+              ]
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "aliases": [
+      "雨水收集",
+      "水窖",
+      "cistern",
+      "first flush"
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K02-05",
@@ -1255,7 +1877,9 @@ export const waterKnowledge = [
       "K02-03",
       "K02-06",
       "K02-07",
-      "K02-08"
+      "K02-08",
+      "K02-02",
+      "K14-01"
     ],
     "sections": [
       {
@@ -1347,8 +1971,125 @@ export const waterKnowledge = [
           "protect"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "井型、范围与结构",
+          "Well types, ranges and structure"
+        ],
+        "text": [
+          "EPA 私人井资料列出的美国常见挖井约10–30 ft（3.0–9.1 m）、打入式井约30–50 ft（9.1–15.2 m），仅为该资料中的典型范围，不是施工深度要求。两者均较易受近地表污染。挖井利用较大井径和储水空间，井点依靠可穿透的砂砾及滤管。任何开挖及支护设计均须依据地质、涌水和专业安全要求；图仅示意结构。",
+          "EPA's US private-well overview gives typical dug wells of 10–30 ft (3.0–9.1 m) and driven wells of 30–50 ft (9.1–15.2 m), not prescribed construction depths. Both are susceptible to near-surface pollution. A dug well uses a larger opening and storage; a driven point relies on penetrable sand/gravel and a screen. Excavation and support require geologic, inflow and professional safety design; the illustration is conceptual."
+        ],
+        "refs": [
+          "k02d_wells",
+          "k02d_uswell"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/water/shallow-well.svg",
+            "alt": [
+              "挖井与打入式井点（原理）",
+              "Dug well and driven wellpoint (principle)"
+            ],
+            "caption": [
+              "挖井与打入式井点（原理）（概念示意，非比例工程图）",
+              "Dug well and driven wellpoint (principle) (conceptual, not to scale)"
+            ],
+            "credit": [
+              "本站原创示意，依据本节来源",
+              "Original schematic based on section references"
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "井型",
+                "Type"
+              ],
+              [
+                "适用地层",
+                "Formation"
+              ],
+              [
+                "主要限制",
+                "Main limitation"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "大直径挖井",
+                  "Dug"
+                ],
+                [
+                  "浅层含水且工程可稳定支护",
+                  "Shallow aquifer with engineered support"
+                ],
+                [
+                  "坍塌、污染、旱季下降",
+                  "Collapse, contamination, drought"
+                ]
+              ],
+              [
+                [
+                  "打入式井点",
+                  "Driven"
+                ],
+                [
+                  "适宜砂砾层",
+                  "Suitable sand/gravel"
+                ],
+                [
+                  "硬岩、块石、滤管堵塞",
+                  "Rock, boulders, clogging"
+                ]
+              ],
+              [
+                [
+                  "钻井",
+                  "Drilled"
+                ],
+                [
+                  "由钻法适配地层",
+                  "Formation-specific drilling"
+                ],
+                [
+                  "设备、维护及成井质量",
+                  "Equipment, maintenance, completion quality"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "验收项目和替代判断",
+          "Acceptance and alternative decision"
+        ],
+        "text": [
+          "先检查井口是否高于可能积水的区域、有无完整封盖及排水坡向；由专业人员核对套管/衬砌和封隔、滤水段地层匹配、试抽恢复曲线及水样。若旱季无法满足需求、污染无法控制或支护失效，不继续使用该井作为唯一水源。具备高差的可靠泉、合规钻井或雨水储备是候选替代。",
+          "Check whether the wellhead avoids ponding, has an intact cover and drains away; professionals verify casing/lining, sanitary seal, screen placement, recovery curves and samples. If dry-season demand is unmet, pollution cannot be controlled or structural support fails, do not rely on the well as sole supply. A reliable elevated spring, properly drilled well or rainwater reserve may be alternatives."
+        ],
+        "refs": [
+          "k02d_wells",
+          "k02d_protect",
+          "k02d_test"
+        ],
+        "type": "knowledge"
       }
-    ]
+    ],
+    "aliases": [
+      "浅井",
+      "井点",
+      "dug well",
+      "driven wellpoint"
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K02-06",
@@ -1392,7 +2133,9 @@ export const waterKnowledge = [
       "K02-03",
       "K02-05",
       "K02-07",
-      "K02-08"
+      "K02-08",
+      "K19-05",
+      "K02-09"
     ],
     "sections": [
       {
@@ -1484,8 +2227,149 @@ export const waterKnowledge = [
           "protect"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "钻进设备和适用地层",
+          "Drilling equipment and formation"
+        ],
+        "text": [
+          "回转钻机以钻杆、动力头和钻头旋转破碎地层，并通过液体或空气循环携出岩屑；冲击钻通过反复机械冲击破岩并清除岩屑；螺旋钻具适合部分松散地层。不同钻进液会影响样品及井壁稳定性。完井设计依据地层而非统一尺寸，专业人员应记录钻进方法、地层、水位和使用材料。",
+          "Rotary rigs use drill string, drive and bit to cut formations, with fluid or air to carry cuttings. Percussion rigs fracture material by repeated impacts and clear cuttings; augers suit some unconsolidated formations. Drilling fluids can affect samples and bore stability. Completion depends on geology, not one dimension; professionals log method, strata, water levels and materials."
+        ],
+        "refs": [
+          "k02d_drill",
+          "k02d_uswell"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/water/drilled-well.svg",
+            "alt": [
+              "回转钻机及完井结构（分列）",
+              "Rotary rig and completed well"
+            ],
+            "caption": [
+              "回转钻机及完井结构（分列）（概念示意，非比例工程图）",
+              "Rotary rig and completed well (conceptual, not to scale)"
+            ],
+            "credit": [
+              "本站原创示意，依据本节来源",
+              "Original schematic based on section references"
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "钻法",
+                "Method"
+              ],
+              [
+                "设备依赖",
+                "Equipment"
+              ],
+              [
+                "关键适配",
+                "Key compatibility"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "冲击",
+                  "Percussion"
+                ],
+                [
+                  "提升冲击钻具及排屑",
+                  "Lifting/impact tools and clearing"
+                ],
+                [
+                  "地层破碎性与支护",
+                  "Breakability and support"
+                ]
+              ],
+              [
+                [
+                  "回转液体循环",
+                  "Fluid rotary"
+                ],
+                [
+                  "动力、钻头、循环系统",
+                  "Drive, bit, circulation"
+                ],
+                [
+                  "井壁稳定、钻进液影响",
+                  "Stability, fluid effects"
+                ]
+              ],
+              [
+                [
+                  "回转空气/气动",
+                  "Air rotary"
+                ],
+                [
+                  "压缩空气及专业钻具",
+                  "Compressed air and tooling"
+                ],
+                [
+                  "岩层、涌水与井控",
+                  "Rock, inflow and bore control"
+                ]
+              ],
+              [
+                [
+                  "螺旋钻",
+                  "Auger"
+                ],
+                [
+                  "螺旋钻具及驱动",
+                  "Auger and drive"
+                ],
+                [
+                  "松散层及深度限制",
+                  "Unconsolidated layers, depth limits"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "完井记录与能耗评估",
+          "Completion records and energy assessment"
+        ],
+        "text": [
+          "完井须核对地层柱状图、套管、封隔、滤管/开放孔段、井口防污染、清井、试抽及水质。泵按总扬程而非井深选型；假设泵送20 m³/日、总扬程35 m、总效率0.55，则日耗电约3.47 kWh，不计备用和控制设备。实际选泵需曲线、动态水位及管损。",
+          "Check lithology log, casing, seals, screen/open-hole interval, protected head, development, pumping test and quality. Select pumps by total head, not bore depth. Illustrative 20 m³/day at 35 m total head and 0.55 efficiency consumes about 3.47 kWh/day, excluding standby and controls. Actual selection needs curves, dynamic level and pipe losses."
+        ],
+        "refs": [
+          "k02d_drill",
+          "k02d_wells",
+          "k02d_pump"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "E = ρgVH/(η × 3.6×10⁶) = 3.47 kWh/day",
+            "caption": [
+              "假设水密度1000 kg/m³，g=9.81 m/s²。",
+              "Assumed water density 1000 kg/m³, g=9.81 m/s²."
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "aliases": [
+      "钻井设备",
+      "滤管",
+      "rotary drilling",
+      "well completion"
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K02-07",
@@ -1533,7 +2417,10 @@ export const waterKnowledge = [
       "K02-02",
       "K02-05",
       "K02-06",
-      "K02-10"
+      "K02-10",
+      "K07-06",
+      "K08-08",
+      "K19-05"
     ],
     "sections": [
       {
@@ -1636,8 +2523,163 @@ export const waterKnowledge = [
           "pump"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "低技术提水与泵型比较",
+          "Low-tech lifting and pump selection"
+        ],
+        "text": [
+          "桔槔通过配重平衡部分负载，斗轮或链斗在循环运动中将水提升并排入槽，螺旋提水利用旋转腔体沿轴向搬运。FAO 水力设备专著第3章与第7章比较了这些路线及泵型。实际扬程、流量和效率须由具体设备曲线或测量获得，不能把历史设备范围当固定能力。",
+          "A counterpoise balances part of a load; bucket wheels and chains lift water cyclically into a trough; screws move water along their rotating axis. FAO's lifting-device manual chapters 3 and 7 compare these routes and pumps. Actual head, flow and efficiency need equipment curves or measurement, not fixed historical ratings."
+        ],
+        "refs": [
+          "k02d_lift",
+          "k02d_pump",
+          "k02d_piston"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/water/water-lifting.svg",
+            "alt": [
+              "桔槔与连续斗轮（原理）",
+              "Counterpoise lift and bucket wheel"
+            ],
+            "caption": [
+              "桔槔与连续斗轮（原理）（概念示意，非比例工程图）",
+              "Counterpoise lift and bucket wheel (conceptual, not to scale)"
+            ],
+            "credit": [
+              "本站原创示意，依据本节来源",
+              "Original schematic based on section references"
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线",
+                "Route"
+              ],
+              [
+                "前置能力",
+                "Prerequisites"
+              ],
+              [
+                "适用工况",
+                "Duty"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "重力引水",
+                  "Gravity"
+                ],
+                [
+                  "持续水头、管渠与防漏",
+                  "Available head, conduit, leak control"
+                ],
+                [
+                  "源高于用水点",
+                  "Source above delivery"
+                ]
+              ],
+              [
+                [
+                  "桔槔/辘轳",
+                  "Counterpoise/windlass"
+                ],
+                [
+                  "木工、绳索、可靠支架",
+                  "Woodwork, ropes, support"
+                ],
+                [
+                  "小流量间歇供水",
+                  "Small intermittent demand"
+                ]
+              ],
+              [
+                [
+                  "斗轮/螺旋",
+                  "Wheel/screw"
+                ],
+                [
+                  "轴承、传动、动力",
+                  "Bearings, transmission, drive"
+                ],
+                [
+                  "部分低扬程连续工况",
+                  "Some low-head continuous duties"
+                ]
+              ],
+              [
+                [
+                  "容积泵",
+                  "Positive displacement"
+                ],
+                [
+                  "阀、密封、驱动",
+                  "Valves, seals, drive"
+                ],
+                [
+                  "按设备适配流量与压力",
+                  "Match equipment flow/pressure"
+                ]
+              ],
+              [
+                [
+                  "离心/潜水泵",
+                  "Centrifugal/submersible"
+                ],
+                [
+                  "动力、叶轮/电机、管路",
+                  "Power, impeller/motor, pipes"
+                ],
+                [
+                  "匹配曲线及吸入条件",
+                  "Match curves and suction conditions"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "扬程组成与工作点",
+          "Head components and operating point"
+        ],
+        "text": [
+          "总扬程包含静高差、沿程及局部损失和末端压力要求（若需）。假设水面到出口高差8 m，沿程及局部损失3 m，要求末端表压约19.6 kPa（约2 m水柱），总扬程13 m。流量2 L/s、效率0.60时输入约425 W。实际离心泵工作点由泵曲线和系统曲线交点决定，不能只看最大扬程和最大流量。",
+          "Total head includes static lift, friction/local losses and terminal pressure where required. Illustrative 8 m elevation difference, 3 m losses and 19.6 kPa terminal gauge pressure (about 2 m water head) give 13 m total. At 2 L/s and 0.60 efficiency input is about 425 W. A centrifugal pump operates at the intersection of pump and system curves, not simultaneously at advertised maximum flow and head."
+        ],
+        "refs": [
+          "k02d_pump"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "H = Δz + hf + hp = 13 m\nP = ρgQH/η ≈ 425 W",
+            "caption": [
+              "假设ρ=1000 kg/m³，Q=0.002 m³/s，g=9.81 m/s²。",
+              "Assume ρ=1000 kg/m³, Q=0.002 m³/s and g=9.81 m/s²."
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "aliases": [
+      "桔槔",
+      "斗轮",
+      "扬程",
+      "shadoof",
+      "pump head"
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K02-08",
@@ -1682,7 +2724,9 @@ export const waterKnowledge = [
       "K02-01",
       "K02-03",
       "K02-09",
-      "K02-10"
+      "K02-10",
+      "K18-07",
+      "K22-02"
     ],
     "sections": [
       {
@@ -1772,8 +2816,147 @@ export const waterKnowledge = [
           "treat"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "检测矩阵与采样",
+          "Testing matrix and sampling"
+        ],
+        "text": [
+          "将源水、处理后水和使用端分别采样；先确定用途和污染假说，再向合格实验室确认容器、保存、运输、采样顺序及检出限。现场读数适合筛查变化，实验室结果用于指定污染物的判定。不得用普通TDS仪推断某一种污染物浓度。",
+          "Sample source, treated and point-of-use water separately. Define use and pollution hypotheses, then confirm containers, preservation, transport, order and reporting limits with a certified lab. Field readings screen changes; laboratory results assess specified contaminants. A generic TDS meter cannot infer individual contaminant concentrations."
+        ],
+        "refs": [
+          "k02d_protect",
+          "k02d_lab",
+          "k02d_who"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "指标",
+                "Indicator"
+              ],
+              [
+                "现场手段",
+                "Field"
+              ],
+              [
+                "确认手段",
+                "Confirmation"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "温度/pH/电导率",
+                  "Temperature/pH/EC"
+                ],
+                [
+                  "经校准仪表",
+                  "Calibrated meter"
+                ],
+                [
+                  "质量控制、标准方法复测",
+                  "Quality control, standard re-test"
+                ]
+              ],
+              [
+                [
+                  "浊度",
+                  "Turbidity"
+                ],
+                [
+                  "浊度计，非目测定量",
+                  "Turbidimeter, not visual quantitation"
+                ],
+                [
+                  "标准化测定及单位",
+                  "Standardized method and units"
+                ]
+              ],
+              [
+                [
+                  "微生物",
+                  "Microbiology"
+                ],
+                [
+                  "卫生调查和采样",
+                  "Sanitary survey and sample"
+                ],
+                [
+                  "合格实验室指示菌等",
+                  "Certified lab indicator organisms"
+                ]
+              ],
+              [
+                [
+                  "硝酸盐/砷/铅",
+                  "Nitrate/arsenic/lead"
+                ],
+                [
+                  "风险调查；筛查工具有局限",
+                  "Risk survey; screens limited"
+                ],
+                [
+                  "针对性化学分析",
+                  "Targeted chemical analysis"
+                ]
+              ],
+              [
+                [
+                  "有机污染",
+                  "Organic pollutants"
+                ],
+                [
+                  "污染源调查",
+                  "Source investigation"
+                ],
+                [
+                  "按目标物选择实验室分析",
+                  "Targeted laboratory assay"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "数值判读实例",
+          "Interpreting numerical results"
+        ],
+        "text": [
+          "美国EPA公共饮用水标准示例：砷最大污染物水平0.010 mg/L，硝酸盐以氮计10 mg/L；私人井可参考但须遵循当地卫生要求。若报告硝酸盐为NO₃⁻质量浓度，换算时乘14/62得到以氮计浓度；假设45 mg/L NO₃⁻≈10.16 mg/L as N。判读须确认化学形态、单位、检出限和适用标准；这两个项目合格也不能证明总体安全。",
+          "US EPA public drinking-water examples: arsenic MCL 0.010 mg/L and nitrate 10 mg/L as nitrogen. Private wells may use these for reference subject to local health advice. Convert nitrate ion mass to nitrate-N by multiplying 14/62; hypothetical 45 mg/L NO₃⁻ is about 10.16 mg/L as N. Confirm species, units, reporting limit and applicable standards; passing two parameters does not prove overall safety."
+        ],
+        "refs": [
+          "k02d_mcl",
+          "k02d_protect"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "NO₃-N ≈ NO₃⁻ × 14/62",
+            "caption": [
+              "示例为单位换算，不是现场检测结果。",
+              "Unit conversion illustration, not a field measurement."
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "aliases": [
+      "水样",
+      "水质报告",
+      "nitrate-N",
+      "sampling"
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K02-09",
@@ -1818,7 +3001,9 @@ export const waterKnowledge = [
     "related": [
       "K02-08",
       "K02-10",
-      "K02-11"
+      "K02-11",
+      "K02-01",
+      "K02-04"
     ],
     "sections": [
       {
@@ -1923,8 +3108,170 @@ export const waterKnowledge = [
           "standards"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "按污染物选择技术",
+          "Select technology by contaminant"
+        ],
+        "text": [
+          "过滤、消毒与溶解物去除是不同功能。CDC、EPA资料强调选择经过验证且针对目标污染物的设备。沉淀及粗滤适于颗粒预处理；慢砂依赖成熟滤层；活性炭吸附部分有机物但不保证杀菌；消毒针对病原而不脱盐；反渗透对多种溶解物有效但需适当膜及专业维护。所有路线均需防二次污染。",
+          "Filtration, disinfection and dissolved-contaminant removal serve different functions. CDC and EPA recommend validated equipment selected for target contaminants. Settling/coarse filtration pretreat particles; slow sand depends on a mature bed; carbon adsorbs some organics but does not guarantee disinfection; disinfection targets pathogens, not salinity; RO removes many dissolved contaminants subject to membrane selection and maintenance. Prevent recontamination throughout."
+        ],
+        "refs": [
+          "k02d_house",
+          "k02d_filters",
+          "k02d_epa",
+          "k02d_treat"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/water/treatment-train.svg",
+            "alt": [
+              "典型颗粒处理与消毒流程",
+              "Typical particle treatment and disinfection"
+            ],
+            "caption": [
+              "典型颗粒处理与消毒流程（概念示意，非比例工程图）",
+              "Typical particle treatment and disinfection (conceptual, not to scale)"
+            ],
+            "credit": [
+              "本站原创示意，依据本节来源",
+              "Original schematic based on section references"
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "处理",
+                "Treatment"
+              ],
+              [
+                "主要作用",
+                "Main function"
+              ],
+              [
+                "不能默认解决",
+                "Do not assume removal"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "沉淀/布滤",
+                  "Settling/cloth"
+                ],
+                [
+                  "部分悬浮颗粒",
+                  "Some particles"
+                ],
+                [
+                  "病原、溶解污染",
+                  "Pathogens, dissolved contaminants"
+                ]
+              ],
+              [
+                [
+                  "慢砂/陶瓷",
+                  "Slow sand/ceramic"
+                ],
+                [
+                  "颗粒与部分微生物",
+                  "Particles and some microbes"
+                ],
+                [
+                  "病毒、盐、全部化学物",
+                  "Viruses, salts, all chemicals"
+                ]
+              ],
+              [
+                [
+                  "煮沸",
+                  "Boiling"
+                ],
+                [
+                  "病原灭活",
+                  "Pathogen inactivation"
+                ],
+                [
+                  "化学污染、盐",
+                  "Chemicals, salts"
+                ]
+              ],
+              [
+                [
+                  "合规消毒/UV",
+                  "Validated disinfectant/UV"
+                ],
+                [
+                  "匹配条件的病原灭活",
+                  "Pathogen inactivation under validated conditions"
+                ],
+                [
+                  "溶解盐、所有耐受病原",
+                  "Salts, all resistant pathogens"
+                ]
+              ],
+              [
+                [
+                  "活性炭",
+                  "Activated carbon"
+                ],
+                [
+                  "部分有机物/味臭",
+                  "Some organics, taste/odor"
+                ],
+                [
+                  "通用杀菌、盐",
+                  "Universal disinfection, salts"
+                ]
+              ],
+              [
+                [
+                  "反渗透",
+                  "Reverse osmosis"
+                ],
+                [
+                  "经验证的盐及多种污染物去除",
+                  "Validated salt and contaminant removal"
+                ],
+                [
+                  "所有挥发物、再污染",
+                  "All volatiles, recontamination"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "设备验收与故障定位",
+          "Equipment acceptance and fault isolation"
+        ],
+        "text": [
+          "核对原水目标污染物、处理单元能力、滤器标称与认证范围、运行条件及处理后水质。慢砂滤层维护会影响生物处理性能；膜破损、旁通、活性炭饱和和消毒剂/UV失效可能导致出水质量下降。CDC应急煮沸指导不适用于疑似有害化学品污染水；此时应改用可靠来源。检验项目见 [[K02-08]]，安全储存见 [[K02-10]]。",
+          "Check target contaminants, treatment capacity, certified filter claims, operating conditions and product quality. Slow-sand maintenance affects biological performance; membrane damage, bypass, exhausted carbon and disinfection/UV failure can degrade water. CDC emergency boiling guidance does not apply to suspected toxic-chemical contamination: use a reliable alternative. See [[K02-08]] for testing and [[K02-10]] for storage."
+        ],
+        "refs": [
+          "k02d_treat",
+          "k02d_house",
+          "k02d_filters",
+          "k02d_who"
+        ],
+        "type": "knowledge"
       }
-    ]
+    ],
+    "aliases": [
+      "慢砂过滤",
+      "净水工艺",
+      "slow sand",
+      "water treatment"
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K02-10",
@@ -1970,7 +3317,9 @@ export const waterKnowledge = [
       "K02-04",
       "K02-07",
       "K02-08",
-      "K02-09"
+      "K02-09",
+      "K14-01",
+      "K02-01"
     ],
     "sections": [
       {
@@ -2058,8 +3407,120 @@ export const waterKnowledge = [
           "reserve"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "容器与配水结构",
+          "Container and distribution structure"
+        ],
+        "text": [
+          "饮水容器的盖、窄口或龙头用于减少手和器物接触；传统木桶依靠箍紧与接缝，陶罐可有渗透或釉料风险，须核查饮水接触适用性。地面/地埋池需防渗、卫生隔离、检修和结构设计；高位水箱利用水头，支撑体系须专业设计。CDC安全储水资料提供容器特征，不代表任意传统容器都符合饮水要求。",
+          "A lid, narrow neck or tap reduces hand and utensil contact with stored potable water. Wooden barrels rely on hoops and joints; ceramic jars may seep or have glaze-related risks, so verify drinking-water contact suitability. Surface/buried tanks require sealing, sanitary isolation, access and structural design; elevated tanks use head and need engineered supports. CDC safe-storage guidance describes container features, not blanket approval of traditional vessels."
+        ],
+        "refs": [
+          "k02d_storage",
+          "k02d_reserve",
+          "k02d_doerain"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/water/storage-distribution.svg",
+            "alt": [
+              "安全储水及重力配水",
+              "Safe storage and gravity distribution"
+            ],
+            "caption": [
+              "安全储水及重力配水（概念示意，非比例工程图）",
+              "Safe storage and gravity distribution (conceptual, not to scale)"
+            ],
+            "credit": [
+              "本站原创示意，依据本节来源",
+              "Original schematic based on section references"
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线",
+                "Type"
+              ],
+              [
+                "检查重点",
+                "Checks"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "陶器/木桶",
+                  "Ceramic/barrel"
+                ],
+                [
+                  "接缝、裂隙、材料卫生、可清洁",
+                  "Joints, cracks, contact safety, cleanability"
+                ]
+              ],
+              [
+                [
+                  "封闭水箱",
+                  "Covered tank"
+                ],
+                [
+                  "进出水口、溢流、防虫、漏损",
+                  "Inlets/outlets, overflow, insect protection, leakage"
+                ]
+              ],
+              [
+                [
+                  "高位储配",
+                  "Elevated distribution"
+                ],
+                [
+                  "结构、静压、管损及防回流",
+                  "Structure, static pressure, pipe loss, backflow prevention"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "储备与压力计算",
+          "Reserve and pressure calculations"
+        ],
+        "text": [
+          "假设100人应急需求20 L/人·日，3天不补水，则仅生活用水需6 m³可用库存；若仅80%容积可用，名义容量至少7.5 m³，未含生产用水和额外损失。静水面与龙头高差5 m时理论静表压约49 kPa，实际流动压力因管损下降。记录逐期溢流、缺水、漏损和末端水质。",
+          "Illustrative 100 people at 20 L/person/day for 3 days with no inflow require 6 m³ usable domestic storage; if only 80% of capacity is usable, nominal capacity is at least 7.5 m³, excluding productive use and other losses. A 5 m water-surface-to-tap elevation gives theoretical static gauge pressure about 49 kPa; flowing pressure is lower due to losses. Log overflow, shortages, leakage and point-of-use quality."
+        ],
+        "refs": [
+          "k02d_reserve",
+          "k02d_pump",
+          "k02d_storage"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "V = N × q × t / (1000 × fu) = 7.5 m³\np = ρgh ≈ 49.1 kPa",
+            "caption": [
+              "假设fu=0.8；压力计算为静水、不含管损。",
+              "Assumed usable fraction fu=0.8; pressure is static, excluding pipe loss."
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "aliases": [
+      "储水池",
+      "水箱",
+      "storage tank",
+      "gravity distribution"
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K02-11",
@@ -2107,7 +3568,9 @@ export const waterKnowledge = [
       "K02-01",
       "K02-08",
       "K02-09",
-      "K02-10"
+      "K02-10",
+      "K20-01",
+      "K15-07"
     ],
     "sections": [
       {
@@ -2195,8 +3658,135 @@ export const waterKnowledge = [
           "desal"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "蒸馏与反渗透的设施和能耗",
+          "Distillation and RO equipment and energy"
+        ],
+        "text": [
+          "热蒸馏需要热源、蒸发与冷凝换热器、耐蚀材料；反渗透需要预处理、压力泵、膜、浓水排放及产水后处理。2019年Applied Energy综述列举海水RO工艺比能耗2.5–4.0 kWh/m³的报道范围，非小型装置保证值，也不一定包含全部取水、后处理及配送。DOE指出热法通常耗能更高；比较时须区分热能和电能。",
+          "Thermal distillation needs heat, evaporation/condensation exchangers and corrosion-resistant materials; RO needs pretreatment, pressure pump, membrane, brine handling and product conditioning. A 2019 Applied Energy review reports 2.5–4.0 kWh/m³ for seawater RO process energy; not a small-system guarantee and not necessarily inclusive of intake, conditioning and distribution. DOE notes thermal methods generally use more energy; compare thermal and electrical inputs separately."
+        ],
+        "refs": [
+          "k02d_desal",
+          "k02d_energy"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/water/desalination-routes.svg",
+            "alt": [
+              "脱盐两条工艺路线",
+              "Two desalination routes"
+            ],
+            "caption": [
+              "脱盐两条工艺路线（概念示意，非比例工程图）",
+              "Two desalination routes (conceptual, not to scale)"
+            ],
+            "credit": [
+              "本站原创示意，依据本节来源",
+              "Original schematic based on section references"
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "路线",
+                "Route"
+              ],
+              [
+                "主要投入",
+                "Main input"
+              ],
+              [
+                "限制",
+                "Limitation"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "热蒸馏",
+                  "Thermal distillation"
+                ],
+                [
+                  "热源、换热设备",
+                  "Heat and exchangers"
+                ],
+                [
+                  "热损失、挥发物、结垢",
+                  "Heat loss, volatiles, scaling"
+                ]
+              ],
+              [
+                [
+                  "太阳蒸馏",
+                  "Solar still"
+                ],
+                [
+                  "日照、面积、冷凝面",
+                  "Sun, area, condensation surface"
+                ],
+                [
+                  "天气、单位面积产量",
+                  "Weather, areal yield"
+                ]
+              ],
+              [
+                [
+                  "海水RO",
+                  "SWRO"
+                ],
+                [
+                  "电力、膜、高压及预处理",
+                  "Electricity, membranes, pressure, pretreatment"
+                ],
+                [
+                  "污堵、备件、浓水",
+                  "Fouling, spares, brine"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "实厂参照与盐量收支",
+          "Plant reference and salt balance"
+        ],
+        "text": [
+          "加州水质监管机构公布Carlsbad海水反渗透厂平均产水50百万美制加仑/日（约189,000 m³/日），浓水盐度约为海水两倍。这是大型厂案例，不可套用于早期文明装置。若另假设100 m³进水、40%回收、进水35 kg/m³盐、产水盐0.2 kg/m³，则产水40 m³、浓水60 m³，浓水约58.2 kg/m³；取3.5 kWh/m³的假设工艺电耗，则产水用电140 kWh。实际浓水排放及产水安全由项目专业设计。",
+          "California's regional water regulator reports average Carlsbad SWRO drinking-water production of 50 million US gal/day (about 189,000 m³/day) and brine roughly twice ocean salinity. This large-plant case is not a primitive-device rating. For a separate illustration assume 100 m³ feed, 40% recovery, 35 kg/m³ feed salt and 0.2 kg/m³ product salt: 40 m³ product, 60 m³ brine at ≈58.2 kg/m³. At assumed 3.5 kWh/m³, product process electricity is 140 kWh. Actual brine and product quality require professional design."
+        ],
+        "refs": [
+          "k02d_carlsbad",
+          "k02d_energy",
+          "k02d_desal"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "Vp = rVf; Vb = Vf − Vp\nCb = (CfVf − CpVp)/Vb = 58.2 kg/m³\nE = 3.5 × 40 = 140 kWh",
+            "caption": [
+              "简化质量守恒，不含其他损失。",
+              "Simplified mass balance, excluding other losses."
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "aliases": [
+      "海水淡化",
+      "反渗透",
+      "desalination energy",
+      "brine"
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K02-12",
@@ -2243,7 +3833,9 @@ export const waterKnowledge = [
       "K02-08",
       "K02-09",
       "K02-10",
-      "K02-11"
+      "K02-11",
+      "K22-03",
+      "K25-12"
     ],
     "sections": [
       {
@@ -2331,7 +3923,120 @@ export const waterKnowledge = [
           "standards"
         ],
         "type": "knowledge"
+      },
+      {
+        "title": [
+          "处理单元、用途与质量目标",
+          "Units, uses and quality targets"
+        ],
+        "text": [
+          "生活污水先去除粗杂物及部分悬浮物，再用生物过程降低可生化有机负荷；二次沉淀分离生物固体。污泥另行处理。回用需按暴露途径和目标用途设计进一步去除病原、营养盐、溶解物及特定化学物；工业废水按源头分类，不默认可采用生活污水同一流程。EPA二级处理标准以BOD5、TSS及pH为重要指标，不等于饮用回用标准。",
+          "Municipal wastewater treatment removes coarse debris and some suspended solids, then biological processes reduce biodegradable organic load; secondary clarification separates biomass. Sludge is handled separately. Reuse requires additional treatment of pathogens, nutrients, dissolved and specific chemicals based on exposure and end use; segregate industrial sources rather than assuming the same municipal train. EPA secondary treatment standards address BOD5, TSS and pH, not potable reuse."
+        ],
+        "refs": [
+          "k02d_secondary",
+          "k02d_reuse",
+          "k02d_micro",
+          "k02d_industrial"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "diagram",
+            "src": "assets/knowledge/water/wastewater-train.svg",
+            "alt": [
+              "污水处理与回用的典型阶段",
+              "Typical wastewater and reuse stages"
+            ],
+            "caption": [
+              "污水处理与回用的典型阶段（概念示意，非比例工程图）",
+              "Typical wastewater and reuse stages (conceptual, not to scale)"
+            ],
+            "credit": [
+              "本站原创示意，依据本节来源",
+              "Original schematic based on section references"
+            ]
+          },
+          {
+            "type": "table",
+            "headers": [
+              [
+                "目标用途",
+                "End use"
+              ],
+              [
+                "主要约束",
+                "Key constraints"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "受控非饮用/工业",
+                  "Controlled nonpotable/industrial"
+                ],
+                [
+                  "接触风险、设备水质、交叉连接",
+                  "Exposure, process quality, cross-connections"
+                ]
+              ],
+              [
+                [
+                  "灌溉",
+                  "Irrigation"
+                ],
+                [
+                  "病原、盐度、作物及灌溉方式",
+                  "Pathogens, salinity, crop and irrigation method"
+                ]
+              ],
+              [
+                [
+                  "饮用回用",
+                  "Potable reuse"
+                ],
+                [
+                  "专业多屏障、连续验证、监管",
+                  "Engineered multiple barriers, continuous validation, regulation"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "污染负荷与去除率算例",
+          "Pollutant loading and removal example"
+        ],
+        "text": [
+          "BOD5是五日生化需氧量，TSS是总悬浮固体。假设流量100 m³/日、进水BOD5 250 mg/L、出水25 mg/L，且进出流量相同，则进水负荷25 kg/日、出水2.5 kg/日、去除率90%。这仅示范负荷计算，不表示出水达到当地排放或回用要求；其他污染物及微生物还需单独验证。",
+          "BOD5 is five-day biochemical oxygen demand and TSS is total suspended solids. Illustrative 100 m³/day, influent BOD5 250 mg/L, effluent 25 mg/L and equal flows yield 25 kg/day in, 2.5 kg/day out and 90% removal. This only demonstrates load calculation, not compliance with discharge or reuse requirements; verify other contaminants and microbes separately."
+        ],
+        "refs": [
+          "k02d_secondary",
+          "k02d_micro",
+          "k02d_potable"
+        ],
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "L (kg/d) = Q (m³/d) × C (mg/L) / 1000\nRemoval = (Lin − Lout)/Lin × 100% = 90%",
+            "caption": [
+              "假设进出流量相等；不等时分别计算负荷。",
+              "Assumed equal inlet/outlet flow; otherwise calculate loads separately."
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "aliases": [
+      "污水回用",
+      "污染负荷",
+      "BOD5",
+      "water reuse"
+    ],
+    "reviewed": "2026-12-03"
   }
 ];
