@@ -127,6 +127,74 @@ export const waterSources = {
   "waste": [
     "EPA · Orientation to Wastewater Treatment Operation",
     "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=9101K4BL.TXT"
+  ],
+  "k0201_usgs_distribution": [
+    "USGS · How Much Water is There on Earth? — global distribution table",
+    "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth"
+  ],
+  "k0201_who_emergency": [
+    "WHO · Humanitarian emergencies — water quantity and hygiene Q&A",
+    "https://www.who.int/teams/environment-climate-change-and-health/water-sanitation-and-health/environmental-health-in-emergencies/humanitarian-emergencies"
+  ],
+  "k0201_who_service": [
+    "WHO · Domestic water quantity, service level and health (2nd ed., 2020)",
+    "https://www.who.int/publications/i/item/9789240015241"
+  ],
+  "k0201_who_table": [
+    "WHO · Guidelines for drinking-water quality (2022), Table 5.1 — access and adequacy",
+    "https://www.ncbi.nlm.nih.gov/books/NBK579449/table/ch5.tab1/"
+  ],
+  "k0201_who_micro": [
+    "WHO · Guidelines for drinking-water quality (2022), Table 7.10 — microbial verification",
+    "https://www.ncbi.nlm.nih.gov/books/NBK579466/table/ch7.tab10/"
+  ],
+  "k0201_who_2026": [
+    "WHO · Guidelines for drinking-water quality, fourth edition with three addenda (17 June 2026)",
+    "https://www.who.int/publications/i/item/9789240121225"
+  ],
+  "k0201_fao_et": [
+    "FAO · Irrigation Water Management, Training Manual 3, chapter 4 — irrigation water needs",
+    "https://www.fao.org/4/s2022e/s2022e08.htm"
+  ],
+  "k0201_fao_aquastat": [
+    "FAO AQUASTAT · Irrigation water requirement — scope and methodology",
+    "https://www.fao.org/aquastat/en/data-analysis/irrig-water-use/irrig-water-requirement/"
+  ],
+  "k0201_fao_quality": [
+    "FAO · Ayers & Westcot, Water Quality for Agriculture (1985), Table 1",
+    "https://www.fao.org/4/T0234e/T0234E01.htm"
+  ],
+  "k0201_doe_cooling": [
+    "US DOE FEMP · Best Management Practice #10: Cooling Tower Management",
+    "https://www.energy.gov/cmei/femp/best-management-practice-10-cooling-tower-management"
+  ],
+  "k0201_usgs_2015": [
+    "USGS · Estimated use of water in the United States in 2015, Circular 1441 (2018)",
+    "https://pubs.usgs.gov/publication/cir1441"
+  ],
+  "k0201_usgs_domestic": [
+    "USGS · 2018 release on 2015 water use — domestic per-capita use",
+    "https://www.usgs.gov/news/national-news-release/water-use-across-united-states-declines-levels-not-seen-1970"
+  ],
+  "k0201_usgs_industry": [
+    "USGS · Industrial Water Use — 2015 self-supplied estimates",
+    "https://www.usgs.gov/mission-areas/water-resources/science/industrial-water-use?qt-science_center_objects=0"
+  ],
+  "k0201_cdc_rain": [
+    "CDC · Collecting Rainwater and Your Health (2024)",
+    "https://www.cdc.gov/drinking-water/about/collecting-rainwater-and-your-health-an-overview.html"
+  ],
+  "k0201_usgs_ground": [
+    "USGS · Groundwater Flow and the Water Cycle — freshwater storage",
+    "https://www.usgs.gov/water-science-school/science/groundwater-flow-and-water-cycle"
+  ],
+  "k0201_usgs_ice": [
+    "USGS · Ice, Snow, and Glaciers and the Water Cycle",
+    "https://www.usgs.gov/water-science-school/science/ice-snow-and-glaciers-and-water-cycle"
+  ],
+  "k0201_usgs_surface": [
+    "USGS · Freshwater (Lakes and Rivers) and the Water Cycle",
+    "https://www.usgs.gov/water-science-school/science/freshwater-lakes-and-rivers-and-water-cycle"
   ]
 };
 export const waterKnowledge = [
@@ -149,155 +217,606 @@ export const waterKnowledge = [
     "keywords": "水量 需求 水资源 freshwater demand",
     "flow": [
       [
-        "确定用途",
-        "Define use"
+        "分用途估算需求",
+        "Estimate demand by use"
       ],
       [
-        "估算需求",
-        "Estimate demand"
+        "设定水质目标",
+        "Set quality targets"
       ],
       [
-        "筛选水源",
-        "Screen sources"
+        "筛选枯季可靠水源",
+        "Screen dry-season sources"
       ],
       [
-        "评估可靠性",
-        "Assess reliability"
+        "比较取水和处理路线",
+        "Compare intake and treatment"
       ],
       [
-        "处理与输送",
-        "Treat and deliver"
+        "校核储量与备用路线",
+        "Check storage and backup"
       ]
     ],
     "related": [
       "K02-02",
       "K02-03",
+      "K02-04",
+      "K02-05",
+      "K02-06",
+      "K02-07",
       "K02-08",
-      "K02-10"
+      "K02-09",
+      "K02-10",
+      "K02-11",
+      "K02-12",
+      "K01-03",
+      "K10-05"
     ],
     "sections": [
       {
         "title": [
-          "资源概念",
-          "Resource concept"
+          "淡水储量与可用水量",
+          "Freshwater stocks and usable yield"
         ],
         "text": [
-          "淡水含盐量相对较低，但不等同于安全饮用水。USGS 全球水储量估计中，淡水约占全部水的2.5%，其中多数储存在冰雪和地下。储量不是可持续取水量。",
-          "Freshwater is relatively low in salts, not necessarily potable. USGS estimates that about 2.5% of Earth's water is fresh, mostly stored in ice and groundwater. Stored volume is not sustainable yield."
+          "淡水并不等于饮用水。USGS 全球储量估计约有 2.5% 为淡水；在淡水中约 68.7% 为冰盖和冰川，30.1% 为地下淡水，余下约 1.2% 为其他淡水形态。储量是存量而非每年可更新的供水能力；聚落应调查当地枯水期可取流量、地下水补给、生态保留水量、水质和取水工程条件。",
+          "Fresh water is not necessarily potable. In USGS global stock estimates about 2.5% of all water is fresh; roughly 68.7% of freshwater is in ice caps and glaciers, 30.1% in fresh groundwater and the remaining roughly 1.2% in other freshwater stores. Stocks do not measure annual renewable supply. Evaluate local dry-season yield, recharge, environmental flows, quality and abstraction infrastructure."
         ],
         "refs": [
-          "earth",
-          "cycle"
+          "k0201_usgs_distribution",
+          "k0201_usgs_ground",
+          "k0201_usgs_ice"
         ],
         "type": "knowledge"
       },
       {
         "title": [
-          "地表水",
-          "Surface water"
+          "生活用水：按服务等级设计",
+          "Domestic demand by service level"
         ],
         "text": [
-          "河流易于集中取水但随季节变化；湖泊具备蓄水能力但可能遭遇藻华和污染。需要取水、搬运或输配设施，按用途处理。",
-          "Rivers are accessible but seasonal; lakes store water but may experience blooms and pollution. Intake, conveyance and treatment must match end use."
+          "WHO 应急资料中的 15 L/人·日和约 20 L/人·日分别对应尽快恢复最低供水和基本个人及食品卫生需求；不是长期供水设计上限。常态需求随可达性、气候、活动、卫生设施变化。WHO 常态服务分级与应急参考不能相加。2015 年美国生活用水估计为 82 美制加仑/人·日（约 310 L/人·日），含公共供水送达居民及自备生活用水，是特定地区历史统计，不是推荐定额。",
+          "WHO emergency figures of 15 and approximately 20 L/person/day refer to rapid minimum provision and basic personal and food hygiene, respectively; neither caps long-term supply. Normal demand varies with access, climate, activity and sanitation. Do not add emergency figures to normal service categories. Estimated US domestic use in 2015 was 82 US gallons/person/day (about 310 L), combining residential deliveries and self-supplied domestic use; it is a historical regional estimate, not a design target."
         ],
         "refs": [
-          "surface"
+          "k0201_who_emergency",
+          "k0201_who_service",
+          "k0201_who_table",
+          "k0201_usgs_domestic"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "服务情景",
+                "Service context"
+              ],
+              [
+                "参考水量 L/人·日",
+                "Reference L/person/day"
+              ],
+              [
+                "100人每日（换算）",
+                "100 people/day (converted)"
+              ],
+              [
+                "解释",
+                "Interpretation"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "灾后应急",
+                  "Emergency"
+                ],
+                "15",
+                "1.5 m³",
+                [
+                  "尽快达到的最低供水",
+                  "Rapid minimum provision"
+                ]
+              ],
+              [
+                [
+                  "应急基本卫生",
+                  "Emergency basic hygiene"
+                ],
+                "≈20",
+                "≈2 m³",
+                [
+                  "仍可能需额外洗浴洗衣水",
+                  "Laundry/bathing may need more"
+                ]
+              ],
+              [
+                [
+                  "常态基本可达",
+                  "Basic access"
+                ],
+                "≈20",
+                "≈2 m³",
+                [
+                  "实际平均通常不超过20，卫生可能受限",
+                  "Average unlikely above 20; hygiene may suffer"
+                ]
+              ],
+              [
+                [
+                  "常态中等可达",
+                  "Intermediate access"
+                ],
+                "≈50",
+                "≈5 m³",
+                [
+                  "近距离或院内供水",
+                  "Nearby or on-plot supply"
+                ]
+              ],
+              [
+                [
+                  "常态最佳可达",
+                  "Optimal access"
+                ],
+                ">100",
+                ">10 m³",
+                [
+                  "户内多个供水点，可靠供应",
+                  "Reliable supply at multiple household taps"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "按用途设定水质，而非按来源保证安全",
+          "Specify quality by use, not by source"
+        ],
+        "text": [
+          "饮用、烹饪及相关食品接触水须符合适用卫生要求。WHO 2022 版表 7.10 的微生物核查指标要求供饮用水样中每 100 mL 不检出大肠埃希氏菌（E. coli）或适用替代指标；这不排除化学或其他病原风险。WHO 2026 版已发布，具体项目应核对当期适用标准。农业盐度和工业设备水质不得用饮用水一个指标替代。检测详见 [[K02-08]]，处理详见 [[K02-09]]。",
+          "Water used for drinking, cooking and relevant food contact must satisfy applicable health requirements. WHO 2022 Table 7.10 specifies non-detection of E. coli or the applicable surrogate in a 100 mL drinking-water sample; this does not exclude chemical or other pathogen risks. The 2026 WHO edition is published; projects must check applicable current standards. Agricultural salinity and industrial equipment quality cannot be assessed by one drinking-water indicator. See [[K02-08]] for testing and [[K02-09]] for treatment."
+        ],
+        "refs": [
+          "k0201_who_micro",
+          "k0201_who_2026",
+          "k0201_fao_quality",
+          "k0201_doe_cooling"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "用途",
+                "Use"
+              ],
+              [
+                "主要控制对象",
+                "Main controls"
+              ],
+              [
+                "判断依据",
+                "Assessment"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "饮用与烹饪",
+                  "Drinking and cooking"
+                ],
+                [
+                  "病原、化学物质及当地污染物",
+                  "Pathogens, chemicals and local contaminants"
+                ],
+                [
+                  "适用饮用水标准与检测",
+                  "Applicable drinking-water standards and testing"
+                ]
+              ],
+              [
+                [
+                  "灌溉",
+                  "Irrigation"
+                ],
+                [
+                  "盐度、钠吸附比、特定离子、暴露风险",
+                  "Salinity, SAR, specific ions, exposure risks"
+                ],
+                [
+                  "作物、土壤及灌溉方式",
+                  "Crop, soil and irrigation method"
+                ]
+              ],
+              [
+                [
+                  "工业冷却",
+                  "Industrial cooling"
+                ],
+                [
+                  "结垢、腐蚀、生物污垢",
+                  "Scale, corrosion, biofouling"
+                ],
+                [
+                  "设备水化学和运行条件",
+                  "Equipment chemistry and operating conditions"
+                ]
+              ],
+              [
+                [
+                  "锅炉及高纯工艺",
+                  "Boilers and high-purity processes"
+                ],
+                [
+                  "硬度、溶解盐、杂质等，按设备设限",
+                  "Hardness, dissolved salts and impurities as specified"
+                ],
+                [
+                  "设备制造商与工艺规范；无统一数值",
+                  "Manufacturer/process specification; no universal value"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "农业需水：从蒸散到取水量",
+          "Agricultural demand: evapotranspiration to abstraction"
+        ],
+        "text": [
+          "采用 FAO 的简化灌溉估算：作物蒸散需求减有效降雨，再按输配及田间效率换算水源取水。更完整的设计还应考虑土壤储水变化、淋洗需求和稻田额外用水等。作物蒸散可由参考蒸散和作物系数估算；系数需匹配作物与生育阶段。不能把灌溉需求直接等同于流域净消耗。",
+          "A simplified FAO irrigation estimate subtracts effective rainfall from crop evapotranspiration and accounts for conveyance and field efficiencies when estimating abstraction. Full design also considers changes in soil storage, leaching and additional paddy requirements. Crop evapotranspiration can be estimated from reference evapotranspiration and a crop coefficient appropriate to crop and growth stage. Irrigation withdrawal is not identical to net basin consumption."
+        ],
+        "refs": [
+          "k0201_fao_et",
+          "k0201_fao_aquastat"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "ETc = Kc × ETo\nIN = max(0, ETc − Pe)\nQ = 10 × A × IN / η",
+            "caption": [
+              "ETo、ETc、Pe、IN：mm/日；A：ha；η：综合供水效率（0至1，不含0）；Q：m³/日。1 mm·ha = 10 m³。简化式不含额外需水及土壤储水变化。",
+              "ETo, ETc, Pe and IN: mm/day; A: ha; η: combined delivery/application efficiency (0 < η ≤ 1); Q: m³/day. 1 mm·ha = 10 m³. Simplified equation excludes extra requirements and soil-storage changes."
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "农业水质：盐度筛查",
+          "Agricultural quality: salinity screening"
+        ],
+        "text": [
+          "FAO 1985 灌溉指南表 1 按灌溉水电导率 ECw（25°C，dS/m）划分盐度使用限制；下表仅用于盐度初筛，不能独立决定可用性。应同时检查钠吸附比 SAR 与 ECw 对入渗的联合影响、氯硼等特定离子、作物耐盐性、排水、气候及卫生风险。",
+          "FAO's 1985 irrigation guidance, Table 1, classifies salinity-related restrictions by irrigation-water conductivity ECw (dS/m at 25°C). The table is a salinity screen only, not a standalone suitability decision. Also evaluate the combined effects of SAR and ECw on infiltration, specific ions such as chloride and boron, crop tolerance, drainage, climate and health risks."
+        ],
+        "refs": [
+          "k0201_fao_quality"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "ECw (dS/m)",
+                "ECw (dS/m)"
+              ],
+              [
+                "盐度使用限制",
+                "Salinity restriction"
+              ]
+            ],
+            "rows": [
+              [
+                "< 0.7",
+                [
+                  "无（就该项而言）",
+                  "None for this criterion"
+                ]
+              ],
+              [
+                "0.7–3.0",
+                [
+                  "轻度至中度",
+                  "Slight to moderate"
+                ]
+              ],
+              [
+                "> 3.0",
+                [
+                  "严重",
+                  "Severe"
+                ]
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "工业用水：分项计量与补水",
+          "Industrial water: end-use accounting and make-up"
+        ],
+        "text": [
+          "先按冷却、清洗、产品配料、锅炉补水及卫生等划分用水单元，记录外部进水、内部循环、排水和消耗。循环流量不能重复计为外部取水。美国能源部冷却塔指导以蒸发、排污和飘水之和估算补水，另计泄漏等异常损失。2015 年美国工业自备取水估计为 148 亿美制加仑/日（约 5600 万 m³/日，含淡水和咸水），不含公共供水向工业的送水，不能直接作为工厂定额。单位产品耗水须按实际工艺、水质、规模和地域取得。",
+          "Partition use into cooling, washing, product incorporation, boiler make-up and hygiene; record external intake, internal recirculation, discharge and consumption. Recirculation is not repeated external withdrawal. US DOE cooling-tower guidance sums evaporation, blowdown and drift for make-up; account for abnormal leaks separately. Estimated self-supplied US industrial withdrawals in 2015 were 14.8 billion US gal/day (about 56 million m³/day, fresh and saline combined), excluding public-supply deliveries to industry. This is not a factory design coefficient. Product-specific water intensity requires process-, quality-, scale- and location-specific data."
+        ],
+        "refs": [
+          "k0201_doe_cooling",
+          "k0201_usgs_2015",
+          "k0201_usgs_industry"
+        ],
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "M = E + B + D + L",
+            "caption": [
+              "M 补水、E 蒸发、B 排污、D 飘水、L 其他损失；同一周期，单位一致。稳态，无库存变化。",
+              "M make-up, E evaporation, B blowdown, D drift, L other losses; same time period and units, steady storage."
+            ]
+          }
+        ]
+      },
+      {
+        "title": [
+          "地表水取水路线",
+          "Surface-water route"
+        ],
+        "text": [
+          "河流和湖泊可为生活或大规模生产供水，但必须从当地枯水期流量或可用库容、上游污染、洪水及生态约束判断取水能力。靠近水体不等于取水成本低，河岸高差、季节泥沙、输送距离决定设备与处理要求。详见 [[K02-02]]、[[K02-07]]。",
+          "Rivers and lakes can supply households or large-scale production, but abstraction depends on local low flows or usable storage, upstream pollution, floods and environmental constraints. Proximity does not imply low cost: bank elevation, seasonal sediment and conveyance distance determine equipment and treatment requirements. See [[K02-02]] and [[K02-07]]."
+        ],
+        "refs": [
+          "k0201_usgs_surface",
+          "k0201_who_2026"
         ],
         "type": "route"
       },
       {
         "title": [
-          "泉与地下水",
-          "Springs and groundwater"
+          "泉水与地下水路线",
+          "Spring and groundwater route"
         ],
         "text": [
-          "泉为地下水自然出露，井用于取得含水层水。需核实干季流量、补给、水位和化学污染；不能认为地下水必然洁净。",
-          "Springs discharge groundwater; wells tap aquifers. Verify dry-season yield, recharge, water level and chemical hazards rather than assuming purity."
+          "泉水由地下水自然排出，可优先评估高程足够、枯季稳定的泉以利用重力输水。井水需评估含水层、补给、水位变化和抽水能力；可能含砷、硝酸盐、盐分或其他污染物，清澈不能证明安全。井型与勘查详见 [[K02-03]]、[[K02-05]]、[[K02-06]]。",
+          "Springs discharge groundwater naturally; a perennial spring at sufficient elevation may enable gravity delivery. Wells require assessment of aquifer, recharge, drawdown and pumping capacity; arsenic, nitrate, salinity or other contaminants may occur, and clarity does not prove safety. See [[K02-03]], [[K02-05]] and [[K02-06]]."
         ],
         "refs": [
-          "aquifer",
-          "spring"
+          "k0201_usgs_ground",
+          "k0201_who_2026"
         ],
         "type": "route"
       },
       {
         "title": [
-          "雨水、雪与冰",
-          "Rain, snow and ice"
+          "雨水、雪冰与替代路线",
+          "Rainwater, snow/ice and alternatives"
         ],
         "text": [
-          "雨水路线依赖降水、集水面积和储罐；雪冰路线还需融化热量，均应评价污染和跨季节可靠性。",
-          "Rain harvesting depends on rainfall, catchment area and storage. Snow/ice also require melting heat; assess contamination and seasonal reliability."
+          "雨水是间歇输入，集水面积和有效降雨决定可收集体积，旱季由储量决定供水可靠性；屋面与储罐污染可能使其不宜直接饮用。雪冰供水须按水当量、融化能量和季节性评估。咸水脱盐及污水回用属于另外的处理路线，不应作为未经处理的淡水。详见 [[K02-04]]、[[K02-11]]、[[K02-12]]。",
+          "Rain is intermittent: catchment area and effective rainfall determine collection, and storage governs dry-period reliability. Roof and tank contamination can make untreated rain unsafe to drink. Snow/ice supply must account for water equivalent, melting energy and seasonality. Desalination and wastewater reuse are distinct treatment routes, not untreated freshwater. See [[K02-04]], [[K02-11]] and [[K02-12]]."
         ],
         "refs": [
-          "rain",
-          "cycle"
+          "k0201_cdc_rain",
+          "k0201_usgs_ice"
         ],
         "type": "route"
       },
       {
         "title": [
-          "按用途分级",
-          "Fit-for-purpose quality"
+          "水源比较与选择顺序",
+          "Source comparison and selection sequence"
         ],
         "text": [
-          "饮用、烹饪和食品接触要符合适用卫生标准；农业关注作物、土壤、盐度与暴露；工业冷却、锅炉、化学反应及半导体清洗的水质不同。分别计量取水、循环水和消耗量。",
-          "Drinking, cooking and food-contact water require applicable hygiene standards. Agriculture depends on crop, soil, salinity and exposure. Cooling, boilers, chemical reactions and chip cleaning have different quality needs. Distinguish withdrawal, circulation and consumption."
+          "先淘汰无法满足枯水期供水、水质或工程可行性约束的路线，再比较单位可用水量的劳动、能耗、设备及维护成本。表中为定性筛选，不代表各地水源的实际水质或产量。泉水是否优于河水，浅井是否优于雨水，均需当地调查。",
+          "First reject routes that cannot satisfy dry-season yield, quality or engineering feasibility; then compare labor, energy, equipment and maintenance per unit of usable water. This qualitative screen does not describe actual local water quality or yield. Whether springs outperform rivers, or wells outperform rainwater, requires local investigation."
         ],
         "refs": [
-          "standards",
-          "irrigation",
-          "industry"
+          "k0201_usgs_surface",
+          "k0201_usgs_ground",
+          "k0201_cdc_rain",
+          "k0201_who_2026"
         ],
-        "type": "knowledge"
+        "type": "knowledge",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              [
+                "水源",
+                "Source"
+              ],
+              [
+                "供水量约束",
+                "Yield constraint"
+              ],
+              [
+                "主要水质风险",
+                "Main quality risks"
+              ],
+              [
+                "必要设施或能力",
+                "Facilities/capabilities"
+              ]
+            ],
+            "rows": [
+              [
+                [
+                  "河流",
+                  "River"
+                ],
+                [
+                  "枯季流量、生态流量",
+                  "Low flow, environmental flow"
+                ],
+                [
+                  "泥沙、病原、上游污染",
+                  "Sediment, pathogens, upstream pollution"
+                ],
+                [
+                  "取水、输送、按需处理",
+                  "Intake, conveyance, appropriate treatment"
+                ]
+              ],
+              [
+                [
+                  "湖泊",
+                  "Lake"
+                ],
+                [
+                  "可用库容、蒸发及水位",
+                  "Usable storage, evaporation, water level"
+                ],
+                [
+                  "藻华、病原及污染",
+                  "Blooms, pathogens and pollution"
+                ],
+                [
+                  "取水设施、处理",
+                  "Intake and treatment"
+                ]
+              ],
+              [
+                [
+                  "泉",
+                  "Spring"
+                ],
+                [
+                  "枯季出流、补给",
+                  "Dry-season discharge, recharge"
+                ],
+                [
+                  "地表入渗、地质污染",
+                  "Infiltration, geogenic contaminants"
+                ],
+                [
+                  "保护集水点、输配",
+                  "Protected collection and delivery"
+                ]
+              ],
+              [
+                [
+                  "井",
+                  "Well"
+                ],
+                [
+                  "含水层产能、补给与水位",
+                  "Aquifer yield, recharge and water level"
+                ],
+                [
+                  "溶解化学污染、井口污染",
+                  "Dissolved contaminants, wellhead contamination"
+                ],
+                [
+                  "成井、提水、防护",
+                  "Well, lifting and protection"
+                ]
+              ],
+              [
+                [
+                  "雨水",
+                  "Rainwater"
+                ],
+                [
+                  "降雨时序、集水面积、储量",
+                  "Rainfall timing, catchment, storage"
+                ],
+                [
+                  "集水面和储罐污染",
+                  "Catchment and tank contamination"
+                ],
+                [
+                  "集水、储存、按需处理",
+                  "Catchment, storage, treatment as needed"
+                ]
+              ],
+              [
+                [
+                  "雪冰",
+                  "Snow/ice"
+                ],
+                [
+                  "水当量、季节性、融化能耗",
+                  "Water equivalent, season, melting energy"
+                ],
+                [
+                  "沉积物与环境污染",
+                  "Deposits and environmental contamination"
+                ],
+                [
+                  "采集、融化、储存",
+                  "Collection, melting, storage"
+                ]
+              ]
+            ]
+          }
+        ]
       },
       {
         "title": [
-          "生活用水参考",
-          "Domestic reference demand"
+          "聚落联合需水算例",
+          "Combined settlement demand example"
         ],
         "text": [
-          "WHO 人道主义应急资料建议尽快保证至少15 L/人·日，基本个人及食品卫生约需20 L/人·日。这些是应急服务参考，不是长期宜居标准，也不包括生产用水。",
-          "WHO humanitarian guidance calls for at least 15 L/person/day as soon as possible and about 20 L/person/day for basic personal and food hygiene. These are emergency service references, not long-term living standards or production demand."
+          "假设 100 人采用中等可达服务量 50 L/人·日；1 ha 作物 ETc=5 mm/日、有效降雨=1 mm/日、综合灌溉效率 70%；工场循环冷却日蒸发 0.8 m³、排污 0.2 m³、飘水 0.05 m³，忽略泄漏；另有清洗净取水 0.5 m³/日。则生活供水 5、农业取水 57.14、工业补水与清洗 1.55 m³/日，共 63.69 m³/日。为简化，生活和清洗的处理输配损失、其他用水未计，所有数值均为演算假设或取自服务量参考，不是当地实测，也不是完整设计。",
+          "Assume 100 people at the intermediate service reference of 50 L/person/day; 1 ha with ETc=5 mm/day, effective rain=1 mm/day and 70% combined irrigation efficiency; a workshop cooling loop evaporates 0.8 m³/day, blows down 0.2 and loses 0.05 to drift, ignoring leaks, with another 0.5 m³/day for washing. Domestic delivery is 5, irrigation withdrawal 57.14 and industrial intake 1.55 m³/day, totaling 63.69 m³/day. For simplicity, treatment/delivery losses for domestic use and washing and other demands are excluded. Inputs are illustrative or service references, not local observations or a full design."
         ],
         "refs": [
-          "emergency",
-          "who"
+          "k0201_who_service",
+          "k0201_fao_et",
+          "k0201_doe_cooling"
         ],
-        "type": "knowledge"
+        "type": "calculation",
+        "blocks": [
+          {
+            "type": "formula",
+            "value": "Qdom = 100 × 50 / 1000 = 5 m³/d\nQirr = 10 × 1 × (5 − 1) / 0.70 = 57.14 m³/d\nQind = 0.8 + 0.2 + 0.05 + 0.5 = 1.55 m³/d\nQtotal = 63.69 m³/d",
+            "caption": [
+              "算例中不同水质的需求分别配置，不能把总量全部视为饮用水需求。",
+              "Allocate demands by quality; the total is not all potable demand."
+            ]
+          }
+        ]
       },
       {
         "title": [
-          "聚落与灌溉算例",
-          "Settlement and irrigation example"
+          "供水可靠性与失败判据",
+          "Reliability and failure criteria"
         ],
         "text": [
-          "假设100人每天各用20 L，则生活需求2,000 L/日。1 ha作物假设净缺水4 mm/日，田间需40 m³/日；若综合灌溉效率假设70%，水源供水约57.1 m³/日。1 mm·ha=10 m³；缺水深度和效率均为算例假设。",
-          "100 people at an assumed 20 L/person/day need 2,000 L/day. A 1 ha crop with a hypothetical deficit of 4 mm/day needs 40 m³/day; at assumed 70% efficiency, abstraction is about 57.1 m³/day. 1 mm over 1 ha equals 10 m³; deficit and efficiency are illustrative."
+          "按日或月列出供水、需求、储量变化；每期末储量=期初储量+可靠输入−需求−损失−溢流。以干旱情景和峰值需求检查缺水时间及备用路线；必要时设置用水优先级。若实测可取量不足、水质处理不可行、储量无法覆盖供水间断，或维修资源无法维持设施运行，该路线不能作为唯一供水来源。水源定量选型仍须取得当地水文数据和检测报告。",
+          "Track supply, demand and storage daily or monthly: closing storage equals opening storage plus reliable inflow minus demand, losses and overflow. Test drought and peak-demand scenarios for shortage duration and backup routes; prioritize uses where necessary. A route cannot serve as the sole supply if measured yield is inadequate, treatment infeasible, storage cannot bridge interruptions or maintenance resources cannot sustain operation. Quantitative local design still requires local hydrology and laboratory results."
         ],
         "refs": [
-          "irrigation",
-          "et",
-          "emergency"
-        ],
-        "type": "calculation"
-      },
-      {
-        "title": [
-          "选型与失败",
-          "Selection and failure"
-        ],
-        "text": [
-          "优先比较枯水期可供量、需求高峰、取水高差、净化难度、储备及维修能力。丰水期有水不代表全年可用，原水合格也不保证储配后安全。",
-          "Compare dry-season supply, peak demand, lift, treatment, reserve and maintenance. Wet-season abundance does not guarantee year-round yield; good raw water does not guarantee safe distribution."
-        ],
-        "refs": [
-          "cycle",
-          "standards"
+          "k0201_fao_aquastat",
+          "k0201_who_2026",
+          "k0201_cdc_rain"
         ],
         "type": "knowledge"
       }
-    ]
+    ],
+    "aliases": [
+      "用水需求",
+      "供水需求",
+      "水源选择",
+      "水量平衡",
+      "water demand",
+      "water source selection",
+      "water balance",
+      "water supply"
+    ],
+    "reviewed": "2026-12-03"
   },
   {
     "id": "K02-02",
