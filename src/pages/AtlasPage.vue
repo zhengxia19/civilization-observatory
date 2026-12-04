@@ -42,8 +42,8 @@ async function select(id:string,focus=false,write=true){
  else await focusEvent(id,focus)
  if(write){const key=mode.value==='world'?'place':'event';if(route.query[key]!==id)await router.push({path:route.path,query:{...route.query,[key]:id,lang:locale.value}})}
 }
-watch([()=>route.name,()=>route.query.place,()=>route.query.event],async([name,p,e],[previous] = [])=>{
- if(name!==previous){stop();query.value='';await nextTick();map.value?.reset()}
+watch([()=>route.name,()=>route.query.place,()=>route.query.event],async([name,p,e],previous)=>{
+ if(name!==previous?.[0]){stop();query.value='';await nextTick();map.value?.reset()}
  const id=name==='history'?e:p
  if(typeof id==='string'&&id!==(name==='history'?selectedEvent.value:selectedPlace.value))await select(id,true,false)
  else if(typeof id!=='string'){if(name==='history')selectedEvent.value='';else selectedPlace.value=''}
