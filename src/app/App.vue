@@ -10,7 +10,6 @@ const router = useRouter()
 const main = ref<HTMLElement | null>(null)
 const menuOpen = ref(false)
 const failure = ref(false)
-const section = computed(() => sections.find(item => item.key === route.meta.section))
 const searchQuery = ref('')
 const pageTitle = computed(() => t(route.meta.title ?? 'home'))
 const changeLanguage = async (event: Event) => {
@@ -65,13 +64,7 @@ function reload() { window.location.reload() }
       <AppLink v-for="item in sections" :key="item.key" :path="item.path" :class="{ selected: route.meta.section === item.key }">{{ t(item.key) }}</AppLink>
     </nav>
   </header>
-  <div class="page-layout" :class="{ 'with-sidebar': section && section.children.length }">
-    <aside v-if="section && section.children.length" class="section-sidebar">
-      <nav :aria-label="t('subnavigation')">
-        <h2>{{ t(section.key) }}</h2>
-        <AppLink v-for="child in section.children" :key="child.key" :path="child.path">{{ t(child.key) }}</AppLink>
-      </nav>
-    </aside>
+  <div class="page-layout">
     <main ref="main" id="main-content" tabindex="-1" class="page-main">
       <div v-if="failure" role="alert" class="panel">
         <h1>{{ t('error') }}</h1><p>{{ t('errorDesc') }}</p>

@@ -403,3 +403,8 @@ export const labels = {
   "界面语言": "Interface language",
   "关闭": "Close"
 };
+
+// Translate authored model strings once, without recursively replacing translated output.
+const escapeKey = key => key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+const pattern = new RegExp(Object.keys(labels).sort((a,b)=>b.length-a.length).map(escapeKey).join('|'),'g')
+export const english = value => typeof value==='string'?value.replace(pattern,key=>labels[key]):value

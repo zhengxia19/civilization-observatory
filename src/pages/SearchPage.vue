@@ -10,7 +10,7 @@ import '../styles/knowledge.css'
 const route=useRoute(),router=useRouter()
 const query=computed(()=>typeof route.query.q==='string'?route.query.q:'')
 const kind=computed(()=>searchKinds.includes(route.query.kind as Kind)?route.query.kind as Kind:'all')
-const results=computed(()=>searchEntities(query.value,kind.value))
+const results=computed(()=>{const domain=route.query.domain;return searchEntities(query.value,kind.value).filter(e=>typeof domain!=='string'||(e.kind==='article'&&e.id.startsWith(domain+'-')))})
 const limit=ref(40)
 watch([query,kind],()=>{limit.value=40})
 const labels=computed(()=>({all:local('全部','All'),article:local('知识词条','Articles'),domain:local('知识领域','Domains'),technology:local('技术','Technology'),industry:local('产业资源','Industry & resources'),place:local('地点','Places'),history:local('历史事件','History')}))

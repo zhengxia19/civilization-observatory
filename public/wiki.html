@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Civilization Observatory</title></head>
+<body><p>知识百科已迁移。 / The knowledge base has moved. <a id="continue" href="./#/knowledge">继续 / Continue</a></p>
+<script>
+const destination = new URL('./', location.href);
+destination.search = location.search;
+destination.hash = location.hash || '#wiki';
+document.getElementById('continue').href = destination.href;
+location.replace(destination.href);
+</script></body></html>

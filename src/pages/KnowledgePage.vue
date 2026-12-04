@@ -22,9 +22,10 @@ const expanded=ref(false)
 const typeName=(type:string)=>({route:local('可选路线','Route'),calculation:local('演算示例（假设输入）','Worked example (assumed inputs)'),history:local('历史实例','Historical example'),knowledge:local('技术知识','Technical knowledge')} as Record<string,string>)[type]??type
 const conditionName=(key:string)=>({required:local('必要条件（全部）','Required (all)'),alternatives:local('替代条件（任选一组）','Alternatives (any one group)'),support:local('促进因素','Supporting factors')} as Record<string,string>)[key]??key
 const sectionEls=new Map<string,HTMLElement>()
+function normalizeSection(s:string){if(!s.startsWith('legacy-'))return s;const n=Number(s.slice(7))-3;const count=article.value?.sections.length??0;return n<count?'s'+n:n===count?'related':n===count+1?'references':'models'}
 function recordSection(id:string,el:unknown){if(el instanceof HTMLElement)sectionEls.set(id,el);else sectionEls.delete(id)}
 function goSection(section:string){return router.push({path:route.path,query:{...route.query,section,lang:locale.value}})}
-watch([()=>route.path,()=>route.query.section],async()=>{await nextTick();const s=route.query.section;if(typeof s==='string')sectionEls.get(s)?.scrollIntoView({block:'start'})},{immediate:true,flush:'post'})
+watch([()=>route.path,()=>route.query.section],async()=>{await nextTick();const s=route.query.section;if(typeof s==='string')sectionEls.get(normalizeSection(s))?.scrollIntoView({block:'start'})},{immediate:true,flush:'post'})
 watch(()=>route.path,()=>{expanded.value=false})
 </script>
 <template>
@@ -46,8 +47,9 @@ watch(()=>route.path,()=>{expanded.value=false})
             <h1>{{ display(article.title) }}</h1>
             <p class="article-meta">{{ article.id }} · {{ article.title[locale==='zh'?1:0] }}<template v-if="article.reviewed"> · {{ article.reviewed }}</template></p>
             <p class="article-note">{{ local('原创综合说明；演算示例为假设输入，流程和图示不代表通用工程图。','Authored synthesis; calculation examples use assumed inputs, and diagrams are not universal engineering drawings.') }}</p>
-            <h2>{{ local('过程概览','Process overview') }}</h2>
+            <h2 :ref="el=>recordSection('overview',el)">{{ local('过程概览','Process overview') }}</h2>
             <ol class="process-flow"><li v-for="(step,i) in article.flow" :key="i">{{ display(step) }}</li></ol>
+            <section :ref="el=>recordSection('routes',el)" class="article-section"><h2>{{local('可选技术路线','Available routes')}}</h2><ul><li v-for="(s,i) in article.sections" v-show="s.type==='route'" :key="i"><AppLink :path="route.path" :query="{section:'s'+i}">{{display(s.title)}}</AppLink></li></ul><p v-if="!article.sections.some(s=>s.type==='route')" class="article-note">{{local('没有单独标注的候选路线。','No separately labeled routes.')}}</p></section>
             <section v-for="(s,i) in article.sections" :key="article.id+'-'+i" :ref="el=>recordSection('s'+i,el)" class="article-section" :id="'s'+i">
               <p class="eyebrow">{{ typeName(s.type) }}</p><h2>{{ display(s.title) }}</h2>
               <p class="article-text"><InlineText :value="s.text" /></p>

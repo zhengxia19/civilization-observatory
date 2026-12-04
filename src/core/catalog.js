@@ -33,7 +33,7 @@ import { nodes } from '../../js/supply.js'
 import { countries } from '../../data/world.js'
 import { countryZh, countryEn, countryAliases } from '../../data/world-names.js'
 import { allHistory } from '../../data/history-atlas.js'
-import { labels } from './model-labels.js'
+import { english } from './model-labels.js'
 
 const groups = [
   [geoKnowledge, geoSources],
@@ -72,7 +72,7 @@ export function sourceFor(articleId,key) {
   return scopedSources.get(articleId.split('-')[0])?.[key] ?? globalSources[key]
 }
 export function inDomain(id) { return articles.filter(a=>a.id.startsWith(id+'-')) }
-export const technology = tech.map(n=>({id:n.id,title:[n.name,labels[n.name] ?? n.name],description:[n.description,labels[n.description] ?? n.description]}))
+export const technology = tech.map(n=>({id:n.id,title:[n.name,english(n.name)],description:[n.description,english(n.description)]}))
 export const industries = nodes.map(n=>({id:n.id,title:[n.zh,n.en]}))
 export const technologyById = new Map(technology.map(x=>[x.id,x]))
 export const industryById = new Map(industries.map(x=>[x.id,x]))
@@ -93,7 +93,8 @@ for (const a of articles) for (const id of articleRelations(a)) {
 export const backlinks = id=>incoming.get(id) ?? []
 export function relatedTo(kind,id) { return articles.filter(a=>a[kind].includes(id)) }
 const norm = v=>String(v??'').normalize('NFKC').toLowerCase().trim()
-const searchable = [
+let searchIndex
+const buildSearchIndex = () => [
   ...articles.map(a=>({kind:'article',id:a.id,title:a.title,description:a.sections[0]?.text ?? ['',''],keywords:[a.keywords,a.aliases],body:[a.sections.map(s=>[s.title,s.text,s.blocks,s.conditions]),a.flow],path:'/knowledge/article/'+a.id})),
   ...domains.map(d=>({kind:'domain',...d,description:['',''],path:'/knowledge/domain/'+d.id})),
   ...technology.map(n=>({kind:'technology',...n,path:'/systems/technology',query:{node:n.id}})),
@@ -105,7 +106,7 @@ export const searchKinds=['article','domain','technology','industry','place','hi
 export function searchEntities(query,kind='all') {
   const q=norm(query),tokens=q.split(/\s+/).filter(Boolean)
   if (!tokens.length) return []
-  return searchable.filter(e=>(kind==='all'||e.kind===kind)&&tokens.every(t=>e.fields.some(f=>f.includes(t)))).map(({fields,...e})=>{
+  return (searchIndex ??= buildSearchIndex()).filter(e=>(kind==='all'||e.kind===kind)&&tokens.every(t=>e.fields.some(f=>f.includes(t)))).map(({fields,...e})=>{
     const score=fields[0]===q?100:fields.slice(1,3).includes(q)?90:fields.slice(1,3).some(f=>f.includes(q))?70:fields[3].includes(q)?50:fields[4].includes(q)?30:10
     return {...e,score}
   }).sort((a,b)=>b.score-a.score||a.kind.localeCompare(b.kind)||a.id.localeCompare(b.id))

@@ -2,6 +2,10 @@ import { createApp } from 'vue'
 import App from './App.vue'
 import { router } from './router'
 import '../styles/base.css'
+import { legacyRoute } from './legacy.js'
+
+const migrated = legacyRoute(location.search, location.hash)
+if (migrated) history.replaceState(null, '', location.pathname + migrated)
 
 const app = createApp(App)
 app.use(router)

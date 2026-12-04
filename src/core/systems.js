@@ -1,9 +1,7 @@
 import {tech,techEdges,domains,techReferences} from '../../js/data.js'
 import {nodes,edges,categories,kinds,solve,pathsFrom,bottlenecks,groupCapacity} from '../../js/supply.js'
-import {labels} from './model-labels.js'
+import {english as en} from './model-labels.js'
 export {solve,pathsFrom,bottlenecks,groupCapacity,techReferences}
-const translateKeys=Object.keys(labels).sort((a,b)=>b.length-a.length)
-const en=text=>labels[text]??translateKeys.reduce((value,key)=>value.includes(key)?value.split(key).join(labels[key]):value,text)
 const pair=text=>[text,en(text)]
 export const techCategories=domains.map(d=>pair(d.name))
 export const industryCategories=categories
