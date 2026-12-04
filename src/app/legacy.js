@@ -4,8 +4,8 @@ export function legacyRoute(search='',hash=''){
  const p=new URLSearchParams(search),old=hash.replace(/^#/,'')
  if(old.startsWith('/'))return null
  const lang=p.get('lang'),article=p.get('article'),domain=p.get('domain'),q=p.get('q'),node=p.get('node')
- let path=routes[old],params=new URLSearchParams()
- if(article){path='/knowledge/article/'+encodeURIComponent(article);if(old==='backlinks')params.set('section','incoming');else if(old==='models')params.set('section','models');else if(/^section-\d+$/.test(old)){const i=Number(old.slice(8));params.set('section',i===1?'overview':i===2?'routes':'legacy-'+i)}}
+ let path=Object.hasOwn(routes,old)?routes[old]:undefined,params=new URLSearchParams()
+ if(article){path='/knowledge/article/'+encodeURIComponent(article);if(old==='backlinks')params.set('section','incoming');else if(old==='models')params.set('section','models');else if(old.startsWith('knowledge-section-'+article+'-')&&/^\d+$/.test(old.slice(('knowledge-section-'+article+'-').length)))params.set('section','s'+old.slice(('knowledge-section-'+article+'-').length));else if(/^section-\d+$/.test(old)){const i=Number(old.slice(8));params.set('section',i===1?'overview':i===2?'routes':'legacy-'+i)}}
  else if(q){path='/search';params.set('q',q);params.set('kind','article');if(domain)params.set('domain',domain)}
  else if(domain)path='/knowledge/domain/'+encodeURIComponent(domain)
  else if(!path&&node)path='/systems/technology'

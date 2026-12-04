@@ -7,3 +7,7 @@ R05 CI run 47290606725：11 项通过，0 失败。删除旧全局 DOM/Canvas �
 锁文件由 run 47291291330 的真实 npm install 输出逐段复原并 JSON 校验（lockfileVersion 3、122 个 packages 条目）；已提交，CI 改为强制 npm ci。首次检查中浏览器脚本被 Node 测试 glob 误收，已移动至 tests/browser/，独立执行。
 
 Run 47291341394：类型检查、生产构建、12 项 Node 测试通过；浏览器安装失败（Ubuntu 26.04 与 Playwright 1.56.1 不兼容），固定 runner 到 Ubuntu 24.04。构建中知识目录 1344.66 kB（gzip 521.98 kB），主要为双语正文与地图数据；不调整警告阈值。AtlasPage 改用轻量技术目录，避免仅看地图时加载整套知识正文。
+
+## 实际运行证据
+
+Run 47291551795 成功：锁定依赖安装、TypeScript、Vite、12 项 Node 检查（0 失败）、Chromium 静态 HTTP 子路径 smoke、dist artifact 15819183795（672842 bytes）。浏览器 smoke 覆盖路由、知识/图谱/重建跳转、语言、会话、地理与历史地图、产业冲击、旧地址、移动端宽度、刷新及异常/外部请求。与原 main 完整树比较 141 个数据、资产及计算模型文件路径及 SHA 均相同。catalog gzip 从 521.98 kB 降至 471.95 kB，仍有包体警告。未进行人工跨浏览器全面视觉审校。补充旧 routeList 的 knowledge-section-Kxx-xx-N 锚点兼容，并追加单元及真实浏览器测试；最终提交须再跑 CI。站点产物可供静态宿主部署，未配置外部生产宿主或域名。

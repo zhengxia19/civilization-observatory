@@ -37,6 +37,7 @@ try{
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'article overflow on mobile')
  await go('/atlas/world?lang=en');await page.locator('.atlas-map').waitFor();assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'atlas overflow on mobile')
  await page.goto(base+'wiki.html?article=K02-01&lang=zh#section-3');await wait('/knowledge/article/K02-01');await page.locator('.article-reading').waitFor();assert.ok(page.url().includes('section=legacy-3'))
+ await page.goto(base+'wiki.html?article=K02-01&lang=en#knowledge-section-K02-01-2');await wait('/knowledge/article/K02-01');await page.locator('.article-reading').waitFor();assert.ok(page.url().includes('section=s2'))
  await page.goto(base+'index.html?node=metallurgy&lang=en#tech');await wait('/systems/technology');await page.locator('.network-graph').waitFor();assert.ok(page.url().includes('node=metallurgy'))
  await page.reload();await page.locator('.network-graph').waitFor()
  assert.deepEqual(errors,[],'uncaught page errors');assert.deepEqual(external,[],'unexpected external requests')
