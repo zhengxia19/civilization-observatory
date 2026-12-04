@@ -4,12 +4,13 @@ import { locale, isLocale } from './preferences'
 import { sections } from './navigation'
 import type { MessageKey } from '../locales/messages'
 
+const knowledgePage = () => import('../pages/KnowledgePage.vue')
 const pendingPage = () => import('../pages/PendingPage.vue')
 const routes: RouteRecordRaw[] = [
   { path: '/', name: 'home', component: () => import('../pages/HomePage.vue'), meta: { title: 'home' } },
-  { path: '/knowledge', name: 'knowledge', component: pendingPage, meta: { title: 'knowledge', section: 'knowledge' } },
-  { path: '/knowledge/domain/:id', name: 'domain', component: pendingPage, meta: { title: 'knowledge', section: 'knowledge' } },
-  { path: '/knowledge/article/:id', name: 'article', component: pendingPage, meta: { title: 'knowledge', section: 'knowledge' } },
+  { path: '/knowledge', name: 'knowledge', component: knowledgePage, meta: { title: 'knowledge', section: 'knowledge' } },
+  { path: '/knowledge/domain/:id', name: 'domain', component: knowledgePage, meta: { title: 'knowledge', section: 'knowledge' } },
+  { path: '/knowledge/article/:id', name: 'article', component: knowledgePage, meta: { title: 'knowledge', section: 'knowledge' } },
   { path: '/atlas', redirect: to => ({ path: '/atlas/world', query: to.query }) },
   { path: '/systems', redirect: to => ({ path: '/systems/technology', query: to.query }) },
   { path: '/lab', redirect: to => ({ path: '/lab/rebuild', query: to.query }) },
@@ -17,7 +18,7 @@ const routes: RouteRecordRaw[] = [
     path: child.path, name: child.key, component: pendingPage,
     meta: { title: child.key, section: section.key },
   }))),
-  { path: '/search', name: 'search', component: pendingPage, meta: { title: 'searchPage' } },
+  { path: '/search', name: 'search', component: () => import('../pages/SearchPage.vue'), meta: { title: 'searchPage' } },
   { path: '/:pathMatch(.*)*', name: 'not-found', component: () => import('../pages/NotFoundPage.vue'), meta: { title: 'missing' } },
 ]
 declare module 'vue-router' {
@@ -28,7 +29,7 @@ export const router = createRouter({
   routes,
   scrollBehavior(to, from, saved) {
     if (saved) return saved
-    if (to.path === from.path && to.query.section === from.query.section) return false
+    if (to.query.section || to.path === from.path) return false
     return { top: 0 }
   },
 })
