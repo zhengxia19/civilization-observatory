@@ -15,7 +15,7 @@
 .article-section{margin-top:2rem;border-top:1px solid var(--border);padding-top:.8rem;scroll-margin-top:1rem}
 .article-text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.85}
 .process-flow{display:flex;flex-wrap:wrap;gap:.6rem;padding-left:1.5rem}.process-flow li{background:var(--accent-bg);padding:.4rem .75rem;border-radius:.4rem}
-.table-scroll{max-width:100%;overflow-x:auto;margin:1rem 0}table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{text-align:start;vertical-align:top;border:1px solid var(--border);padding:.6rem;min-width:5rem}th{background:var(--accent-bg)}
+.table-scroll{max-width:100%;overflow-x:auto;margin:1rem 0}.table-scroll table{border-collapse:collapse;width:100%;font-size:.9rem}.table-scroll th,.table-scroll td{text-align:start;vertical-align:top;border:1px solid var(--border);padding:.6rem;min-width:5rem}.table-scroll th{background:var(--accent-bg)}
 .article-reading figure{margin:1rem 0}.article-reading img{max-width:100%;height:auto;background:#fff;border-radius:.35rem}.formula pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--background);padding:1rem}
 .conditions{padding:.75rem;background:var(--background)}.conditions dt{font-weight:600}.conditions dd{margin:0 0 .4rem}
 .reference-list,.article-list{list-style:none;padding:0}.reference-list li{margin:.35rem 0;overflow-wrap:anywhere;font-size:.88rem}
