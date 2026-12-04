@@ -22,6 +22,6 @@ function changeKind(event:Event){const value=(event.target as HTMLSelectElement)
   <p v-if="!query">{{ local('使用顶部搜索框输入名称、编号或关键词。','Enter a name, ID or keyword in the header search.') }}</p>
   <p v-else role="status">{{ query }} · {{ results.length }} {{ local('项结果','results') }}</p>
   <p v-if="query&&!results.length">{{ local('没有匹配结果，请尝试其他关键词。','No matches. Try another keyword.') }}</p>
-  <ul class="article-list"><li v-for="result in results.slice(0,limit)" :key="result.kind+':'+result.id"><AppLink :path="result.path" :query="result.query">{{ display(result.title) }}</AppLink><small>{{ labels[result.kind] }} · {{ result.id }}</small><p v-if="display(result.description)">{{ display(result.description).slice(0,280) }}</p><p v-if="['technology','industry'].includes(result.kind)" class="article-meta">{{ local('研究页面迁移中','Research page migration pending') }}</p></li></ul>
+  <ul class="article-list"><li v-for="result in results.slice(0,limit)" :key="result.kind+':'+result.id"><AppLink :path="result.path" :query="result.query">{{ display(result.title) }}</AppLink><small>{{ labels[result.kind] }} · {{ result.id }}</small><p v-if="display(result.description)">{{ display(result.description).slice(0,280) }}</p></li></ul>
   <button v-if="results.length>limit" type="button" @click="limit+=40">{{ local('显示更多','Show more') }}</button>
 </section></template>
