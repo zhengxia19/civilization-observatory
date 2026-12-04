@@ -23,5 +23,5 @@ const linked=computed(()=>relatedTo('tech',props.node.id))
  <h3>{{local('关联知识','Related knowledge')}} · {{linked.length}}</h3><ul><li v-for="a in linked" :key="a.id"><AppLink :path="'/knowledge/article/'+a.id">{{display(a.title)}}</AppLink></li></ul>
  <h3>{{local('参考资料','References')}}</h3><ul v-if="node.refs.length"><li v-for="id in node.refs" :key="id"><a v-if="techReferences[id]&&validSource(techReferences[id]![1])" :href="techReferences[id]![1]" target="_blank" rel="noopener noreferrer">{{techReferences[id]![0]}} ↗</a><span v-else>{{id}}</span></li></ul><p v-else class="system-note">{{local('暂未逐项核查来源','Individual sources not yet verified')}}</p>
  <p class="system-note">{{local('参考资料支持相关原理或历史实例；候选图谱不代表发明顺序或完整工程要求。','References support principles or historical examples; candidate edges are not invention order or exhaustive engineering requirements.')}}</p>
- <AppLink path="/lab/rebuild" :query="{target:node.id}" class="action">{{local('计算该技术的重建路径','Calculate reconstruction path')}} →</AppLink><p class="system-note">{{local('重建工作区在 R05 接入。','Reconstruction workspace connects in R05.')}}</p>
+ <AppLink path="/lab/rebuild" :query="{target:node.id}" class="action">{{local('计算该技术的重建路径','Calculate reconstruction path')}} →</AppLink>
 </section></template>
