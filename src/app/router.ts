@@ -1,0 +1,39 @@
+import { createRouter, createWebHashHistory } from 'vue-router'
+import type { RouteRecordRaw } from 'vue-router'
+import { locale, isLocale } from './preferences'
+import { sections } from './navigation'
+import type { MessageKey } from '../locales/messages'
+
+const pendingPage = () => import('../pages/PendingPage.vue')
+const routes: RouteRecordRaw[] = [
+  { path: '/', name: 'home', component: () => import('../pages/HomePage.vue'), meta: { title: 'home' } },
+  { path: '/knowledge', name: 'knowledge', component: pendingPage, meta: { title: 'knowledge', section: 'knowledge' } },
+  { path: '/knowledge/domain/:id', name: 'domain', component: pendingPage, meta: { title: 'knowledge', section: 'knowledge' } },
+  { path: '/knowledge/article/:id', name: 'article', component: pendingPage, meta: { title: 'knowledge', section: 'knowledge' } },
+  { path: '/atlas', redirect: to => ({ path: '/atlas/world', query: to.query }) },
+  { path: '/systems', redirect: to => ({ path: '/systems/technology', query: to.query }) },
+  { path: '/lab', redirect: to => ({ path: '/lab/rebuild', query: to.query }) },
+  ...sections.flatMap(section => section.children.map(child => ({
+    path: child.path, name: child.key, component: pendingPage,
+    meta: { title: child.key, section: section.key },
+  }))),
+  { path: '/search', name: 'search', component: pendingPage, meta: { title: 'searchPage' } },
+  { path: '/:pathMatch(.*)*', name: 'not-found', component: () => import('../pages/NotFoundPage.vue'), meta: { title: 'missing' } },
+]
+declare module 'vue-router' {
+  interface RouteMeta { title?: MessageKey; section?: string }
+}
+export const router = createRouter({
+  history: createWebHashHistory(),
+  routes,
+  scrollBehavior(to, from, saved) {
+    if (saved) return saved
+    if (to.path === from.path && to.query.section === from.query.section) return false
+    return { top: 0 }
+  },
+})
+router.beforeEach(to => {
+  const requested = to.query.lang
+  if (isLocale(requested)) { locale.value = requested; return true }
+  return { path: to.path, query: { ...to.query, lang: locale.value }, hash: to.hash, replace: true }
+})
