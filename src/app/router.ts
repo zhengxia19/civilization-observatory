@@ -3,6 +3,10 @@ import type { RouteRecordRaw } from 'vue-router'
 import { locale, isLocale } from './preferences'
 import { sections } from './navigation'
 import type { MessageKey } from '../locales/messages'
+import { legacyRoute } from './legacy.js'
+
+const migrated = legacyRoute(location.search, location.hash)
+if (migrated) history.replaceState(null, '', location.pathname + migrated)
 
 const knowledgePage = () => import('../pages/KnowledgePage.vue')
 const atlasPage = () => import('../pages/AtlasPage.vue')
