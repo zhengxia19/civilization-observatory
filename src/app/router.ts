@@ -5,6 +5,7 @@ import { sections } from './navigation'
 import type { MessageKey } from '../locales/messages'
 
 const knowledgePage = () => import('../pages/KnowledgePage.vue')
+const atlasPage = () => import('../pages/AtlasPage.vue')
 const pendingPage = () => import('../pages/PendingPage.vue')
 const routes: RouteRecordRaw[] = [
   { path: '/', name: 'home', component: () => import('../pages/HomePage.vue'), meta: { title: 'home' } },
@@ -15,7 +16,7 @@ const routes: RouteRecordRaw[] = [
   { path: '/systems', redirect: to => ({ path: '/systems/technology', query: to.query }) },
   { path: '/lab', redirect: to => ({ path: '/lab/rebuild', query: to.query }) },
   ...sections.flatMap(section => section.children.map(child => ({
-    path: child.path, name: child.key, component: pendingPage,
+    path: child.path, name: child.key, component: section.key === 'atlas' ? atlasPage : pendingPage,
     meta: { title: child.key, section: section.key },
   }))),
   { path: '/search', name: 'search', component: () => import('../pages/SearchPage.vue'), meta: { title: 'searchPage' } },
